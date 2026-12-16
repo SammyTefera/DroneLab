@@ -6,7 +6,7 @@ with TemporaryDirectory() as folder, sync_playwright() as w:
  t=b.new_page(viewport={'width':1360,'height':840})
  t.set_default_timeout(3000)
  errors=[]
- t.on('pageerror',errors.append)
+ t.on('pageerror',lambda e: errors.append(e))
  t.goto('http://localhost:4173')
  t.get_by_text('Saved locally').wait_for()
  t.screenshot(path=Path(folder)/'shot.png')
