@@ -1,5 +1,10 @@
 import { z } from "zod";
-const label = z.string().trim().min(1).max(80);
+const label = z
+	.string()
+	.trim()
+	.min(1)
+	.max(80)
+	.refine((s) => !Array.from(s).some((ch) => ch.charCodeAt(0) < 32));
 const positive = z.number().positive().max(1e6).nullable();
 const coord = z.number().min(-10000).max(10000);
 export const kinds = [
@@ -61,6 +66,17 @@ export const project = z
 	.strictObject({
 		version: z.literal(1),
 		name: label,
+		data: z
+			.strictObject({
+				label: z.enum(["Synthetic example", "Imported CSV"]),
+				rows: z
+					.array(
+						z.tuple([z.number().min(0).max(1e6), z.number().min(0).max(1e6)]),
+					)
+					.min(1)
+					.max(500),
+			})
+			.optional(),
 		n: z.union([z.literal(4), z.literal(6), z.literal(8)]),
 		parts: z.array(part).max(128),
 	})
@@ -69,9 +85,22 @@ export const project = z
 			new Set(p.parts.map((c) => c.id)).size === p.parts.length &&
 			p.parts.every(
 				(c) =>
-					!c.from ||
-					(load(c) &&
-						p.parts.some((b) => b.kind === "Battery" && b.id === c.from)),
+					(c.origin !== "Holybro" ||
+						catalog.some(
+							(v) =>
+								v.origin === "Holybro" &&
+								JSON.stringify({
+									...v,
+									id: c.id,
+									x: c.x,
+									y: c.y,
+									z: c.z,
+									from: c.from,
+								}) === JSON.stringify(c),
+						)) &&
+					(!c.from ||
+						(load(c) &&
+							p.parts.some((b) => b.kind === "Battery" && b.id === c.from))),
 			),
 	);
 export type Project = z.infer<typeof project>;
@@ -224,5 +253,31 @@ export function analyze(p: Project) {
 		rails,
 		minutes: complete ? rails[0].minutes : null,
 		watts: complete ? rails[0].watts : null,
+	};
+}
+export function readCSV(text: string) {
+	const [header, ...lines] = text.trim().split(/\r?\n/);
+	if (
+		header !== "predicted_W,measured_W" ||
+		!lines.length ||
+		lines.length > 500
+	)
+		throw Error();
+	return lines.map((line) => {
+		if (!/^\d+(\.\d+)?,\d+(\.\d+)?$/.test(line)) throw Error();
+		return z
+			.tuple([z.number().max(1e6), z.number().max(1e6)])
+			.parse(line.split(",").map(Number));
+	});
+}
+export function errors(rows: [number, number][]) {
+	if (!rows.length) throw Error();
+	const diff = rows.map(([p, m]) => p - m);
+	const abs = diff.map(Math.abs);
+	return {
+		diff,
+		mae: abs.reduce((a, b) => a + b) / rows.length,
+		rmse: Math.sqrt(diff.reduce((a, b) => a + b * b, 0) / rows.length),
+		max: Math.max(...abs),
 	};
 }

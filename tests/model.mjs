@@ -40,3 +40,27 @@ test("overlap", () => {
 	p.parts[5].diameter = 500;
 	assert.ok(analyze(p).gap < 0);
 });
+import { errors, readCSV, catalog } from "../src/model.ts";
+test("CSV validation and residuals", () => {
+	const data = readCSV("predicted_W,measured_W\n3,0\n1,5");
+	assert.deepEqual(errors(data), {
+		diff: [3, -4],
+		mae: 3.5,
+		rmse: Math.sqrt(12.5),
+		max: 4,
+	});
+	for (const invalid of [
+		"",
+		"x,y\n2,1",
+		"predicted_W,measured_W\n1,=2",
+		"predicted_W,measured_W\n" + "1,2\n".repeat(501),
+	])
+		assert.throws(() => readCSV(invalid));
+});
+test("manufacturer ratings cannot be altered on import", () => {
+	const p = demo();
+	p.parts.push(catalog[0]);
+	project.parse(p);
+	p.parts[p.parts.length - 1] = { ...catalog[0], max: 24 };
+	assert.throws(() => project.parse(p));
+});

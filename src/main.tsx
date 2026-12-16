@@ -1,3 +1,5 @@
+import { Tests } from "./Tests";
+import { FlaskConical } from "lucide-react";
 import { useState, useEffect } from "react";
 import { createRoot } from "react-dom/client";
 import { openDB } from "idb";
@@ -68,6 +70,7 @@ const pages = {
 	Power: Zap,
 	Verify: ShieldCheck,
 	Compare: GitCompare,
+	Test: FlaskConical,
 	Documentation: FileText,
 };
 const icons = {
@@ -204,7 +207,14 @@ function App({ initial, keyId }: { initial: Project; keyId: string }) {
 			const keys = await tx.store.getAllKeys(),
 				values = await tx.store.getAll();
 			if (active)
-				refresh(Object.fromEntries(keys.map((k, i) => [k, values[i]])));
+				refresh(
+					Object.fromEntries(
+						keys.flatMap((k, i) => {
+							const value = project.safeParse(values[i]);
+							return value.success ? [[k, value.data]] : [];
+						}),
+					),
+				);
 		}).catch(() => message("Save failed · export now"));
 		return () => {
 			active = false;
@@ -503,6 +513,7 @@ function App({ initial, keyId }: { initial: Project; keyId: string }) {
 					</div>
 				) : (
 					<article>
+						{page === "Test" && <Tests p={p} change={change} />}
 						{page === "Catalog" && library}
 						{page === "Wire" && (
 							<>
@@ -511,6 +522,30 @@ function App({ initial, keyId }: { initial: Project; keyId: string }) {
 									Assign a source output to each load input. Direct rails only.
 									Pinouts and polarity are unverified.
 								</p>
+								{a.rails.map(({ b, devices }) => (
+									<div className="rail" key={b.id}>
+										<button
+											className="active"
+											type="button"
+											onClick={() => pick(b.id)}
+										>
+											<Battery />
+											{b.name}
+										</button>
+										<div>
+											{devices.map((v) => (
+												<button
+													type="button"
+													key={v.id}
+													onClick={() => pick(v.id)}
+												>
+													{v.name} · {fmt(v.amps)} A
+												</button>
+											))}
+											{!devices.length && "Open output"}
+										</div>
+									</div>
+								))}
 								{parts.filter(load).map((v) => (
 									<section key={v.id}>
 										<div>
@@ -580,8 +615,12 @@ function App({ initial, keyId }: { initial: Project; keyId: string }) {
 									</section>
 								))}
 								<p>
-									Checks cover entered nominal voltages, continuous current,
-									rotor disc separation and static thrust only. Missing pinouts,
+									Static ratio = sum of assumed installed motor thrusts (gf) /
+									mass (g). Recheck motor assumptions after changing propellers
+									or supply. CG uses mass-weighted coordinates. Gap is the
+									minimum XY center distance less both radii. Checks cover
+									entered nominal voltages, continuous current, rotor disc
+									separation and static thrust only. Missing pinouts,
 									transients, thermal limits and flight dynamics require
 									independent review. No result certifies safety.
 								</p>
