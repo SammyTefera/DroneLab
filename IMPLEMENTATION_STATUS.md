@@ -1,0 +1,7 @@
+# 0.1 engineering milestone
+
+Implemented assembly editing, four Holybro variants, six synthetic entries, custom project parts, direct DC assignment and diagram, nominal budget, plan geometry, issue review, same-category replacement preview, paired CSV analysis, local project management, 40-step session undo, JSON backup, BOM CSV and report text. No connected 21st.dev tool or matching plugin was available. All UI was built locally with React, Lucide, Inter and original SVG and CSS.
+
+Partial and known limitations include schematic body placement, overlapping new rotors until coordinates are entered, ambiguous repeated part names, one paired dataset per project, and no multi-tab conflict resolution. Save edits before switching parts. A page reload requires a reachable static host. The calculations cover preliminary screening only. See ROADMAP.md for deferred scope.
+
+Local verification used Node 24, clean npm ci, seven passing model tests, clean Biome checks, strict type checking and Vite production build. Lucide client directives generated nonblocking bundler warnings. Chromium smoke passed power CSV, wiring disconnect, reload, JSON round trip, custom creation, blank project, catalog insertion, report and 390 px viewport width check. No comprehensive accessibility, mobile or cross-browser certification. npm audit reported zero known vulnerabilities. See SECURITY.md. Remote CI status is separate.
