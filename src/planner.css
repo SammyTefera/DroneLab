@@ -1,0 +1,168 @@
+.idea {
+	display: flex;
+	align-items: center;
+	gap: 6px;
+	border: 1px solid #929d995c;
+	background: #fff;
+	color: #171d1b;
+	border-radius: 14px;
+	padding: 6px;
+	box-shadow: 0 4px 22px #1019150a;
+}
+.idea:focus-within {
+	outline: 2px solid #65ad91;
+	outline-offset: 2px;
+}
+.idea input[type="text"],
+.idea input:not([type]) {
+	flex: 1;
+	min-width: 0;
+	background: white;
+	color: #171d1b;
+	border: 0;
+	outline: none;
+	margin: 0;
+	padding: 12px;
+	font:
+		500 15px "Inter Variable",
+		sans-serif;
+}
+.idea button {
+	background: #203831;
+	color: white;
+	font:
+		600 13px "Inter Variable",
+		sans-serif;
+	padding: 13px 16px;
+	border-radius: 10px;
+}
+.idea button:disabled {
+	opacity: 0.72;
+}
+.parallax .intro:has(.idea) {
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	gap: 14px;
+}
+.intro .idea {
+	width: min(650px, 100%);
+}
+:where(.intro .idea) + a {
+	position: absolute;
+	right: 0;
+	bottom: 0;
+}
+.setup {
+	position: relative;
+	max-width: 640px;
+	width: 100%;
+	padding: 24px;
+	text-align: center;
+	color: var(--ink);
+}
+.setup h2 {
+	font-size: clamp(24px, 3vw, 38px);
+	letter-spacing: -0.05em;
+}
+.setup p {
+	margin: 12px 0 24px;
+}
+.app .setup > button {
+	margin: 16px auto 0;
+	color: var(--blue);
+}
+.app .canvas.empty {
+	background: var(--bg);
+	color: var(--ink);
+	--bg: inherit;
+	--ink: inherit;
+	--soft: inherit;
+	--blue: inherit;
+	overflow: auto;
+}
+.brief {
+	overflow-wrap: anywhere;
+}
+.kit {
+	max-width: 680px;
+	margin: 18px 0;
+}
+.kit a {
+	text-decoration: none;
+	color: var(--ink);
+	overflow-wrap: anywhere;
+}
+
+.kit > a {
+	font-weight: 720;
+	font-size: 20px;
+	letter-spacing: -0.6px;
+}
+.kit svg.lucide {
+	height: 12px;
+	width: 12px;
+	color: var(--soft);
+}
+.kit .line {
+	display: grid;
+	grid-template-columns: 26px 1fr auto;
+	gap: 6px;
+	padding: 11px 0;
+	border-bottom: 1px solid var(--line);
+	font-size: 12px;
+}
+.kit span {
+	color: var(--soft);
+	font-size: 12px;
+}
+.spec {
+	display: flex;
+	align-items: center;
+	gap: 12px;
+	font-size: 20px;
+	letter-spacing: -0.3px;
+	background: var(--wash);
+	padding: 14px;
+	border-radius: 10px;
+}
+.example {
+	display: inline-flex;
+	border: 1px solid var(--line);
+	margin: 3px;
+}
+.create-kit {
+	position: sticky;
+	bottom: 0;
+	box-shadow: 0 14px 0 var(--bg);
+	width: 100%;
+}
+@media (max-width: 950px) {
+	:where(.intro .idea) + a {
+		position: static;
+	}
+}
+@media (max-width: 540px) {
+	.idea input:not([type]) {
+		font-size: 13px;
+		padding: 7px;
+	}
+	.idea button {
+		padding: 12px 9px;
+		font-size: 12px;
+	}
+	.idea button svg {
+		display: none;
+	}
+	.setup {
+		padding: 12px;
+	}
+}
+
+.parallax .intro:has(.idea) div {
+	margin-bottom: 0;
+}
+
+.kit a:hover {
+	text-decoration: underline;
+}

@@ -1,18 +1,25 @@
-import type { Project, Part } from "./model";
+import { family, scheme } from "./directory";
+import { analyze, displayParts, type Part, type Project } from "./model";
 export function Airframe({
 	p,
 	selected,
+	hover,
+	labels,
+	discs,
 	pick,
-	fit,
 }: {
 	p: Project;
 	selected?: Part;
+	hover: string;
+	labels: boolean;
+	discs: boolean;
 	pick: (c: Part) => void;
-	fit: boolean;
 }) {
 	function select(item: Part) {
 		return {
 			role: "button",
+			className:
+				item.id === hover || item.id === selected?.id ? "lit" : undefined,
 			tabIndex: 0,
 			"aria-label": item.name,
 			onClick: () => pick(item),
@@ -25,11 +32,18 @@ export function Airframe({
 		};
 	}
 	const find = (k: string) => p.parts.find((c) => c.kind === k);
-	const motors = p.parts.filter((c) => c.kind === "Motor"),
-		props = p.parts.filter((c) => c.kind === "Propeller");
+	const shown = displayParts(p.parts);
+	const cg = analyze({ ...p, parts: shown }).cg;
+	const factor = shown.find((v) => v.kind === "Motor" && v.x !== 0);
+	const scale = factor
+		? factor.x / (p.parts.find((v) => v.id === factor.id)?.x || 1)
+		: 1;
+
+	const motors = shown.filter((c) => c.kind === "Motor"),
+		props = shown.filter((c) => c.kind === "Propeller");
 	const r = Math.max(
 		350,
-		...[...motors, ...props].map(
+		...shown.map(
 			(c) =>
 				Math.max(Math.abs(c.x), Math.abs(c.y)) + (c.diameter ?? 60) / 2 + 15,
 		),
@@ -45,8 +59,8 @@ export function Airframe({
 			<defs>
 				{[
 					["steel", "#111822", "#657180", "#161d26"],
-					["blade", "#141a22", "#49535e", "#202630"],
-					["blue", "#123da5", "#438bff", "#164bc1"],
+					["blade", "#141a22", "#78828a", "#202630"],
+					["blue", "#9c350c", "#ff9045", "#d94809"],
 				].map(([id, a, b, c]) => (
 					<linearGradient key={id} id={id} x2="30%" y2="100%">
 						<stop stopColor={a} />
@@ -62,7 +76,7 @@ export function Airframe({
 					patternTransform="rotate(40)"
 				>
 					<rect width="7" height="7" fill="#202730" />
-					<path d="M0 1H4M4 5H7" stroke="#39414a" strokeWidth="3" />
+					<path d="M0 1H4M4 5H7" stroke="#505961" strokeWidth="3" />
 				</pattern>
 				<g id="bolt">
 					<circle r="5" fill="#0c1118" />
@@ -70,40 +84,60 @@ export function Airframe({
 					<path d="M-2 0H2" stroke="#111" />
 				</g>
 			</defs>
-			{props.map((c) => (
-				<circle
-					key={c.id}
-					transform={at(c)}
-					r={(c.diameter ?? 0) / 2}
-					stroke="#5185e0"
-					strokeWidth="1.3"
-					strokeDasharray="6 5"
-					fill="#4285ff0c"
-				/>
-			))}
+			{discs &&
+				props.map((c) => (
+					<circle
+						key={c.id}
+						transform={at(c)}
+						r={(c.diameter ?? 0) / 2}
+						stroke="#ffab70"
+						strokeWidth="1.3"
+						strokeDasharray="6 5"
+						fill="#ff8d4110"
+					/>
+				))}
 			<g style={{ filter: "drop-shadow(2px 8px 5px #162e5038)" }}>
 				{find("Frame") && (
 					<g {...select(find("Frame") as Part)}>
-						{motors.map((c) => (
-							<g
-								key={c.id}
-								transform={`rotate(${(Math.atan2(-c.y, c.x) * 180) / Math.PI})`}
-							>
-								{["#10141c", "url(#steel)", "url(#weave)"].map((s, i) => (
+						{scheme(family(p)) === "wing" && (
+							<path
+								d="M0 -208Q30 -205 32 -83L314 -36V66L29 30L18 168L103 201V242L0 220L-103 242V201L-18 168L-29 30L-314 66V-36L-32 -83Q-30 -205 0 -208Z"
+								fill="#9caeb3"
+								stroke="#41545a"
+								strokeWidth="5"
+							/>
+						)}
+						{scheme(family(p)) === "special" && (
+							<rect
+								x="-145"
+								y="-155"
+								width="290"
+								height="310"
+								rx="40"
+								fill="url(#steel)"
+							/>
+						)}
+						{scheme(family(p)) === "rotor" &&
+							motors.map((c) => (
+								<g
+									key={c.id}
+									transform={`rotate(${(Math.atan2(-c.y, c.x) * 180) / Math.PI})`}
+								>
+									{["#10141c", "url(#steel)", "url(#weave)"].map((s, i) => (
+										<path
+											key={s}
+											d={`M0 0H${Math.hypot(c.x, c.y)}`}
+											stroke={s}
+											strokeWidth={[37, 33, 22][i]}
+										/>
+									))}
 									<path
-										key={s}
-										d={`M0 0H${Math.hypot(c.x, c.y)}`}
-										stroke={s}
-										strokeWidth={[37, 33, 22][i]}
+										d="M88 -16v32m7 -32v32"
+										stroke="#ff7025"
+										strokeWidth="5"
 									/>
-								))}
-								<path
-									d="M88 -16v32m7 -32v32"
-									stroke="#438aff"
-									strokeWidth="5"
-								/>
-							</g>
-						))}
+								</g>
+							))}
 						<path
 							d="M-53 -115H53L81 -78L58 -25V25L81 78L50 115H-50L-81 78L-58 25V-25L-81 -78Z"
 							fill="url(#weave)"
@@ -190,7 +224,7 @@ export function Airframe({
 							height="112"
 							rx="8"
 							fill="url(#blue)"
-							stroke="#092e71"
+							stroke="#602108"
 							strokeWidth="4"
 						/>
 						<path d="M-13 -13L0 -36L13 -13L0 -20Z" fill="white" />
@@ -211,7 +245,7 @@ export function Airframe({
 								width="6"
 								height="16"
 								rx="2"
-								fill="#113473"
+								fill="#622100"
 							/>
 						))}
 					</g>
@@ -241,7 +275,7 @@ export function Airframe({
 				{props.map((c, i) => (
 					<g
 						key={c.id}
-						transform={`${at(c)} rotate(${[23, -32, 39, -21][i % 4]}) scale(${(c.diameter ?? 0) / 304.8})`}
+						transform={`${at(c)} rotate(${[23, -32, 39, -21][i % 4]}) scale(${(c.diameter ?? 170) / 304.8})`}
 						{...select(c)}
 					>
 						{[0, 180].map((a) => (
@@ -252,7 +286,7 @@ export function Airframe({
 									stroke="#131a22"
 									strokeWidth="2"
 								/>
-								<path d="M126 -13L121 10L131 8L136 -12Z" fill="#2e72f4" />
+								<path d="M126 -13L121 10L131 8L136 -12Z" fill="#ff7025" />
 								<path d="M140 -11L136 6" stroke="#c3d5ef" strokeWidth="3" />
 							</g>
 						))}
@@ -266,31 +300,66 @@ export function Airframe({
 					</g>
 				))}
 			</g>
-			{fit &&
-				motors.map((c) => (
+			{labels &&
+				motors.map((c, i) => (
 					<text
 						key={c.id}
 						transform={at(c)}
+						pointerEvents="none"
 						y="54"
 						textAnchor="middle"
 						stroke="white"
 						strokeWidth="5"
 						paintOrder="stroke"
-						fontSize="15"
-						fill="#1959cd"
+						fontSize="21"
+						fill="#812b08"
 					>
-						{c.x}, {c.y}
+						{`M${i + 1}`}
 					</text>
 				))}
 			{selected && (
 				<circle
-					transform={at(selected)}
+					transform={at(shown.find((v) => v.id === selected.id) ?? selected)}
 					r="44"
-					fill="#297aff22"
-					stroke="#2563eb"
+					fill="#ff973022"
+					stroke="#ff862d"
 					strokeWidth="3"
 					pointerEvents="none"
 				/>
+			)}
+			{shown
+				.filter((v) => v.kind !== "Motor" && v.kind !== "Propeller")
+				.map((v) => (
+					<g key={v.id} transform={at(v)} pointerEvents="none">
+						{v.spec?.width && v.spec.length ? (
+							<rect
+								x={(-v.spec.width * scale) / 2}
+								y={(-v.spec.length * scale) / 2}
+								width={v.spec.width * scale}
+								height={v.spec.length * scale}
+								transform={`rotate(${-(v.rotation?.[2] ?? 0)})`}
+								fill="none"
+								stroke="white"
+								strokeWidth="2"
+							/>
+						) : (
+							<circle r="4" fill="white" />
+						)}
+						{v.id === selected?.id && (
+							<text y={-14} fill="white" fontSize="16">
+								{v.alias || v.name}
+							</text>
+						)}
+					</g>
+				))}
+			{cg && (
+				<g pointerEvents="none" transform={`translate(${cg[0]} ${-cg[1]})`}>
+					<circle r="11" fill="#161619" stroke="white" strokeWidth="2" />
+					<path d="M-11 0H11M0 -11V11" stroke="white" strokeWidth="3" />
+					<text x="17" y="5" fill="white" fontSize="16">
+						CG
+					</text>
+				</g>
 			)}
 		</svg>
 	);

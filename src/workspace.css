@@ -1,0 +1,594 @@
+.app header {
+	position: relative;
+	overflow: visible;
+	background: var(--wash);
+	border: none;
+	gap: 8px;
+}
+.app header .home strong {
+	font-size: 18px;
+	letter-spacing: -0.04em;
+	font-weight: 810;
+	border: 0;
+	padding: 0;
+}
+.app header .home strong svg.lucide {
+	background: none;
+	color: inherit;
+	padding: 0;
+	width: 30px;
+	height: 30px;
+}
+.app header .tube {
+	display: flex;
+	align-items: center;
+	position: absolute;
+	top: 50%;
+	left: 50%;
+	transform: translate(-50%, -50%);
+	background: var(--bg);
+	border-color: var(--line);
+	z-index: 3;
+}
+:where(.app) .tube a,
+:where(#home) .tube a {
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	position: relative;
+	white-space: nowrap;
+	padding: 10px 16px;
+	font:
+		500 13px "Inter Variable",
+		sans-serif;
+	text-decoration: none;
+	color: var(--soft, #d4d4d8);
+	border-radius: 30px;
+}
+:where(.app) .tube a:hover,
+:where(.app) .tube a[aria-current],
+:where(#home) .tube a[aria-current] {
+	background: var(--tint, #222225);
+	color: var(--ink, #fff);
+}
+.tube a[aria-current]:before {
+	content: "";
+	position: absolute;
+	top: -6px;
+	left: 25%;
+	right: 25%;
+	height: 3px;
+	border-radius: 4px;
+	background: currentColor;
+	box-shadow: 0 4px 14px currentColor;
+}
+.app header .projectName {
+	max-width: clamp(105px, calc(50vw - 510px), 260px);
+	white-space: nowrap;
+	overflow: hidden;
+	text-overflow: ellipsis;
+}
+.app.projectPage {
+	display: block;
+	overflow: auto;
+	background: var(--wash);
+}
+.app.projectPage header {
+	height: 108px;
+	padding-inline: 4vw;
+}
+.hub {
+	width: min(820px, 92vw);
+	margin: clamp(20px, 6vh, 72px) auto 0;
+	padding-bottom: 80px;
+}
+.hub h1 {
+	font-size: clamp(36px, 4vw, 52px);
+	letter-spacing: -0.057em;
+	font-weight: 650;
+	text-align: center;
+	margin: 0 0 32px;
+}
+.hub h2 {
+	font-size: 17px;
+	font-weight: 590;
+}
+.hub .row {
+	justify-content: space-between;
+}
+.creation {
+	border-radius: 20px;
+	padding: 22px;
+	background: var(--bg);
+	border: 1px solid var(--line);
+}
+.dark .creation {
+	background: #19191b;
+}
+.hub .creation a,
+.vault label {
+	display: flex;
+	gap: 6px;
+	align-items: center;
+	color: var(--soft);
+	text-decoration: none;
+	font-size: 13px;
+	cursor: pointer;
+}
+.creation a:hover,
+.vault :where(label:hover) {
+	color: var(--ink);
+}
+.creation form {
+	display: grid;
+	grid-template-columns: 1fr minmax(150px, 32%);
+	gap: 16px;
+	margin-top: 20px;
+	align-items: center;
+}
+.creation input,
+.creation select {
+	padding: 12px;
+	border-radius: 10px;
+	background: var(--wash);
+}
+.creation label {
+	display: flex;
+	align-items: center;
+	gap: 6px;
+	color: var(--soft);
+	font-size: 12px;
+}
+.creation .primary {
+	justify-content: center;
+	border-radius: 10px;
+	padding: 12px;
+}
+.vault {
+	margin: 36px 6px;
+}
+.vault label {
+	position: relative;
+	border: 1px dashed var(--line);
+	border-radius: 9px;
+	padding: 9px;
+}
+.vault label:focus-within {
+	outline: 2px solid;
+}
+.vault input {
+	position: absolute;
+	inset: 0;
+	width: 100%;
+	opacity: 0;
+	cursor: pointer;
+}
+.vault p {
+	font-size: 12px;
+	line-height: 1.65;
+	color: var(--soft);
+	margin: 14px 0;
+}
+.currentProject,
+.projectRow {
+	display: flex;
+	align-items: center;
+	gap: 8px;
+	padding: 12px 0;
+	border-top: 1px solid var(--line);
+}
+.resumeProject span,
+.projectRow span {
+	flex: 1;
+	overflow: hidden;
+	text-overflow: ellipsis;
+	white-space: nowrap;
+	text-align: left;
+}
+.currentProject section {
+	padding: 0;
+	gap: 6px;
+	border: 0;
+}
+.currentProject button,
+.projectRow button {
+	border-radius: 10px;
+	font-size: 12px;
+}
+.projectRow button:first-child {
+	flex: 1;
+	font-size: 14px;
+	padding: 14px;
+	gap: 12px;
+}
+.projectRow small {
+	font-size: 12px;
+	color: var(--soft);
+}
+.app .summary {
+	border-top: 1px solid var(--line);
+	flex: none;
+}
+.summary summary {
+	cursor: pointer;
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+	padding: 14px 16px;
+	font-size: 12px;
+	font-weight: 600;
+}
+:where(.summary[open]) summary svg {
+	transform: rotate(180deg);
+}
+.summary > div {
+	display: grid;
+	grid-template-columns: 1fr 1fr;
+	gap: 6px;
+	padding: 0 12px 12px;
+	max-height: 24vh;
+	overflow: auto;
+}
+.app .summary button {
+	align-items: flex-start;
+	flex-direction: column;
+	gap: 5px;
+	background: var(--wash);
+	padding: 9px;
+	border-radius: 10px;
+}
+.summary small {
+	font-size: 11px;
+	gap: 4px;
+	color: var(--soft);
+}
+.summary small svg {
+	display: none;
+}
+.summary b {
+	font-size: 15px;
+	font-weight: 580;
+}
+.summary em {
+	font-size: 11px;
+	font-style: normal;
+	color: var(--soft);
+}
+.app.spatial .controls {
+	bottom: 18px;
+}
+.app.spatial .note {
+	bottom: 30px;
+}
+.app.dark.spatial .canvas {
+	background: radial-gradient(ellipse, #27272a, #09090b 78%);
+}
+@media (min-width: 1101px) {
+	.app {
+		grid-template-rows: 82px minmax(0, 1fr) 66px;
+	}
+}
+@media (max-width: 1260px) {
+	.app header .saved {
+		display: none;
+	}
+}
+@media (max-width: 1100px) {
+	.app header .home {
+		display: none;
+	}
+	.app.projectPage header .home {
+		display: flex;
+	}
+}
+@media (max-width: 880px) {
+	.app header {
+		padding: 61px 10px 5px;
+		min-height: 110px;
+	}
+	.app header .tube {
+		top: 8px;
+		transform: translateX(-50%);
+	}
+	.app.projectPage header {
+		justify-content: center;
+		padding: 6px 0 60px;
+	}
+	.app.projectPage header .tube {
+		top: 59px;
+	}
+	.app header .projectName {
+		max-width: 27vw;
+	}
+	.app {
+		grid-template-rows: 110px minmax(0, 1fr) 0;
+	}
+	.app aside {
+		top: 110px;
+	}
+	.app nav.open {
+		top: 110px;
+	}
+}
+@media (max-width: 790px) {
+	.currentProject {
+		align-items: stretch;
+		flex-direction: column;
+	}
+	.currentProject section {
+		flex-wrap: wrap;
+	}
+	.creation form {
+		grid-template-columns: 1fr;
+	}
+	.creation {
+		padding: 16px;
+	}
+	.app header .projectName {
+		max-width: 26vw;
+	}
+	.hub .row {
+		flex-wrap: wrap;
+	}
+	.projectRow small {
+		display: none;
+	}
+}
+
+.resumeProject {
+	display: flex;
+	align-items: center;
+	gap: 10px;
+	min-width: 0;
+	flex: 1;
+	padding: 12px;
+	color: inherit;
+	text-decoration: none;
+	border-radius: 10px;
+	font-size: 14px;
+}
+.resumeProject:hover {
+	background: var(--tint);
+}
+#home .tube a[aria-current] {
+	background: #222225;
+	color: white;
+}
+@media (max-width: 790px) {
+	.resumeProject {
+		flex: auto;
+		width: 100%;
+	}
+	.currentProject section {
+		justify-content: space-between;
+	}
+}
+
+@media (min-width: 791px) and (max-width: 880px) {
+	.app aside {
+		top: 0;
+	}
+}
+
+.projectPage header .themeToggle,
+#home .themeToggle {
+	position: absolute;
+	right: 4vw;
+	top: 36px;
+	width: 40px;
+	height: 40px;
+	justify-content: center;
+	padding: 0;
+	border-radius: 50%;
+	background: transparent;
+	border: 1px solid #80808055;
+}
+@media (max-width: 880px) {
+	.projectPage header .themeToggle {
+		top: 9px;
+	}
+}
+@media (max-width: 760px) {
+	#home .themeToggle {
+		top: 14px;
+	}
+}
+#home.light {
+	background: #f4f4f6;
+	color: #19191d;
+	color-scheme: light;
+}
+#home.light .landscape {
+	opacity: 0.17;
+}
+#home.light :is(button, a, label, small, textarea) {
+	color: #34343c;
+}
+#home.light :is(.tube, form, .ideas button) {
+	background: white;
+	border-color: #dedee2;
+}
+#home.light form {
+	box-shadow: 0 16px 48px #0001;
+}
+#home.light form:focus-within {
+	border-color: #75757d;
+}
+#home.light textarea::placeholder {
+	color: #64646e;
+}
+#home.light :is(a[aria-current], a:hover, button:hover, label:hover),
+#home.light .brief .ideas button:hover {
+	background: #e4e4e9;
+	color: #19191d;
+}
+#home.light .brief button[type="submit"] {
+	background: #19191d;
+	color: white;
+}
+
+#home,
+.app {
+	--shade: 0 2px 4px #0000000c, 0 8px 24px #1616220c;
+	--lift: 0 2px 3px #0002, 0 7px 16px #0002;
+	--gridline: #18182008;
+}
+#home.dark,
+.app.dark {
+	--shade: inset 0 1px #ffffff08, 0 6px 20px #0003;
+	--lift: inset 0 1px #fff2, 0 7px 18px #0006;
+	--gridline: #ffffff07;
+}
+#home,
+.app.projectPage {
+	background-image:
+		linear-gradient(var(--gridline) 1px, transparent 1px),
+		linear-gradient(90deg, var(--gridline) 1px, transparent 1px);
+	background-size: 64px 64px;
+}
+.brief h1,
+.hub h1 {
+	font-weight: 540;
+	letter-spacing: -0.063em;
+	line-height: 1.13;
+}
+.hub h2,
+.app .title h2 {
+	font-weight: 570;
+	letter-spacing: -0.04em;
+}
+:is(#home, .app) .tube,
+.app .creation,
+.app .mapbar,
+.app .rig,
+.app aside {
+	box-shadow: var(--shade);
+}
+.app .primary,
+.app header .outline,
+#home .brief button[type="submit"]:enabled {
+	border-radius: 11px;
+	background-image: linear-gradient(#fff2, #0001);
+	box-shadow: var(--lift);
+}
+.app .wiring .mapbar {
+	border: 1px solid var(--line);
+	padding: 8px 10px;
+	gap: 8px;
+	border-radius: 16px;
+	background: var(--bg);
+	margin: 0 0 14px;
+}
+.mapbar :is(select, button) {
+	border-radius: 22px;
+	background: var(--wash);
+	height: 37px;
+}
+.wiring .mapbar label {
+	display: flex;
+	align-items: center;
+	gap: 8px;
+	color: var(--soft);
+	font-size: 12px;
+}
+.mapbar output {
+	color: var(--ink);
+	min-width: 4ch;
+	font-variant-numeric: tabular-nums;
+}
+.mapbar input {
+	cursor: pointer;
+}
+.wiring .graph svg {
+	margin-inline: auto;
+}
+.graph {
+	box-shadow: inset 0 2px 16px #00000009;
+}
+.wiring .graph [role="button"]:is(:hover, :focus-visible) {
+	opacity: 1;
+	filter: drop-shadow(0 2px 5px #8080884d);
+}
+.graph [role="button"]:is(:hover, :focus-visible) rect {
+	fill: var(--tint);
+}
+.wiring
+	.graph
+	[role="button"]:is(:hover, :focus-visible)
+	path[stroke="currentColor"] {
+	stroke-width: 4px;
+}
+.app dialog.safety {
+	padding: 28px;
+	border-radius: 22px;
+	box-shadow: 0 20px 70px #0005;
+}
+.app .safety h2 {
+	margin-top: 14px;
+	font-weight: 580;
+}
+.safety p {
+	font-size: 14px;
+	line-height: 1.65;
+	color: var(--soft);
+	margin: 12px 0 22px;
+}
+.safety .primary {
+	width: 100%;
+	justify-content: center;
+	padding: 12px;
+}
+@media (hover: hover) {
+	.app
+		:is(.mapbar, .rig, header, .currentProject, .title)
+		button:not(.primary, .outline, [aria-selected="true"]):enabled:hover,
+	.app .tube a:hover,
+	#home .tube a:hover,
+	#home .ideas button:hover {
+		background-color: color-mix(in srgb, currentColor 10%, var(--bg, #17171a));
+		box-shadow: var(--shade);
+	}
+	.app .primary:enabled:hover,
+	.app header .outline:enabled:hover,
+	#home .brief button[type="submit"]:enabled:hover {
+		background-color: color-mix(in srgb, var(--ink, #fafafa) 86%, #9595a0);
+		box-shadow: var(--lift);
+		translate: 0 -1px;
+	}
+}
+@media (prefers-reduced-motion: no-preference) {
+	:is(.app, #home) :is(button, .tube a, select) {
+		transition:
+			background-color 0.16s,
+			color 0.16s,
+			box-shadow 0.18s,
+			translate 0.16s;
+	}
+	.graph rect {
+		transition:
+			fill 0.16s,
+			stroke 0.16s;
+	}
+}
+@media (max-width: 680px) {
+	.app .mapbar select {
+		width: 100%;
+	}
+	.wiring .mapbar label {
+		margin-right: auto;
+	}
+	.mapbar input[type="range"] {
+		width: clamp(46px, 14vw, 92px);
+	}
+}
+
+#home.light {
+	--ink: #19191d;
+	--bg: #fff;
+}
+
+@media (max-width: 760px) {
+	.app .wiring .mapbar:has([id="scheduleTab"][aria-selected="true"]) select {
+		width: calc(100% - 48px);
+	}
+}

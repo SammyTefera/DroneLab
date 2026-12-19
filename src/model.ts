@@ -1,4 +1,8 @@
 import { z } from "zod";
+import { directoryMatch, family, roleOf, scheme } from "./directory.ts";
+import { type Kit, kits } from "./kits.ts";
+import { instance, metadata, validGraph } from "./schema.ts";
+
 const label = z
 	.string()
 	.trim()
@@ -18,6 +22,7 @@ export const kinds = [
 ] as const;
 export const part = z
 	.strictObject({
+		...instance,
 		id: z.uuid(),
 		name: label,
 		kind: z.enum(kinds),
@@ -33,7 +38,16 @@ export const part = z
 		diameter: positive,
 		thrust: positive,
 		from: z.uuid().nullable(),
-		origin: z.enum(["Synthetic", "User", "Holybro"]),
+		role: label.optional(),
+		signal: z.uuid().nullable().optional(),
+		origin: z.enum([
+			"Synthetic",
+			"User",
+			"Holybro",
+			"Reference",
+			"Directory",
+			"Concept",
+		]),
 	})
 	.refine((c) => !c.min || !c.max || c.min <= c.max);
 export type Part = z.infer<typeof part>;
@@ -64,7 +78,9 @@ export function make(
 }
 export const project = z
 	.strictObject({
+		...metadata,
 		version: z.literal(1),
+		brief: z.string().trim().max(2000).optional(),
 		name: label,
 		data: z
 			.strictObject({
@@ -77,40 +93,187 @@ export const project = z
 					.max(500),
 			})
 			.optional(),
-		n: z.union([z.literal(4), z.literal(6), z.literal(8)]),
+		airframe: label.optional(),
+		n: z.number().int().min(0).max(32),
 		parts: z.array(part).max(128),
 	})
 	.refine(
 		(p) =>
+			validGraph(p) &&
 			new Set(p.parts.map((c) => c.id)).size === p.parts.length &&
 			p.parts.every(
 				(c) =>
-					(c.origin !== "Holybro" ||
-						catalog.some(
-							(v) =>
-								v.origin === "Holybro" &&
-								JSON.stringify({
-									...v,
-									id: c.id,
-									x: c.x,
-									y: c.y,
-									z: c.z,
-									from: c.from,
-								}) === JSON.stringify(c),
+					(c.origin !== "Directory" || directoryMatch(c)) &&
+					(!c.signal ||
+						p.parts.some(
+							(s) =>
+								s.kind === "Controller" && s.id === c.signal && s.id !== c.id,
 						)) &&
+					!loop(p.parts, c) &&
+					(c.origin !== "Reference" ||
+						referenceParts.some((v) => sameRating(v, c))) &&
+					(c.origin !== "Holybro" ||
+						catalog.some((v) => v.origin === "Holybro" && sameRating(v, c))) &&
 					(!c.from ||
 						(load(c) &&
-							p.parts.some((b) => b.kind === "Battery" && b.id === c.from))),
+							p.parts.some((b) => supplies(b, c) && b.id === c.from))),
 			),
 	);
 export type Project = z.infer<typeof project>;
+export function supplies(b: Part, c: Part) {
+	if (b.id === c.id || !load(c)) return false;
+	if (b.kind === "Battery")
+		return (
+			c.kind !== "Motor" ||
+			c.origin === "Synthetic" ||
+			c.origin === "User" ||
+			c.origin === "Reference"
+		);
+	if (roleOf(b) === "ESC") return c.kind === "Motor";
+	if (c.kind === "Motor")
+		return (
+			b.kind === "Controller" &&
+			b.origin === "Reference" &&
+			b.name.startsWith("Air Brushless FC 5IN1")
+		);
+	if (b.kind === "Controller")
+		return (
+			c.kind === "Camera" ||
+			(c.kind === "Load" &&
+				!["Power module", "Distributor", "ESC"].includes(roleOf(c)))
+		);
+	return ["Power module", "Distributor", "Regulator"].includes(roleOf(b));
+}
+function loop(parts: Part[], c: Part) {
+	const seen = new Set<string>();
+	let node: Part | undefined = c;
+	while (node?.from) {
+		if (seen.has(node.id)) return true;
+		seen.add(node.id);
+		const id: string = node.from;
+		node = parts.find((v) => v.id === id);
+	}
+	return false;
+}
+function sameRating(v: Part, c: Part) {
+	return (Object.keys(c) as (keyof Part)[]).every(
+		(k) =>
+			[
+				"id",
+				"x",
+				"y",
+				"z",
+				"from",
+				"signal",
+				...Object.keys(instance),
+			].includes(k) || v[k] === c[k],
+	);
+}
+export const referenceParts = Array.from(
+	new Map(
+		kits.flatMap((k) =>
+			k.items.map(
+				({ url: _, ...item }) =>
+					[
+						JSON.stringify(item),
+						make(item.kind, item.name, { ...item, origin: "Reference" }),
+					] as const,
+			),
+		),
+	).values(),
+);
+
+export function buildKit(kit: Kit, brief: string): Project {
+	const parts: Part[] = [];
+	for (const { url: _, ...item } of kit.items) {
+		const rotor = item.kind === "Motor" || item.kind === "Propeller";
+		for (let i = 0; i < (rotor ? 4 : 1); i++) {
+			const offset = kit.span / Math.sqrt(8);
+			parts.push(
+				make(item.kind, item.name, {
+					...item,
+					origin: "Reference",
+					x: rotor ? (i === 0 || i === 3 ? offset : -offset) : 0,
+					y: rotor
+						? i < 2
+							? offset
+							: -offset
+						: item.kind === "Camera"
+							? kit.span * 0.15
+							: 0,
+				}),
+			);
+		}
+	}
+	return project.parse({ version: 1, name: kit.name, brief, n: 4, parts });
+}
+// Stock mass is valid only for the original multiset of components.
+const stock = kits.map((kit) => ({ kit, parts: buildKit(kit, "").parts }));
+export function stockKit(p: Project) {
+	if (
+		p.n !== 4 ||
+		!p.parts.length ||
+		p.parts.some((c) => c.origin !== "Reference")
+	)
+		return;
+	return stock.find((row) => {
+		if (row.parts.length !== p.parts.length) return false;
+		const remaining = [...row.parts];
+		return p.parts.every((c) => {
+			const i = remaining.findIndex((v) => sameRating(v, c));
+			if (i < 0) return false;
+			remaining.splice(i, 1);
+			return true;
+		});
+	})?.kit;
+}
+export function displayParts(parts: Part[]) {
+	const max = Math.max(
+		...parts.filter((c) => c.kind === "Motor").map((c) => Math.hypot(c.x, c.y)),
+	);
+	if (!max || max >= 100) return parts;
+	const scale = 250 / max;
+	return parts.map((c) => ({
+		...c,
+		x: c.x * scale,
+		y: c.y * scale,
+		z: c.z * scale,
+		diameter: c.diameter ? c.diameter * scale : null,
+	}));
+}
 export const load = (c: Part) =>
-	!["Battery", "Frame", "Propeller"].includes(c.kind);
+	!["Battery", "Frame", "Propeller"].includes(c.kind) &&
+	![
+		"Mechanical",
+		"Harness",
+		"Antenna",
+		"Ground equipment",
+		"Radio spares",
+		"Charger",
+		"Propulsion hardware",
+	].includes(roleOf(c));
 export const source = (c: Part) =>
 	`https://docs.holybro.com/autopilot/pixhawk-6c${c.name.includes("Mini") ? "-mini" : ""}/technical-specification`;
 export const catalog = [
 	...["Aluminum", "Plastic", "Mini A Current", "Mini B"].map((s, i) =>
 		make("Controller", `Pixhawk 6C ${s}`, {
+			terminals:
+				i < 2
+					? [
+							{
+								id: "POWER1",
+								type: "power",
+								direction: "input",
+								pins: ["VDD", "VDD", "CURRENT1", "VOLTAGE1", "GND", "GND"],
+							},
+							{
+								id: "TELEM1",
+								type: "uart",
+								direction: "bidirectional",
+								pins: ["VCC", "TX", "RX", "CTS", "RTS", "GND"],
+							},
+						]
+					: undefined,
 			mass: [59.3, 34.6, 42.4, 46.8][i],
 			max: 6,
 			origin: "Holybro",
@@ -167,19 +330,39 @@ export const sum = (a: Part[], key: "mass" | "amps" | "thrust") =>
 		? a.reduce((s, c) => s + (c[key] ?? 0), 0)
 		: null;
 export const fmt = (x: number | null) =>
-	x === null ? "—" : String(+x.toFixed(2));
+	x === null || !Number.isFinite(x) ? "—" : String(+x.toFixed(2));
 export function analyze(p: Project) {
+	const multirotor =
+		scheme(family(p)) === "rotor" && !family(p).startsWith("Coaxial");
+	const indirect = p.parts.some(
+		(c) =>
+			c.from && p.parts.some((s) => s.id === c.from && s.kind !== "Battery"),
+	);
+	const kit = stockKit(p);
 	const a = p.parts,
-		mass = sum(a, "mass"),
+		mass = kit?.total ?? sum(a, "mass"),
 		motors = a.filter((c) => c.kind === "Motor"),
 		props = a.filter((c) => c.kind === "Propeller");
 	const issues: string[] = [];
-	const cg = mass
-		? (["x", "y", "z"] as const).map(
-				(k) => a.reduce((s, c) => s + c[k] * (c.mass ?? 0), 0) / mass,
-			)
-		: null;
+	if (indirect)
+		issues.push(
+			"Intermediate electronics are present. Direct rail totals exclude downstream loads.",
+		);
+	if (!multirotor)
+		issues.push(
+			"This airframe needs a dedicated clearance and propulsion review.",
+		);
+	const cg =
+		mass && a.every((c) => c.mass !== null)
+			? (["x", "y", "z"] as const).map(
+					(k) => a.reduce((s, c) => s + c[k] * (c.mass ?? 0), 0) / mass,
+				)
+			: null;
 	if (!mass) issues.push("Incomplete mass data");
+	if (kit && !cg)
+		issues.push(
+			"Stock mass includes bundled components. Individual weights and CG are unavailable.",
+		);
 	const aligned =
 		props.length === p.n &&
 		motors.length === p.n &&
@@ -187,7 +370,7 @@ export function analyze(p: Project) {
 			(c) => motors.filter((m) => m.x === c.x && m.y === c.y).length === 1,
 		) &&
 		motors.every((m) => props.some((c) => m.x === c.x && m.y === c.y));
-	if (!aligned)
+	if (multirotor && !aligned)
 		issues.push(
 			"Match one motor and propeller per rotor at the same XY position",
 		);
@@ -199,22 +382,28 @@ export function analyze(p: Project) {
 					gap ?? Infinity,
 					Math.hypot(c.x - d.x, c.y - d.y) - (c.diameter + d.diameter) / 2,
 				);
-	if (gap !== null && gap <= 0) issues.push("Rotor discs touch or overlap");
+	if (multirotor && gap !== null && gap <= 0)
+		issues.push("Rotor discs touch or overlap");
 	if (props.length !== p.n || props.some((c) => !c.diameter)) {
 		gap = null;
-		issues.push("Incomplete rotor geometry");
+		if (multirotor) issues.push("Incomplete rotor geometry");
 	}
 	const thrust = aligned ? sum(motors, "thrust") : null;
-	const ratio = mass && thrust ? thrust / mass : null;
-	if (!ratio || ratio <= 1)
+	const ratio = multirotor && mass && thrust ? thrust / mass : null;
+	if (multirotor && (!ratio || ratio <= 1))
 		issues.push(
 			ratio
 				? "Static thrust does not exceed weight"
 				: "Unknown static thrust ratio",
 		);
 	const loads = a.filter(load);
-	for (const c of loads)
-		if (!c.from) issues.push(`${c.name} · unconnected input`);
+	if (kit && loads.every((c) => !c.from))
+		issues.push(
+			"Integrated wiring is outside the direct DC model. Power and runtime are unavailable.",
+		);
+	else
+		for (const c of loads)
+			if (!c.from) issues.push(`${c.name} · unconnected input`);
 	const rails = a
 		.filter((c) => c.kind === "Battery")
 		.map((b) => {
@@ -243,11 +432,15 @@ export function analyze(p: Project) {
 			};
 		});
 	if (!rails.length) issues.push("Missing power source");
-	const complete = rails.length === 1 && loads.every((c) => c.from);
+	const complete =
+		!p.connections?.length &&
+		!indirect &&
+		rails.length === 1 &&
+		loads.every((c) => c.from);
 	return {
 		mass,
 		cg,
-		gap,
+		gap: multirotor ? gap : null,
 		ratio,
 		issues,
 		rails,
@@ -272,7 +465,7 @@ export function readCSV(text: string) {
 }
 export function errors(rows: [number, number][]) {
 	if (!rows.length) throw Error();
-	const diff = rows.map(([p, m]) => p - m);
+	const diff = rows.map(([p, m]) => m - p);
 	const abs = diff.map(Math.abs);
 	return {
 		diff,

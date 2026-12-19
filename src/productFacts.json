@@ -1,0 +1,5494 @@
+{
+  "Tekko32 F4 4in1 50A ESC(AM32)": {
+    "facts": [
+      "Continuous Current: 50A x4",
+      "Burst Current: 60A x4",
+      "Dimensions: 48x37x6 mm / Weight: 13.8g",
+      "Mounting holes: M4 30.5x30.5mm (M3 grommets included)"
+    ]
+  },
+  "Kakute H7": {
+    "facts": [
+      "Dimension - 35x35mm",
+      "Weight - 8g"
+    ],
+    "mass": 8
+  },
+  "Tekko32 F4 Metal 4in1 65A ESC (AM32)": {
+    "facts": [
+      "Continuous Current: 65A x4",
+      "Burst Current: 75A x4",
+      "Dimensions: 43 x 44mm / Weight: 15.8g",
+      "Mounting holes: M4 30.5x30.5mm (M3 grommets included)"
+    ]
+  },
+  "PM07 Power Module (14S)": {
+    "facts": [
+      "Input voltage: 2S-14S",
+      "Voltage Divider: 18.182",
+      "Dimensions:68*50*10 mm",
+      "Mounting Holes:45*45mm",
+      "Weight: 43.8g"
+    ],
+    "mass": 43.8
+  },
+  "PM06 V2 Power Module": {
+    "facts": [
+      "Input voltage (10S version): 2S-10S",
+      "Input voltage (14S version): 2S-14S",
+      "Voltage Divider: 18.182",
+      "Dimensions: 35x35x5mm",
+      "Mounting hole: 30.5mm*30.5mm",
+      "Weight: 24g"
+    ],
+    "mass": 24
+  },
+  "Micro M8N GPS": {
+    "facts": [
+      "Dimension: 38*38*11mm",
+      "Weight : 20.6g with case"
+    ]
+  },
+  "Durandal": {
+    "facts": [
+      "Dimensions:80*45*20.5mm",
+      "Weight: 68.8g"
+    ],
+    "mass": 68.8
+  },
+  "H-RTK F9P Rover (IST8310 Compass)": {
+    "facts": [
+      "Diameter: 76mm Height: 20mm"
+    ]
+  },
+  "Nano M8 5883 GPS Module": {
+    "facts": [
+      "Weight 7.8 grams without TPU Protective Case Shell"
+    ]
+  },
+  "XBP9X Telemetry Radio": {
+    "facts": [
+      "Supply voltage: 5V DC from USB or 6-position JST-GH (100mW)"
+    ]
+  },
+  "ST VL53L1X Lidar": {
+    "facts": [
+      "Working voltage: 3.3-5v",
+      "Dimensions: 25x10.7x3.2mm",
+      "Weight: 2.4g"
+    ],
+    "mass": 2.4
+  },
+  "Holybro Mini FOC ESC Based on VESC®6": {
+    "facts": [
+      "Continuous Current: 20A",
+      "Burst Current: 40A",
+      "Input Voltage: 48V(8S)",
+      "Size: 18mm*65mm",
+      "Net Weight: 10g/pcs"
+    ]
+  },
+  "Tekko32 F4 4in1 Mini 45A ESC (AM32)": {
+    "facts": [
+      "Size:30 x 39 mm"
+    ]
+  },
+  "Holybro FETtec FC G4 v1.7": {
+    "facts": [
+      "Supply voltage 6-27V (2S-6S Lipo)",
+      "Connector 1: ESC signal 1-4, telemetry, VCC, GND",
+      "Connector 2: ESC signal 5-8 (depending on UAV type 1-4), telemetry, VCC, GND",
+      "Connector type: JST-SH-1mm"
+    ]
+  },
+  "Kakute H7 v2 Stacks": {
+    "facts": [
+      "Dimension - 35x35mm",
+      "Weight - 8g",
+      "Continuous Current: 50A x4",
+      "Burst Current: 60A x4",
+      "Dimensions: 45x37x6mm / Weight: 13.8g",
+      "Mounting holes: M4 30.5x30.5mm (M3 grommets included)",
+      "Continuous Current: 65A x4",
+      "Burst Current: 75A x4",
+      "Dimensions: 43 x 44mm / Weight: 15.8g",
+      "Output Power: 0.5 mW (pit mode), 25 mW, 200 mW, 500 mW, 800 mW",
+      "Input Voltage: 7 to 28 volts (2-6S LiPo) with absolute maximum 42 volts",
+      "Dimensions: 35x25x7mm (Includes USB height)",
+      "Mounting Holes: Standard 30.5mm square to center of holes",
+      "Weight: 9.3g"
+    ]
+  },
+  "Holybro FETTEC FC-G4 Stacks": {
+    "facts": [
+      "Supply voltage 6-27V (2S-6S Lipo)",
+      "Connector 1: ESC signal 1-4, telemetry, VCC, GND",
+      "Connector 2: ESC signal 5-8 (depending on UAV type 1-4), telemetry, VCC, GND",
+      "Connector type: JST-SH-1mm",
+      "Continuous Current: 50A x4",
+      "Burst Current: 60A x4",
+      "Dimensions: 45x37x6mm / Weight: 13.8g",
+      "Mounting holes: M4 30.5×30.5mm (M3 grommets included)",
+      "Continuous Current: 65A x4",
+      "Burst Current: 75A x4",
+      "Dimensions: 43 x 44mm / Weight: 15.8g",
+      "Mounting holes: M4 30.5x30.5mm (M3 grommets included)"
+    ]
+  },
+  "Tekko32 F4 45A ESC (AM32)": {
+    "facts": [
+      "Size: 17.3*34.3*4.5mm",
+      "Weight: 5.8g"
+    ],
+    "mass": 5.8
+  },
+  "Kakute H7 Mini Stacks": {
+    "facts": [
+      "Continuous current: 50A x4",
+      "Burst current: 60A x4",
+      "Dimensions: 46.6x38x6mm / Weight: 15.6g",
+      "Output Power: 0.5 mW (pit mode), 25 mW, 200 mW, 500 mW, 800 mW",
+      "Input Voltage: 7 to 28 volts (2-6S LiPo)",
+      "Dimensions: 30x26mm",
+      "Mounting Holes: Standard 20mm square to center of holes (M3)",
+      "Weight: 3.6g"
+    ]
+  },
+  "PM03D Power Module": {
+    "facts": [
+      "Rated current: 60A",
+      "Dimension: 84*78*12mm (excluding wires)",
+      "Weight: 59g"
+    ],
+    "mass": 59
+  },
+  "Power Distribution Board (PDB) 60A": {
+    "facts": [
+      "Rated Current: 60A"
+    ]
+  },
+  "RadioMaster TX16S Mark II Radio Controller (Mode 2)": {
+    "facts": [
+      "Size: 287x129x184mm",
+      "Weight: 750g (without battery)",
+      "Working current: 400mA",
+      "Working voltage: 6.6-8.4v DC"
+    ]
+  },
+  "RadioMaster R81 Receiver": {
+    "facts": [
+      "Frequency range: 2400-2483.5Mhz",
+      "Power input range: 4.5-6V",
+      "Size: 17*11 mm",
+      "Weight: 2g"
+    ],
+    "mass": 2
+  },
+  "Pixhawk 6C": {
+    "facts": [
+      "Operating Temperature: -25-85°C",
+      "Dimensions: 84.8 * 44 * 12.4 mm",
+      "Weight (Aluminum Case) : 59.3g",
+      "Weight (Plastic Case) : 34.6g",
+      "Power Module: PM02 V3 12S / PM06 14S / PM07 14S"
+    ]
+  },
+  "Kakute H7 V2": {
+    "facts": [
+      "Dimension - 35x35mm",
+      "Weight - 8g"
+    ],
+    "mass": 8
+  },
+  "UART to USB Converter": {
+    "facts": [
+      "Dimensions: 20*32mm",
+      "Weight: 3.4g"
+    ],
+    "mass": 3.4
+  },
+  "PM02 V3 Power Module (12S)": {
+    "facts": [
+      "Input Voltage: 2S-12S",
+      "Voltage Divider: 18.182",
+      "Weight: 20g"
+    ],
+    "mass": 20
+  },
+  "MMCX to SMA Female 200mm Antenna Extension Cable For DJI Air Unit": {
+    "facts": [
+      "Weight: 7g"
+    ],
+    "mass": 7
+  },
+  "PM02D Power Module(2S-12S)": {
+    "facts": [
+      "Input voltage : 2S-12S",
+      "Voltage and current monitor with I2C compatible interface",
+      "Weight: 20g"
+    ],
+    "mass": 20
+  },
+  "PMW3901 Optical Flow Sensor": {
+    "facts": [
+      "Dimension: 14x11x5mm",
+      "Weight: 0.6g",
+      "Power: 3.3~5.2V",
+      "Current: 10mA"
+    ],
+    "mass": 0.6
+  },
+  "Radiomaster TX12 Mark II Radio Controller": {
+    "facts": [
+      "Size: 170*159*108mm",
+      "Weight: 363g",
+      "Frequency: 2.400GHZ-2.480GHZ",
+      "Working Current: 320mA@8.4V (ELRS) / 180mA@8.4V (CC2500)",
+      "Voltage Range: 6.6-8.4v DC"
+    ],
+    "mass": 363
+  },
+  "RadioMaster Boxer Radio Controller": {
+    "facts": [
+      "Size: 235*178*77mm",
+      "Weight: 532.5g",
+      "Frequency: 2.400GHz-2.480GHz",
+      "Voltage Range: 6.6-8.4V DC"
+    ],
+    "mass": 532.5
+  },
+  "DroneCAN H-RTK F9P Helical": {
+    "facts": [
+      "Diameter: 80mm Height: 20mm"
+    ]
+  },
+  "DroneCAN H-RTK F9P Rover": {
+    "facts": [
+      "Diameter: 80mm Height: 20mm"
+    ]
+  },
+  "Fixed Carbon Fiber GPS mount": {
+    "facts": [
+      "Weight: 16.6g",
+      "Weight: 14.5g"
+    ]
+  },
+  "PM06D Power Module (14S)": {
+    "facts": [
+      "Input voltage: 2S- 14S",
+      "Voltage and current monitor with I2C compatible interface",
+      "Connector Outputs: 5.2V and 3A max",
+      "Weight: 24.5g"
+    ],
+    "mass": 24.5
+  },
+  "DroneCAN M9N GPS": {
+    "facts": [
+      "Diameter: 54mm, Thickness: 14.5mm"
+    ]
+  },
+  "RadioMaster R86C V2 Receiver": {
+    "facts": [
+      "Frequency range: 2400-2483.5Mhz",
+      "Power input range: 4.5-8.4V (4.5-6.6V when using SBUS)",
+      "Range: more than 1km",
+      "Size: 45x21.2x12.7mm",
+      "Weight: 8 grams"
+    ],
+    "mass": 8
+  },
+  "Kakute H7 v1.5 Stacks": {
+    "facts": [
+      "Dimension - 35x35mm",
+      "Weight - 8g"
+    ]
+  },
+  "Kakute F4 V2.4 (MPU6000)": {
+    "facts": [
+      "Dimension - 37x37mm",
+      "Weight – 7g"
+    ]
+  },
+  "Kakute F4 V2.4 Stacks": {
+    "facts": [
+      "Dimension - 37x37mm",
+      "Weight – 7g"
+    ]
+  },
+  "Tekko32 F4 4in1 60A ESC (AM32)": {
+    "facts": [
+      "Continuous Current Rating of 60 Amps",
+      "Continuous Current: 60A x4",
+      "Burst Current: 70A x4",
+      "Dimensions: 48x37x6mm / Weight: 15.7g",
+      "Mounting holes: M4 30.5x30.5mm (M3 grommets included)"
+    ]
+  },
+  "Tekko32 F4 4in1 Mini 50A ESC (AM32)": {
+    "facts": [
+      "Continuous current: 50A x4",
+      "Burst current: 60A x4",
+      "Dimensions: 32 x 40 mm"
+    ]
+  },
+  "Kakute H743-Wing": {
+    "facts": [
+      "Input voltage range: 10~36V (3~8S LiPo)",
+      "Current Sense: 90A continuous, 220A peak. (Scale 275 in INAV, 36 A/V in ArduPilot)",
+      "Continuous current 2 Amps, 3A Peak",
+      "Voltage adjustable, 6V Default, 8V option with Jumper pad",
+      "Continuous current 6 Amps, 8A Peak",
+      "Continuous current: 200mA",
+      "Dimensions: 45x 30 x 13.5 mm",
+      "Weight: 28g with USB extender"
+    ]
+  },
+  "40cm Antenna Extension Cable For Telemetry Radio": {
+    "facts": [
+      "Weight: 11g"
+    ],
+    "mass": 11
+  },
+  "Kakute G4 AIO FC w/ 35A ESC (AM32)": {
+    "facts": [
+      "Input Voltage: 2S-6S",
+      "Dimension - 33x33mm",
+      "Weight - 7.5g"
+    ],
+    "mass": 7.5
+  },
+  "Atlatl HV V2 VTX - 1.2GHz 1W": {
+    "facts": [
+      "Output Power: 0.5 mW (pit mode), 25 mW, 200 mW, 1000 mW",
+      "Input Voltage: 2-8S LiPo",
+      "Dimensions: 35x35x9mm (Including connector)",
+      "Mounting Holes: Standard 30.5mm square to center of holes",
+      "Weight: 9.3g (VTX Only)"
+    ]
+  },
+  "Kakute F722 Flight Controller": {
+    "facts": [
+      "Dimensions: 3 5 x3 5 mm",
+      "Mounting Holes: Standard 30. 5 x 30.5",
+      "Weight: 8g"
+    ],
+    "mass": 8
+  },
+  "Pixhawk 6X Pro": {
+    "facts": [
+      "Operating Temperature: -25-85°C"
+    ]
+  },
+  "Kakute F722 Stacks": {
+    "facts": [
+      "Dimensions: 3 5 x3 5 mm",
+      "Mounting Holes: Standard 30. 5 x 30.5 mm",
+      "Weight: 8g"
+    ]
+  },
+  "Pixhawk 4": {
+    "facts": [
+      "Power module output: 4.9~5.5V",
+      "Operating Temperature: -40-85°C",
+      "Dimensions: 44x84x12mm",
+      "Weight(plastic case): 31.2g",
+      "Weight(aluminum case): 48.5g",
+      "Power Module: PM02 V3 12S / PM07 14S"
+    ]
+  },
+  "Pixhawk 6X": {
+    "facts": [
+      "Operating Temperature: -25-85°C"
+    ]
+  },
+  "PM08-CAN Power Module 14S, 200A": {
+    "facts": [
+      "Voltage input: 7~60.9V (2S~14S)",
+      "Continuous current:200A",
+      "Voltage accuracy: ±0.1V",
+      "Current accuracy: ±5%",
+      "Temperature accuracy:±1℃",
+      "Power port output: 5.3V/3A each port",
+      "Operating temperature:-25℃~85℃",
+      "Size: 45mm×41mm×26mm (Not Include Cable)",
+      "Weight: 185g (Include Cable)"
+    ]
+  },
+  "Power Adapter for Jetson Orin (15V /4.3A)": {
+    "facts": [
+      "Rated current: 4.34A",
+      "Current range: 0~ 4.34A",
+      "Rated power: 65.1W",
+      "Voltage accuracy: ±3%",
+      "Dimension: 65x62x30mm (Cable 1.5m)",
+      "Weight:211g"
+    ],
+    "mass": 211
+  },
+  "Kakute F405-Wing Mini": {
+    "facts": [
+      "Input voltage range: 7.4~ 36V (2~ 8S LiPo)",
+      "Continuous current 3 Amps, 4.8A Peak",
+      "Voltage adjustable, 5.3V Default, 7.2V option with Jumper pad",
+      "Continuous current: 150mA",
+      "Dimensions: 25x 30 x 20 mm",
+      "Weight: 17g with USB extension board"
+    ]
+  },
+  "High Precision DroneCAN Airspeed Sensor - DLVR": {
+    "facts": [
+      "Working Voltage: 4.75~5.25V",
+      "Current Consumption: ~100mA",
+      "Dimensions: 29 x 35.5 x 16.5 mm (module), 91.5 x 28 x 30 mm (Pitot tube)",
+      "Weight: 38.3g (Includes Pitot tube and tubing)",
+      "Operating Temperature: -20 to 85℃"
+    ]
+  },
+  "H-RTK ZED-F9P Rover (IP66, RM3100 Compass)": {
+    "facts": [
+      "Diameter: 78mm Height: 22mm"
+    ]
+  },
+  "Tekko32 F4 4in1 Mini 50A ESC(AM32)": {
+    "facts": [
+      "Continuous current: 50A x4",
+      "Burst current: 60A x4",
+      "Dimensions: 46.6x38x6mm / Weight: 15.6g"
+    ]
+  },
+  "High-Precision Vertical Array Patch Antennas (IP67)": {
+    "facts": [
+      "Working voltage: +3.3V～+12VDC",
+      "Working current: ≤60mA",
+      "Weight: ≤180g",
+      "Connector type: SMA-J, RG316 black cable",
+      "Working temperature: -40℃～+85℃"
+    ]
+  },
+  "Pixhawk 6C Mini": {
+    "facts": [
+      "Operating temperature: -25 ~ 85°c",
+      "Dimensions (Model A Legacy) : 53.3 * 39 * 16.5 mm",
+      "Dimensions (Model A Current): 54.3x39x17.5 mm",
+      "Dimensions (Model B): 58.3 x 39 x 18.2 mm",
+      "Weight (Model A Legacy): 39.2g",
+      "Weight (Model A Current): 42.4g",
+      "Weight (Model B): 46.8g"
+    ]
+  },
+  "Kakute H7 Mini": {
+    "facts": [
+      "Dimension - 31x30x6mm",
+      "Weight – 5.5g"
+    ]
+  },
+  "H-RTK NEO-F9P Rover (IP66, RM3100 Compass)": {
+    "facts": [
+      "Diameter: 61.99mm, Height: 21mm"
+    ]
+  },
+  "H-Flow (Optical Flow and Distance Sensor Module)": {
+    "facts": [
+      "Weight: 15.2g (3.5g without casing)"
+    ]
+  },
+  "Power Distribution Board (PDB) 300A - Top Entry": {
+    "facts": [
+      "Power Distribution Board (PDB) 300A - Top Entry",
+      "Power Distribution Board (PDB) 300A - Side Entry",
+      "Continuous Current: 300A",
+      "Burst Current: 1000A"
+    ]
+  },
+  "Power Distribution Board (PDB) 300A - Side Entry": {
+    "facts": [
+      "Power Distribution Board (PDB) 300A - Top Entry",
+      "Power Distribution Board (PDB) 300A - Side Entry",
+      "Continuous Current: 300A",
+      "Burst Current: 1000A"
+    ]
+  },
+  "High-Precision Aviation Antenna (HANT-X601A)": {
+    "facts": [
+      "Working voltage: +3.3V～+12VDC",
+      "Working current: ≤45mA",
+      "Weight: ≤200g",
+      "Working temperature: -40℃～+85℃"
+    ]
+  },
+  "SiK Telemetry Radio - Long Range": {
+    "facts": [
+      "Supply voltage: 7~28V DC via XT30"
+    ]
+  },
+  "Zephyr ELRS Gemini X dual band receiver": {
+    "facts": [
+      "Input Voltage: DC 4-7V",
+      "Current Rating: 5V/350mA(Max)",
+      "Connector: SH1.0",
+      "Dimension (w/o antenna): 16 x 27 x 5mm",
+      "Weight: 2.3g(w/o antenna)/11g(w/ antenna)"
+    ]
+  },
+  "PWM EXT Board": {
+    "facts": [
+      "Product weight: 10 grams."
+    ]
+  },
+  "H-RTK F9P Base": {
+    "facts": [
+      "Diameter: 76mm Height: 20mm"
+    ]
+  },
+  "H-RTK F9P Helical (IST8310 Compass)": {
+    "facts": [
+      "Diameter: 76mm Height: 20mm"
+    ]
+  },
+  "Propeller pack": {
+    "facts": [
+      "Size: 45 mm"
+    ]
+  },
+  "7 mm DC-motor": {
+    "facts": [
+      "Diameter: 7.0 mm",
+      "Shaft diameter: 0.8 mm",
+      "Weight: 2.7 g",
+      "Kv: 14 000 rpm/V",
+      "Rated voltage: 4.2 V",
+      "Rated current: 1000mA"
+    ],
+    "mass": 2.7
+  },
+  "Battery holder deck": {
+    "facts": [
+      "Weight: 0.4g",
+      "Size (WxHxD): 28x28x4mm"
+    ]
+  },
+  "4 x 7 mm DC-motor pack for Crazyflie 2.X": {
+    "facts": [
+      "Diameter: 7.0 mm",
+      "Shaft diameter: 0.8 mm",
+      "Weight: 2.7 g",
+      "Kv: 14 000 rpm/V",
+      "Rated voltage: 4.2 V",
+      "Rated current: 1000mA"
+    ]
+  },
+  "SD-card deck": {
+    "facts": [
+      "Weight: 1.7g",
+      "Size (WxHxD): 21x28x4mm"
+    ],
+    "mass": 1.7
+  },
+  "Z-ranger deck": {
+    "facts": [
+      "Weight: 1.6g",
+      "Size (WxHxD): 21x28x4mm"
+    ],
+    "mass": 1.6
+  },
+  "Flow deck": {
+    "facts": [
+      "Weight: 1.6g",
+      "Size (WxHxD): 21x28x4mm"
+    ],
+    "mass": 1.6
+  },
+  "Flow breakout board": {
+    "facts": [
+      "Power supply and IO 3V - 5V compatible"
+    ]
+  },
+  "250mAh LiPo battery": {
+    "facts": [
+      "Operating Temperature: 0~45°C (Charging) / 0~60°C (Discharging)",
+      "Connector: Molex 51005-2P (Pin 1 positive)",
+      "Capacity: 250mAh",
+      "Nominal voltage: 3.7 V (1 Cell)",
+      "Weight: 7.1g",
+      "Size (WxHxD): 20x7x30mm (not including cable)"
+    ],
+    "mass": 7.1
+  },
+  "4 x 7x20 mm DC-motor pack for Crazyflie 2.X (thrust upgrade)": {
+    "facts": [
+      "Diameter: 7.0 mm",
+      "Shaft diameter: 1 mm",
+      "Weight: 3.6 g",
+      "Kv: 13 000 rpm/V (±15%)",
+      "Rated voltage: 3.4V DC",
+      "Rated current: 2600mA (max)"
+    ]
+  },
+  "Propeller 47-17 (4CCW+4CW) (green)": {
+    "facts": [
+      "Diameter: 47 mm",
+      "Pitch: 17 mm",
+      "Weight: 0.3 g"
+    ]
+  },
+  "Propeller 47-17 (4CCW+4CW) (black)": {
+    "facts": [
+      "Diameter: 47 mm",
+      "Pitch: 17 mm",
+      "Weight: 0.3 g"
+    ]
+  },
+  "350mAh LiPo battery": {
+    "facts": [
+      "Operating Temperature: 0~45°C (Charging) / 0~60°C (Discharging)",
+      "Capacity: 350mAh",
+      "Nominal voltage: 3.7 V (1 Cell)",
+      "Connector: Molex 51005-2P (Pin 1 positive)",
+      "Weight: 9.1g",
+      "Size (WxHxD): 20x8x33mm (not including cable)"
+    ],
+    "mass": 9.1
+  },
+  "HQ Ultralight prop 51MMX2-1MM Light Grey (2CW+2CCW)": {
+    "facts": [
+      "Pitch : 23 mm (0.9 inch)",
+      "Weight :0.36 g"
+    ]
+  },
+  "Propeller 55-35 (4CCW+4CW) (green)": {
+    "facts": [
+      "Diameter (mm): 55",
+      "Pitch (mm): 35",
+      "Weight (g): 0.33"
+    ]
+  },
+  "Propeller 55-35 (4CCW+4CW) (black)": {
+    "facts": [
+      "Diameter (mm): 55",
+      "Pitch (mm): 35",
+      "Weight (g): 0.33"
+    ]
+  },
+  "Crazyflie 2.1 Brushless: 08028-10000KV brushless motor": {
+    "facts": [
+      "Internal resistance (mOhm): 520",
+      "Shaft Diameter (mm) Ø1.0*L5.0",
+      "Rated Voltage (V): 4.2 (1S)",
+      "Weight with cable (g): 2.3"
+    ]
+  },
+  "Crazyflie 2.1 Brushless charging dock": {
+    "facts": [
+      "Weight: 86 g",
+      "Diameter: 125 mm",
+      "Weight: 240 g",
+      "Size (WxHxD): 40x64x34 mm (without cable and plug)"
+    ]
+  },
+  "250mAh LiPo battery including 500mA USB charger": {
+    "facts": [
+      "Operating Temperature: 0~45°C (Charging) / 0~60°C (Discharging)",
+      "Connector: Molex 51005-2P (Pin 1 positive)",
+      "Capacity: 250mAh",
+      "Nominal voltage: 3.7 V (1 Cell)",
+      "Weight: 7.1g",
+      "Size (WxHxD): 20x7x30mm (not including cable)"
+    ]
+  },
+  "Lighthouse V2 base station": {
+    "facts": [
+      "Weight: 266g",
+      "Size (WxHxD): 80x74x63mm",
+      "Weight: 240 g",
+      "Size (WxHxD): 40x64x34mm (without cable and plug)",
+      "Weight: 44 g"
+    ]
+  },
+  "Spare battery cable": {
+    "facts": [
+      "Connector: Molex 51006 (gold-plated)",
+      "Weight: 0.4 g"
+    ],
+    "mass": 0.4
+  },
+  "Crazyflie® WiFi Camera Deck": {
+    "facts": [
+      "Weight: 5g",
+      "Dimensions: 22 x 53 mm"
+    ],
+    "mass": 5
+  },
+  "F3 EVO Brushed Flight Controller (Frsky Rx)": {
+    "facts": [
+      "Size: 26mm x 26mm,fully compatible with the Inductrix quad frame and mounting pattern",
+      "Weight: 2.8g"
+    ],
+    "mass": 2.8
+  },
+  "31mm 3-blade Micro Whoop Propellers (0.8mm shaft 4 Sets)": {
+    "facts": [
+      "Weight (2CW+2CCW): 1.00(g) = 0.035(oz)"
+    ]
+  },
+  "7x20mm 17500KV Brushed Motors (2CW+2CCW)": {
+    "facts": [
+      "Weight: about 3.5g",
+      "shaft diameter: 1.0mm",
+      "weight: about 3.5g",
+      "connector: JST 1.25mm plug"
+    ]
+  },
+  "Z01 AIO Camera 5.8G 25mW VTX": {
+    "facts": [
+      "Output power: 25mW",
+      "Supply Voltage: 2.9-5.5v",
+      "Size : 47*14.8*12.5 mm",
+      "Weight: 4.3g/4.79g"
+    ]
+  },
+  "H01 AIO Camera 5.8G 25mW VTX": {
+    "facts": [
+      "Output power: 25mW",
+      "Supply Voltage: 2.9-5.5v",
+      "Size : 47 * 14.8 * 12.5 mm",
+      "Weight: 3.6g",
+      "Frequency: 5.8GHz 5 bands 40 channels, with Raceband: 5362~5945MHz",
+      "Operating Temperature: -10℃~+60℃",
+      "Frequency Stability: ±100KHz (Typ.)",
+      "Frequency precision: ±200KHz (Typ.)"
+    ]
+  },
+  "1S LiPo Battery Voltage Tester": {
+    "facts": [
+      "Voltage cut off: DC 2-5.5V",
+      "Voltage range: DC 2-5.5V(1S)",
+      "Weight: 4.5g",
+      "Dimensions: 37*16*11mm"
+    ],
+    "mass": 4.5
+  },
+  "PH2.0 Connector 1S Lipo LiHV Charger Board": {
+    "facts": [
+      "Weight: 36g"
+    ]
+  },
+  "F3 Brushed Flight Controller (NO Receiver + OSD)": {
+    "facts": [
+      "Power Cable: 55mm, with JST-PH 2.0 connector, AKA PowerWhoop connector",
+      "Weight: 3.0g"
+    ],
+    "mass": 3
+  },
+  "1735 4-Blades PC Propellers (4 PCS)": {
+    "facts": [
+      "Mounting hole: 1.5mm",
+      "Weight: 0.8g per piece"
+    ]
+  },
+  "F3 Brushed Flight Controller (Frsky Rx + OSD)": {
+    "facts": [
+      "Size: 26mm x 26mm,fully compatible with the Inductrix quad frame and mounting pattern",
+      "Power Cable: 55mm, with JST-PH 2.0 connector, AKA PowerWhoop connector",
+      "Weight: 3.2g"
+    ],
+    "mass": 3.2
+  },
+  "JST-PH 2.0 PowerWhoop Power Cable Pigtail": {
+    "facts": [
+      "Connector : Female JST-PH 2.0, AKA PowerWhoop Female"
+    ]
+  },
+  "H02 AIO Camera 5.8G 25mW VTX OSD": {
+    "facts": [
+      "Output power: 25mW",
+      "Supply Voltage: 2.9-5.5v",
+      "Size : 47 * 14.8 * 12.5 mm",
+      "Weight: 3.6g",
+      "Power consumption: 200~215MA5V DCIN",
+      "Frequency: 5.8GHz 5 bands 40 channels, with Raceband: 5362~5945MHz",
+      "Operating Temperature: -10℃~+60℃",
+      "Frequency Stability: ±100KHz (Typ.)",
+      "Frequency precision: ±200KHz (Typ.)"
+    ]
+  },
+  "F3 Brushed Flight Controller (DSMX Rx + OSD)": {
+    "facts": [
+      "Size: 26mm x 26mm,fully compatible with the Inductrix quad frame and mounting pattern",
+      "Power Cable: 55mm, with JST-PH 2.0 connector, AKA PowerWhoop connector",
+      "Weight: 3.2g"
+    ],
+    "mass": 3.2
+  },
+  "8x20mm 15000KV Brushed Motors (2CW+2CCW)": {
+    "facts": [
+      "Weight: about 3.5g",
+      "shaft diameter: 1.0mm",
+      "weight: about 3.5g",
+      "connector: JST 1.25mm plug"
+    ]
+  },
+  "AlienWhoop F4 Brushed Flight Controller": {
+    "facts": [
+      "Power Cable: 55mm, with JST-PH 2.0 connector, AKA PowerWhoop connector",
+      "Weight: 3.5g"
+    ],
+    "mass": 3.5
+  },
+  "40mm 3-blade Micro Whoop Propellers (1.0mm shaft 4 Sets)": {
+    "facts": [
+      "Weight (2CW+2CCW): 1.00(g) = 0.035(oz)"
+    ]
+  },
+  "F3 Brushless 1S Flight Controller (ESC + OSD)": {
+    "facts": [
+      "Power Cable: 55mm, with JST-PH 2.0 connector, AKA PowerWhoop connector",
+      "Weight: 3.2g",
+      "Power supply: 1S",
+      "Current: 5A continuous and peak 6A (3 seconds)"
+    ],
+    "mass": 3.2
+  },
+  "Flysky RX2A Pro Receiver for Micro Drone(Upgraded)": {
+    "facts": [
+      "Power input: 4.0V~6.0V",
+      "Current: 30MA",
+      "Size: 10*16.6mm",
+      "Weight: 0.88g"
+    ],
+    "mass": 0.88
+  },
+  "TX02 Radio Transmitter (Frsky Version)": {
+    "facts": [
+      "Frequency Range: 2403MHz - 2447MHz",
+      "Weight: 240g"
+    ],
+    "mass": 240
+  },
+  "31mm 3-blade Micro Whoop Propellers (0.8mm Shaft)": {
+    "facts": [
+      "Weight (2CW+2CCW): 1.00(g) = 0.035(oz)"
+    ]
+  },
+  "0703 1S Brushless Motors": {
+    "facts": [
+      "Weight: 2.1g ( with connector)",
+      "KV (rpm/V): 15000KV / 19000KV",
+      "Voltage: 3.7-7.4V",
+      "Power: 6.7-28W"
+    ]
+  },
+  "8.5x20mm 16000KV Brushed Motors (2CW+2CCW)": {
+    "facts": [
+      "Weight: about 5.2g",
+      "shaft diameter: 1.0mm",
+      "weight: about 5.2g",
+      "connector: JST 1.25mm plug"
+    ]
+  },
+  "31mm 4-blade Micro Whoop Propellers (1.0mm Shaft)": {
+    "facts": [
+      "Weight (2CW+2CCW): 1.20(g) = 0.04(oz)"
+    ]
+  },
+  "BETAFPV Lite Brushed Flight Controller V3": {
+    "facts": [
+      "Power Cable: 55mm, with BT2.0 connector",
+      "Weight: 3.2g"
+    ],
+    "mass": 3.2
+  },
+  "31mm 4-blade Micro Whoop Propellers (0.8mm shaft)": {
+    "facts": [
+      "Weight (2CW+2CCW): 1.00(g) = 0.035(oz)"
+    ]
+  },
+  "0603 1S Brushless Motors": {
+    "facts": [
+      "Dimension: 9*9*15.4mm",
+      "Weight: 1.8g ( with connector)",
+      "KV (rpm/V): 16000KV / 19000KV",
+      "Voltage: 3.7V",
+      "Power: 6.7-28W"
+    ]
+  },
+  "0705 15000KV Brushless Motors": {
+    "facts": [
+      "Weight: 2.5g ( with connector)",
+      "KV (rpm/V): 15000KV",
+      "Power: 5.6-11.1W"
+    ]
+  },
+  "F3 Brushed Flight Controller (Frsky Rx + OSD V2)": {
+    "facts": [
+      "Size: 26mm x 26mm,fully compatible with the Inductrix quad frame and mounting pattern",
+      "Power Cable: 55mm, with JST-PH 2.0 connector, AKA PowerWhoop connector",
+      "Weight: 3.5g"
+    ],
+    "mass": 3.5
+  },
+  "F4 Brushed Flight Controller (Frsky Rx / No RX)": {
+    "facts": [
+      "Size: 26mm x 26mm,fully compatible with the Inductrix quad frame and mounting pattern",
+      "Power Cable: 55mm, with JST-PH 2.0 connector, AKA PowerWhoop connector",
+      "Weight: 3.7g"
+    ],
+    "mass": 3.7
+  },
+  "FrSky Taranis X-Lite 2.4GHz Radio Transmitter": {
+    "facts": [
+      "Weight: 308g/ 376g (with battery)",
+      "Operating Voltage Range: 6.0 ~ 8.4V",
+      "Operating Current: 190mA@7.4V",
+      "Operating Temperature: -20 ~ 60℃"
+    ]
+  },
+  "FrSky XM+ SBUS Mini Receiver (Repair Component)": {
+    "facts": [
+      "Dimension: 21.5x12x3.5mm(LxWxH)",
+      "Weight: 1.6g",
+      "Operating Voltage Range: 3.7~10V",
+      "Operating Current: 30mA@5V"
+    ]
+  },
+  "BETAPFV Customized EOSV2 FPV Camera NTSC": {
+    "facts": [
+      "Power Input: 3.3-9V",
+      "Dimension: 14*14*16mm",
+      "Net weight: 3.5g"
+    ],
+    "mass": 3.5
+  },
+  "AC900 Dual Mode Receiver (FrSky & FUTABA)": {
+    "facts": [
+      "Rated voltage: 4.0-6.0V",
+      "Size: 10 x 16.5mm",
+      "Weight: 0.9g only"
+    ]
+  },
+  "1103 Brushless Motors": {
+    "facts": [
+      "Shaft diameter is 1.5mm, convenient installation with Micro JST-1.25 3-pin connector",
+      "KV (rpm/V): 8000 / 11000 / 15000"
+    ]
+  },
+  "F4 1S Brushless Flight Controller ( Frsky RX )": {
+    "facts": [
+      "Weight Comparison between Betafpv F4 1S FC and Creazybee F3 FC",
+      "Power Cable: 55mm, with JST-PH 2.0 connector, AKA PowerWhoop connector",
+      "Weight: 3.3g",
+      "Power supply: 1S",
+      "Current: 5A continuous and peak 6A (3 seconds)"
+    ]
+  },
+  "BETAFPV 1200TVL Camera": {
+    "facts": [
+      "Output power: 25mW",
+      "Supply Voltage: 2.9-5.5v",
+      "Size: 15*14 mm",
+      "Weight: 4.2g",
+      "Weight: 1.4g"
+    ]
+  },
+  "PH2.0 300mAh 1S 30C Battery (8PCS)": {
+    "facts": [
+      "Capacity: 300mAh",
+      "Voltage: 4.35V",
+      "Dimension: 63*11*6mm",
+      "Connector: JST-PH2.0",
+      "Weight: 8.3g"
+    ]
+  },
+  "Z02 AIO Camera 5.8G VTX (Pin-Connected Version)": {
+    "facts": [
+      "Output power: 0mW, 25mW and 200mW (Adjustable)",
+      "Supply Voltage: 2.9-5.5V",
+      "Size : 27*17*14 mm",
+      "Weight: 4.7g",
+      "Frequency: 5.8GHz 6 bands 48 channels, with Raceband: 5362~5945MHz",
+      "Frequency group A~F selected still touch up to 2 secs",
+      "Power switch with long touch up to 5 secs."
+    ],
+    "mass": 4.7
+  },
+  "F405 Brushless Flight Controller": {
+    "facts": [
+      "Size: 26mm x 26mm, whoop mounting pattern",
+      "Weight: 2.7g",
+      "Input voltage: 2S-3S lipo"
+    ],
+    "mass": 2.7
+  },
+  "DSMX Micro Receiver": {
+    "facts": [
+      "Input power: 5V",
+      "Resolution: 2048",
+      "Working current: 60MA",
+      "Weight: 0.6 g"
+    ],
+    "mass": 0.6
+  },
+  "F3 Brushed Flight Controller (Flysky Rx + OSD V1)": {
+    "facts": [
+      "Size: 26mm x 26mm,fully compatible with the Inductrix quad frame and mounting pattern",
+      "Power Cable: 55mm, with JST-PH 2.0 connector, AKA PowerWhoop connector",
+      "Weight: 3.7g"
+    ],
+    "mass": 3.7
+  },
+  "Beta75X Whoop Frame": {
+    "facts": [
+      "Weight: 7.3g"
+    ]
+  },
+  "40mm 4-blade 2S Whoop Propellers (1.5mm Shaft Hole)": {
+    "facts": [
+      "Weight (2CW+2CCW): 2.4g"
+    ]
+  },
+  "2S Whoop Cable Pigtail (JST-PH 2.0)": {
+    "facts": [
+      "Connector : Female JST-PH 2.0, AKA PowerWhoop Female"
+    ]
+  },
+  "2S Whoop Cable Pigtail (XT30)": {
+    "facts": [
+      "Connector : Male XT30 power cables"
+    ]
+  },
+  "Beta65X / Beta65 Pro 2 Micro Whoop Frame": {
+    "facts": [
+      "Weight: 3.6g"
+    ]
+  },
+  "300mAh 2S 45C Lipo Battery (2PCS)": {
+    "facts": [
+      "Weight: 18.4g",
+      "Size: 45*17*12 mm",
+      "Connector: XT30 with 18AWG silicone wire"
+    ]
+  },
+  "F4 Brushed Flight Controller (No Rx + OSD)": {
+    "facts": [
+      "Size: 26mm x 26mm,fully compatible with the Inductrix quad frame and mounting pattern",
+      "Power Cable: 55mm, with JST-PH 2.0 connector, AKA PowerWhoop connector",
+      "Weight: 3.7g"
+    ],
+    "mass": 3.7
+  },
+  "7x16mm Brushed Motors (2CW+2CCW)": {
+    "facts": [
+      "Weight is 2.95g per motor (including cables and connector)",
+      "Size: 7x16mm",
+      "Shaft Diameter: 0.8mm",
+      "Weight: 2.95g per motor(including cables and connector)",
+      "Voltage: 3.7V",
+      "Connector: JST 1.25mm 2P connector"
+    ]
+  },
+  "65mm Micro Whoop Frame for 7x16mm Motors Version 4": {
+    "facts": [
+      "Weight: 3.7g"
+    ]
+  },
+  "Z02 AIO Camera 5.8G VTX (Wire-Connected Version)": {
+    "facts": [
+      "FOV:H:120°/V:100°",
+      "Output power: 0mW, 25mW and 200mW (Adjustable)",
+      "Supply Voltage: 2.9-5.5V",
+      "Size : 27*17*14 mm",
+      "Weight: 4.2g",
+      "Frequency: 5.8GHz 6 bands 48 channels, with Raceband: 5362~5945MHz",
+      "Frequency group A~F selected still touch up to 2 secs",
+      "Power switch with long touch up to 5 secs."
+    ],
+    "mass": 4.2
+  },
+  "550mAh 1S Lipo HV Battery (4PCS)": {
+    "facts": [
+      "Capacity: 550mAh",
+      "Size: 15x7.5x57mm",
+      "Weight: 12.88g"
+    ]
+  },
+  "650mAh 1S 50C HV Battery (4 PCS)": {
+    "facts": [
+      "Capacity: 650mAh",
+      "Voltage: 3.8V",
+      "Dimension: 61mm * 15mm * 7.5mm",
+      "Connector: JST-PH2.0",
+      "Weight: 14g"
+    ]
+  },
+  "350mAh 2S 35C Lipo Battery (2PCS)": {
+    "facts": [
+      "Weight: 20g",
+      "Size: 57.8x16.3x12mm",
+      "Connector: XT30 with 20AWG silicone wire"
+    ]
+  },
+  "F4 1S Brushless Flight Controller (No RX+OSD)": {
+    "facts": [
+      "Weight Comparison between F4 1S Brushless FC and Creazybee F3 FC",
+      "Power Cable: 55mm, with JST-PH 2.0 connector, AKA PowerWhoop connector",
+      "Weight: 3.3g",
+      "Power supply: 1S",
+      "Current: 5A continuous and peak 6A (3 seconds)"
+    ]
+  },
+  "F4 Brushed Flight Controller (SPI FUTABA RX + OSD)": {
+    "facts": [
+      "Size: 26mm x 26mm,fully compatible with the Inductrix quad frame and mounting pattern",
+      "Power Cable: 55mm, with JST-PH 2.0 connector, AKA PowerWhoop connector",
+      "Weight: 3.7g"
+    ],
+    "mass": 3.7
+  },
+  "BETAFPV LED Board (2PCS)": {
+    "facts": [
+      "Size: 23.5mm × 11.4mm",
+      "Voltage: 3.3～5.2V DC",
+      "Weight: 1.0g"
+    ]
+  },
+  "T01 AIO Camera 25mW 5.8G": {
+    "facts": [
+      "Output power: 25mW",
+      "Supply Voltage: 2.5-5.5v",
+      "Size : 32 * 10 * 11 mm",
+      "Weight: 3.3g",
+      "Power consumption: 220~400mA@ 3.0-5.0V",
+      "Frequency: 5.8GHz 5 bands 40 channels",
+      "Operating Temperature: -10℃~+60℃",
+      "Frequency Stability: ±100KHz (Typ.)",
+      "Frequency precision: ±200KHz (Typ.)"
+    ],
+    "mass": 3.3
+  },
+  "F4 Brushed Flight Controller (DSMX Rx + OSD)": {
+    "facts": [
+      "Power Cable: 55mm, with JST-PH 2.0 connector, AKA PowerWhoop connector",
+      "Weight: 3.8g"
+    ],
+    "mass": 3.8
+  },
+  "F4 1-2S AIO Brushless Flight Controller": {
+    "facts": [
+      "Power Cable: 55mm, with 2pcs JST-PH 2.0 connector, AKA PowerWhoop connector",
+      "Weight: 4.5g",
+      "Power supply: 1-2S"
+    ],
+    "mass": 4.5
+  },
+  "Beta75 Pro 2 Whoop Frame": {
+    "facts": [
+      "Weight: 5.5g"
+    ],
+    "mass": 5.5
+  },
+  "1105 Brushless Motors": {
+    "facts": [
+      "Shaft Diameter: 1.5mm",
+      "Weight: about 20g (4 pcs)",
+      "Weight: about 5.2g (1 pc)",
+      "KV (rpm/V): 6000 / 5000"
+    ]
+  },
+  "F4 Brushless Flight Controller and ESC (BLHeli_32)": {
+    "facts": [
+      "Size: 26mm x 26mm, whoop mounting pattern",
+      "Weight: 2.7g",
+      "Input voltage: 2-3S lipo"
+    ],
+    "mass": 2.7
+  },
+  "Gemfan 40mm 4-Blade Propellers (1.0mm Shaft)": {
+    "facts": [
+      "Weight (2CW+2CCW): 2.40(g)"
+    ]
+  },
+  "Gemfan 40mm 4-Blade Propellers (1.5mm Shaft)": {
+    "facts": [
+      "Weight (2CW+2CCW): 2.2(g)"
+    ]
+  },
+  "Gemfan 40mm 3-Blade Propellers (1.5mm Shaft)": {
+    "facts": [
+      "Weight (2CW+2CCW): 1.94g/set"
+    ]
+  },
+  "Gemfan 40mm 3-Blade Propellers (1.0mm Shaft 4 Sets)": {
+    "facts": [
+      "Weight (2CW+2CCW): 2.0(g)"
+    ]
+  },
+  "08028 12000KV Brushless Motors": {
+    "facts": [
+      "Dimensions: 10.7*10.7*14.9mm",
+      "Weight: 2.30g/pcs (with connector)",
+      "Connector Plug：Micro JST-1.25 3-pins connector",
+      "KV (rpm/V): 12000KV",
+      "Voltage: 3.7-7.4V"
+    ]
+  },
+  "450mAh 4S 75C Lipo Battery (2PCS)": {
+    "facts": [
+      "Capacity: 450mAh",
+      "Weight: 56.3g",
+      "Dimension : 65 * 16 * 25mm"
+    ]
+  },
+  "EMAX Avan 2'' 4-Blade Propellers (1.5mm Shaft)": {
+    "facts": [
+      "Size: 2 inch",
+      "Weight: 3.7g(4pcs)"
+    ]
+  },
+  "Canopy for Mini Camera": {
+    "facts": [
+      "Weight: 3.8g"
+    ],
+    "mass": 3.8
+  },
+  "450mAh 3S 75C Lipo Battery (2PCS)": {
+    "facts": [
+      "Capacity: 450mAh",
+      "Voltage: 11.1V",
+      "Discharge Rate: 75C",
+      "Connector: XT30",
+      "Size: 61*15*18mm",
+      "Weight: 44g"
+    ]
+  },
+  "Pagoda 2 5.8G FPV Antenna (2PCS)": {
+    "facts": [
+      "Weight : 9g",
+      "Dimensions : 0.4 x 1.2 x 0.8 inches",
+      "Frequency : 5.8G"
+    ]
+  },
+  "F4 2-4S AIO Brushless Flight Controller 12A V2 (BLHeli_S)": {
+    "facts": [
+      "Size: 26mm x 26mm, whoop mounting pattern",
+      "Weight: 5.07g",
+      "Input voltage: 2S-4S Lipo"
+    ],
+    "mass": 5.07
+  },
+  "Foxeer 5.8G Lollipop 3 Antenna RHCP UFL (2PCS)": {
+    "facts": [
+      "Weight : 3.6g (1 pcs)",
+      "Dimensions : 85.5*15*85.5mm"
+    ]
+  },
+  "300mAh 3S 45C Lipo Battery R-Version (2PCS)": {
+    "facts": [
+      "Capacity: 300mAh",
+      "Voltage: 11.1V",
+      "Discharge Rate: 45C",
+      "Connector: XT30",
+      "Size: 16*16.5*48.5mm",
+      "Weight: 26g"
+    ]
+  },
+  "F4 Brushless Flight Controller and ESC V2.0 (BLHeli_32)": {
+    "facts": [
+      "Size: 26mm x 26mm, whoop mounting pattern",
+      "Weight: 4.2g",
+      "Input voltage: 3-4S lipo",
+      "Weight: 4.4g (7.7g with XT30 cable)"
+    ]
+  },
+  "4S Whoop Cable Pigtail (XT30)": {
+    "facts": [
+      "Power: 2-4S",
+      "Weight: 3.2g/pc",
+      "Connector: XT30",
+      "Temperature resistance: -20°C~120°C"
+    ]
+  },
+  "Stiffener Brace of Carbon Fiber for Beta85X Frame (2 PCS)": {
+    "facts": [
+      "Weight：2.6g/pc",
+      "Wheelbase: 85mm"
+    ]
+  },
+  "Beta85X 4S 4K Frame Kit (Upgrade)": {
+    "facts": [
+      "Wheelbase: 85mm",
+      "Weight: 10.3g",
+      "Weight：2.6g/pc"
+    ]
+  },
+  "48mm 4-Blade Propellers for HX100 FPV Quad (1.5mm shaft )": {
+    "facts": [
+      "Mounting hole: 1.5mm",
+      "Weight: 3.0g(4pcs)"
+    ]
+  },
+  "HX100 Carbon Fiber Frame": {
+    "facts": [
+      "Weight: 5.1g"
+    ],
+    "mass": 5.1
+  },
+  "65mm 2-Blade Propellers for HX100 FPV Quad (1.5mm Shaft)": {
+    "facts": [
+      "Weight(2CW+2CCW): 1.6g/set"
+    ]
+  },
+  "BETAFPV Lite 2S Brushless Flight Controller (BetaTest)": {
+    "facts": [
+      "Size: 26mm x 26mm, whoop mounting pattern",
+      "Power Cable: 55mm, with XT30 cable",
+      "Weight: 3.6g (without cable)",
+      "Input voltage: 1-2S lipo"
+    ]
+  },
+  "300mAh 3S 45C Lipo Battery S-Version (2PCS)": {
+    "facts": [
+      "Capacity: 300mAh",
+      "Voltage: 11.1V",
+      "Discharge Rate: 45C",
+      "Connector: XT30",
+      "Size: 16*11.5*60.5mm",
+      "Weight: 24.8g"
+    ]
+  },
+  "1106 Brushless Motors": {
+    "facts": [
+      "Weight: 6.6g/pc",
+      "KV (rpm/V): 3800KV / 4500KV"
+    ]
+  },
+  "Toothpick F4 2-4S AIO Brushless Flight Controller 12A(BLHeli_S)": {
+    "facts": [
+      "Size: 32.5*32.5mm (26.5mm mounting holes)",
+      "Weight: 6.2g(Without Pins), 6.5g(Pins Pre-solder)",
+      "Input voltage: 2S-4S Lipo"
+    ]
+  },
+  "HQ 3030 3-Blade Propellers": {
+    "facts": [
+      "Mounting hole: 1.5mm",
+      "Weight: 1.5g (1 pcs) , 6 g (4 pcs)"
+    ]
+  },
+  "HQ 3020 2-Blade Propellers 1.5mm Shaft": {
+    "facts": [
+      "Mounting hole: 1.5mm",
+      "Weight: 3.5 g (4 pcs)"
+    ]
+  },
+  "M01 AIO Camera 5.8G VTX V2.1(Pin-Connected)": {
+    "facts": [
+      "FOV: H:120°/V:100°",
+      "Output power: 25mW",
+      "Supply Voltage: 5V",
+      "Size: 18*14*4.5mm(VTX)",
+      "Weight: 2.72g",
+      "Frequency: 5.8GHz 6 bands 37 channels, with Raceband: 5362~5945MHz"
+    ],
+    "mass": 2.72
+  },
+  "A01 AIO Camera 5.8G VTX (Pin-Connected Version)": {
+    "facts": [
+      "FOV: H:120°/V:100°",
+      "Supply Voltage: 5V",
+      "Size: 28x19x5mm (VTX)",
+      "Weight: 3.2g",
+      "Frequency: 5.8GHz 6 bands 37 channels, with Raceband: 5650-5925 MHz"
+    ],
+    "mass": 3.2
+  },
+  "F4 1S Brushless Flight Controller V2.2": {
+    "facts": [
+      "Power Cable: 55mm, with BT2.0 connector",
+      "Weight: 2.69g",
+      "Power supply: 1S",
+      "Current: 5A continuous and peak 6A (3 seconds)"
+    ],
+    "mass": 2.69
+  },
+  "Toothpick F4 2-4S AIO Brushless Flight Controller 20A(BLHeli_S)": {
+    "facts": [
+      "Size: 32.5*32.5mm (26.5mm mounting holes)",
+      "Weight: 6.63g",
+      "Input voltage: 2S-4S Lipo",
+      "Continuous current: 20A"
+    ],
+    "mass": 6.63
+  },
+  "F405 2-4S AIO Brushless Flight Controller (BLHeli_S) V3": {
+    "facts": [
+      "Size: 26mm x 26mm",
+      "Connector: XT30",
+      "Weight: 5.3g",
+      "Input voltage: 2S-4S Lipo",
+      "Continuous current: 20A",
+      "Continuous current: 12A"
+    ]
+  },
+  "1204 5000KV Brushless Motors": {
+    "facts": [
+      "Weight: 5.9g (1 pcs)",
+      "KV (rpm/V): 5000",
+      "Input Voltage: 3-4S LIPO"
+    ]
+  },
+  "Customized Runcam Split 3 Nano Camera": {
+    "facts": [
+      "Dimensions: PCB 29*29mm / Lens Module 14*14mm",
+      "Working Current: 650mA @5V / 270mA @12V",
+      "Weight: 10g"
+    ],
+    "mass": 10
+  },
+  "Customized Caddx Kangaroo Camera": {
+    "facts": [
+      "Dimension: 14*14mm",
+      "Operating temperature: -20℃~+60℃",
+      "Weight: 3.5g"
+    ],
+    "mass": 3.5
+  },
+  "HX115 T700 Carbon Fiber Frame": {
+    "facts": [
+      "Weight: 9.4g"
+    ],
+    "mass": 9.4
+  },
+  "Gemfan 31mm 3-blade Micro Whoop Propellers (1.0mm Shaft)": {
+    "facts": [
+      "Mounting hole: 1.0mm shaft",
+      "Weight (2CW+2CCW): 1g"
+    ]
+  },
+  "Lite 1S Brushless Flight Controller (Silverware Firmware)": {
+    "facts": [
+      "Mounting holes size: 26.5mm*26.5mm",
+      "Weight: 2.62g without connector",
+      "Input Voltage: 1S",
+      "Continuous Current: 5A"
+    ]
+  },
+  "BT2.0 Battery Charger and Voltage Tester": {
+    "facts": [
+      "Voltage cut off: DC 2.45-4.70V",
+      "Voltage range: DC 2.50-4.70V (1S)",
+      "Weight: 15.35g",
+      "Dimensions: 66.3*23.6*14.4mm"
+    ]
+  },
+  "Lite 2S Brushless Flight Controller (Silverware Firmware)": {
+    "facts": [
+      "Size: 26mm x 26mm, whoop mounting pattern",
+      "Power Cable: 55mm, with XT30 cable",
+      "Weight: 5.39g with XT30 cable",
+      "Input voltage: 2S lipo"
+    ]
+  },
+  "BT2.0-PH2.0 Adapter Cable": {
+    "facts": [
+      "Weight: 1.07g(1 pcs)"
+    ]
+  },
+  "BT2.0 Connectors (10pcs)": {
+    "facts": [
+      "Size: Male Connector - 6.0*4.2*10.5mm / Female Connector - 6.0*4.2*8.3mm",
+      "Weight: M ale Connector- 0.34g/PCS / Fem ale Connector - 0.24g/PCS"
+    ]
+  },
+  "1102 Brushless Motors": {
+    "facts": [
+      "Weight: 2.95g/pc (18000KV) / 2.79g/pc (22000KV)",
+      "Shaft Diameter: 1.5mm",
+      "KV (rpm/V): 18000KV/22000KV",
+      "Input Voltage: 1S Lipo"
+    ]
+  },
+  "BT2.0 300mAh 1S 30C Battery (8PCS)": {
+    "facts": [
+      "Capacity: 300mAh",
+      "Voltage: 4.35V",
+      "Dimension: 67.3*11.8*6.1mm",
+      "Connector: Betafpv BT2.0 connector",
+      "Weight: 8.28g(1pcs)"
+    ]
+  },
+  "Meteor65 Micro Brushless Whoop Frame": {
+    "facts": [
+      "Size: 65mm",
+      "Weight: 3.14/pc"
+    ]
+  },
+  "HX100 SE T300 Carbon Fiber Frame": {
+    "facts": [
+      "Weight: 4.0g/pc"
+    ]
+  },
+  "1505 3600KV Brushless Motors": {
+    "facts": [
+      "Weight: 13.08g (1 pcs)",
+      "KV (rpm/V): 3600KV",
+      "Input Voltage: 3-4S LIPO"
+    ]
+  },
+  "BT2.0 450mAh 1S 30C Battery (4PCS)": {
+    "facts": [
+      "Capacity: 450mAh",
+      "Voltage: 4.35V",
+      "Dimension: 62*15.5*6.7mm",
+      "Connector: Betafpv BT2.0 connector",
+      "Weight: 12.7g(1pcs)"
+    ]
+  },
+  "HQ 4025 2-Blade Propellers 1.5mm Shaft": {
+    "facts": [
+      "Mounting hole: 1.5mm",
+      "Weight: 1.4g (1 pcs) , 5.6 g (4 pcs)"
+    ]
+  },
+  "1404 3800KV Brushless Motors": {
+    "facts": [
+      "Weight: 9.66g (1 pcs)",
+      "KV (rpm/V): 3800KV",
+      "Input Voltage: 3-4S LIPO"
+    ]
+  },
+  "PH2.0 Battery Charger and Voltage Tester": {
+    "facts": [
+      "Voltage cut off: DC 2.45-4.70V",
+      "Voltage range: DC 2.50-4.70V (1S)",
+      "Weight: 15.14g",
+      "Dimensions: 66.3*23.6*14.4mm"
+    ]
+  },
+  "BT2.0 Connector 1S Lipo Charger Board & Adapter": {
+    "facts": [
+      "Weight: 36.86g",
+      "Dimensions: 75x42x22mm"
+    ]
+  },
+  "BT2.0 260mAh 1S 30C Battery (8PCS)": {
+    "facts": [
+      "Capacity: 260mAh",
+      "Voltage: 4.35V",
+      "Dimension: 56mm * 12mm * 6mm",
+      "Connector: BT2.0 connector",
+      "Weight: 7.16 g(1pcs)"
+    ]
+  },
+  "X-Knight Carbon Fiber Frame Kit": {
+    "facts": [
+      "Wheelbase: 3'': 140mm, 4'': 160mm, 5''/5''SE: 200mm",
+      "Weight: 4'': 3'': 22.79g, 4'': 24.43g, 5'': 34.89g, 5'' SE: 32.6g"
+    ]
+  },
+  "Beta95X Frame Kit": {
+    "facts": [
+      "Wheelbase: 100mm",
+      "Weight: 13.5g",
+      "Weight：6.7g"
+    ]
+  },
+  "Gemfan 2540 3-Blade Propellers": {
+    "facts": [
+      "Mounting hole: 1.5mm",
+      "Weight: 3.7 g (4 pcs)"
+    ]
+  },
+  "Caddx Vista Digital HD System for DJI HD FPV": {
+    "facts": [
+      "Dimensions: Vista Unit: 30mm x 29mm x 13mm",
+      "Operating Frequency: 5.725GHz- 5.850GHz",
+      "Operating Temperature Range: 32° to 104°F(0° to 40°C)",
+      "Input power 7.4-26.4V"
+    ]
+  },
+  "4-5S Whoop Cable Pigtail (XT60)": {
+    "facts": [
+      "Power: 4-5S",
+      "Weight: 8.2g/pc",
+      "Connector: XT60"
+    ]
+  },
+  "TWIG XL 3\" Frame Kit": {
+    "facts": [
+      "Size: 3 inch",
+      "Wheelbase: 140mm",
+      "Weight: 21.9"
+    ]
+  },
+  "TWIG Mutant 4 4'' Frame Kit (True-X)": {
+    "facts": [
+      "Size: 4 inch",
+      "Wheelbase: 160mm",
+      "Weight: 21.2"
+    ]
+  },
+  "TWIGLET 2.5'' Frame Kit": {
+    "facts": [
+      "Size: 2.5 inch",
+      "Dimensions: 100mm True-X",
+      "Weight: 5.3g"
+    ]
+  },
+  "Toothpick F4 2-6S AIO Brushless Flight Controller 35A(BLHeli_32)": {
+    "facts": [
+      "Weight: 7g",
+      "Mounting hole size: 26mm * 26mm",
+      "Input voltage: 2S-6S Lipo",
+      "Continuous current: 35A"
+    ],
+    "mass": 7
+  },
+  "LiteRadio 2 Radio Transmitter": {
+    "facts": [
+      "Frequency Range: 2.4G ( 2403MHz-2447MHz)",
+      "Power: ≤80mw",
+      "Weight: 227.4g (with battery)"
+    ]
+  },
+  "VR01 FPV Goggles": {
+    "facts": [
+      "Dimension: 155x144x113mm",
+      "Weight: 375g with 2hr 2000mAh battery"
+    ]
+  },
+  "Gemfan 3016 3-Blade Propellers (1.5mm Shaft)": {
+    "facts": [
+      "Pitch: 1.6 inch",
+      "Weight: 1.24g/pc"
+    ]
+  },
+  "Canopy for Micro Camera": {
+    "facts": [
+      "Weight: 1.31g/pc"
+    ]
+  },
+  "Gemfan 31mm 4-blade Micro Whoop Propellers": {
+    "facts": [
+      "Weight: 0.31g"
+    ]
+  },
+  "Canopy for Nano HD Camera": {
+    "facts": [
+      "Weight: 1.95g/pc"
+    ]
+  },
+  "BETAFPV Nano HD Camera": {
+    "facts": [
+      "Resolution : 800TVL",
+      "Power input: DC 5-20V",
+      "Working current: 160mA @ 12V",
+      "Net weight: 6.52g"
+    ],
+    "mass": 6.52
+  },
+  "TWIG ET5 5\" Toothpick Frame": {
+    "facts": [
+      "Size: 5 inch",
+      "Wheelbase: 200mm",
+      "Weight: 33.6g"
+    ],
+    "mass": 33.6
+  },
+  "1506 3000KV Brushless Motors": {
+    "facts": [
+      "KV (rpm/V): 3000KV",
+      "Weight: 14g /1 pc",
+      "Input Voltage: 3-6S"
+    ]
+  },
+  "C02 FPV Micro Camera": {
+    "facts": [
+      "Power: DC 3-5.5V",
+      "Current: 110mA@5V / 120mA@3.3V",
+      "Dimension: 13* 11mm",
+      "Net weight: 1.4g"
+    ]
+  },
+  "2S Whoop Cable Pigtail (BT2.0)": {
+    "facts": [
+      "Connector: BT2.0",
+      "Weight: 1.5g"
+    ],
+    "mass": 1.5
+  },
+  "Gemfan 5125 3-Blade Propellers 5mm/1.5mm Shaft": {
+    "facts": [
+      "Weight: 2.8g / 3.0g(with adapter)"
+    ]
+  },
+  "Case for Naked Camera": {
+    "facts": [
+      "Voltage: 2-4S",
+      "Connector: GH 1.25 3P Connector"
+    ]
+  },
+  "Customized Naked Camera": {
+    "facts": [
+      "Weight: 29.32g",
+      "Voltage: 2-4S",
+      "Connector: GH 1.25 3P Connector"
+    ],
+    "mass": 29.32
+  },
+  "Beta95X Whoop Quad for Naked Camera": {
+    "facts": [
+      "Weight: 85.2g (without GoPro HERO 6 or battery)",
+      "Wheelbase: 100mm"
+    ]
+  },
+  "Beta85X Whoop Quad for Naked Camera": {
+    "facts": [
+      "Weight: 67.77 g (without GoPro HERO or battery)"
+    ]
+  },
+  "850mAh 3S/4S 75C Lipo Battery (2PCS)": {
+    "facts": [
+      "Capacity: 850mAh",
+      "Power: 12.58Wh",
+      "Weight: 101g(4S)/76g(3S)",
+      "Dimension : 62*28*28mm"
+    ]
+  },
+  "550mAh 6S 75C Lipo Battery (2PCS)": {
+    "facts": [
+      "Capacity: 550mAh",
+      "Power: 12.21Wh",
+      "Weight: 103.61g",
+      "Dimension : 59*30*28mm"
+    ]
+  },
+  "48mm 4-blade Micro Whoop Propellers (1.0mm shaft)": {
+    "facts": [
+      "Weight (2CW+2CCW): 1.00(g) = 0.035(oz)"
+    ]
+  },
+  "M02 25-350mW 5.8G VTX": {
+    "facts": [
+      "Output power: 25/100/200/350mW (adjustable)",
+      "Supply voltage range: 4.5-5.5V",
+      "Weight: 1.7g ( M ounting hole 0.7g)",
+      "Frequency: 5.8GHz 48 channels, with Raceband: 5658~5917 MHz",
+      "Frequency stability: ±100KHz (Typ.)",
+      "Frequency precision: ±200KHz (Typ.)",
+      "Operating temperature: -10℃~+60℃"
+    ]
+  },
+  "1805 Brushless Motors": {
+    "facts": [
+      "Weight: 16.1g for 1pc",
+      "Shaft diameter: 1.5mm",
+      "Input Voltage: 2550KV for 4S LIPO, 1550KV for 6S LIPO",
+      "Dimensions: 23.2 * 23.2 * 19.7mm"
+    ]
+  },
+  "1606 Brushless Motors": {
+    "facts": [
+      "Weight: 15.17g for 1pc",
+      "Shaft diameter: 1.5mm",
+      "Input Voltage: 2550KV for 4S LIPO, 1550KV for 6S LIPO",
+      "Dimensions: 21.6*21.6*19.7mm"
+    ]
+  },
+  "X-Knight Carbon Fiber 5'' Frame V2 Kit": {
+    "facts": [
+      "Wheelbase: 200mm",
+      "Weight: 26.44g"
+    ]
+  },
+  "Gemfan 4032 3-Blade Propellers 5mm Shaft": {
+    "facts": [
+      "Pitch: 3.2 inch",
+      "Weight: 3.12g"
+    ]
+  },
+  "Case V2 for Naked Camera": {
+    "facts": [
+      "Weight: 6.57g",
+      "Voltage: 2-4S"
+    ],
+    "mass": 6.57
+  },
+  "2004 Brushless Motors": {
+    "facts": [
+      "Weight: 16.6g/1pc",
+      "Shaft diameter: 1.5mm",
+      "Input Voltage: 3000KV for 4S / 1700KV for 6S",
+      "Dimensions: 24.6*24.6*17.2mm"
+    ]
+  },
+  "X-Knight 3'' Toothpick Quad (HD Digital VTX)": {
+    "facts": [
+      "Weight: 126.7g (without battery)",
+      "Power system: 4S"
+    ]
+  },
+  "Connector Cable Set for Digital VTX": {
+    "facts": [
+      "Weight: 0.29g/pc (male connector) / 0.36g/pc (female connector)"
+    ]
+  },
+  "Gemfan D63 3-Blade Propellers 1.5mm Shaft": {
+    "facts": [
+      "Weight: 1.4g"
+    ]
+  },
+  "BEC Board for Naked Camera": {
+    "facts": [
+      "Weight: 1.53g/1.57g",
+      "Input voltage: 2-4S",
+      "Connector: GH 1.25 3P connector"
+    ]
+  },
+  "0802SE Brushless Motors": {
+    "facts": [
+      "Weight: 1.83g/pc (19500KV) / 1.80g/pc (23000KV)",
+      "KV: 19500KV/23000KV",
+      "Shaft diameter: 1mm",
+      "Input Voltage: 1S",
+      "Dimensions: 10.5*10.5*13.6mm, 10.5*10.5*13.8mm(2022 version)"
+    ]
+  },
+  "Beta75X V2 Micro Brushless Whoop Frame": {
+    "facts": [
+      "Weight: 5.6g"
+    ]
+  },
+  "Meteor75 Micro Brushless Whoop Frame": {
+    "facts": [
+      "Size: 75mm",
+      "Weight: 5.68/pc"
+    ]
+  },
+  "Gemfan 2020 4-Blade Propellers 1.5mm Shaft": {
+    "facts": [
+      "Weight: 0.93g"
+    ]
+  },
+  "X-Knight Canopy": {
+    "facts": [
+      "Weight: 3.87g"
+    ],
+    "mass": 3.87
+  },
+  "1000mAh 4S 75C Lipo Battery (2PCS)": {
+    "facts": [
+      "Capacity: 1000mAh",
+      "Power: 14.8Wh",
+      "Weight: 117.35g",
+      "Dimension : 70*34*23mm"
+    ]
+  },
+  "A02 25-800mW 5.8G VTX": {
+    "facts": [
+      "Output power: 25/200/500/800mW (adjustable)",
+      "Supply voltage range: 7-35V",
+      "Weight: 5.26g (excluding antenna)",
+      "Frequency: 5.8GHz 48 channels, with Raceband: 5658~5917 MHz",
+      "Frequency stability: ±100KHz (Typ.)",
+      "Frequency precision: ±200KHz (Typ.)",
+      "Operating temperature: -10℃~+60℃"
+    ]
+  },
+  "F722 35A AIO Brushless Flight Controller": {
+    "facts": [
+      "Weight: 7.06g( BLHeli_S) / 9.00g (BLHeli_32)",
+      "Mounting hole size: 26mm*26mm",
+      "Input voltage: 2S-6S Lipo",
+      "Continuous current: 35A",
+      "Connector: 80mm 14AWG silicone cable with XT60"
+    ]
+  },
+  "F4 1S AIO Brushless Flight Controller": {
+    "facts": [
+      "Weight: 3.92g(without antenna and BT2.0 connector)",
+      "Mounting hole size: 29mm x 29mm / suitable for almost all kinds of whoop frame",
+      "Input voltage: 1S Lipo",
+      "Weight: 3.83g (without antenna and BT2.0 connector)",
+      "Input voltage: 1-2S Lipo"
+    ]
+  },
+  "SPI Frsky Receiver": {
+    "facts": [
+      "Weight: 0.43g",
+      "Dimensions: 13.5mm*9mm"
+    ],
+    "mass": 0.43
+  },
+  "HQ 5025 3-Blade Propellers 1.5mm Shaft": {
+    "facts": [
+      "Weight: 3.4g"
+    ]
+  },
+  "VR02 FPV Goggles": {
+    "facts": [
+      "Dimension: 126x143x86.3mm",
+      "Weight: 300g with 2hr 2000mAh battery",
+      "Voltage: 3.7V, the device operating current of 500mA@3.7V",
+      "Current: 500mA"
+    ]
+  },
+  "SMO 4K Camera": {
+    "facts": [
+      "Weight: 35g",
+      "Size: 61.5mm×39.4mm×29.2mm",
+      "Power supply range: 6V-27V (2S-6S Li-Po battery)"
+    ],
+    "mass": 35
+  },
+  "Beta95X V3 Frame Kit": {
+    "facts": [
+      "Wheelbase: 100mm",
+      "Weight: 39.09g"
+    ]
+  },
+  "Gemfan D63 5-Blade Propellers 1.5mm Shaft": {
+    "facts": [
+      "Weight: 1.76g/pc",
+      "Pitch: 1.65in"
+    ]
+  },
+  "SMO 4K Camera Adapter Cable": {
+    "facts": [
+      "Weight: 0.7g/pc"
+    ]
+  },
+  "SMO 4K Camera Cable Pigtail": {
+    "facts": [
+      "Weight: 1.5g"
+    ],
+    "mass": 1.5
+  },
+  "Toothpick F405 2-4S AIO Brushless Flight Controller 20A (BLHELI_32) V4": {
+    "facts": [
+      "Size: 26mm x 26mm, whoop mounting pattern",
+      "Weight: 5.76g",
+      "Input voltage: 2S-4S Lipo",
+      "Continuous current: 20A"
+    ],
+    "mass": 5.76
+  },
+  "LiteRadio 2 SE Radio Transmitter": {
+    "facts": [
+      "Frequency Range: 2.4G ( 2403MHz-2447MHz)",
+      "Power: ≤100mw"
+    ]
+  },
+  "Lite 1-2S Brushless Flight Controller (Silverware Firmware)": {
+    "facts": [
+      "Weight: 3.81g (without antenna and BT2.0 connector)",
+      "Mounting hole size: 26mm x 26mm, whoop mounting pattern",
+      "Input voltage: 1-2S Lipo"
+    ]
+  },
+  "600mAh 2S Lipo Battery (2PCS)": {
+    "facts": [
+      "Size: 57*30*12mm",
+      "Capacity: 600mAh",
+      "Weight: 38.5g"
+    ]
+  },
+  "BT2.0 Battery Charger and Voltage Tester V2": {
+    "facts": [
+      "Weight: 12.37g",
+      "Dimensions: 52.7 *23.2*14.2mm"
+    ]
+  },
+  "1404 4500KV Brushless Motors": {
+    "facts": [
+      "Weight: 8.49g (1 pcs)",
+      "Shaft diameter: 2mm",
+      "KV (rpm/V): 4500KV",
+      "Input Voltage: 3-4S LIPO"
+    ]
+  },
+  "750mAh 4S 95C Lipo Battery (2PCS)": {
+    "facts": [
+      "Capacity: 750mAh",
+      "Power: 11.1Wh",
+      "Voltage: 14.8V",
+      "Weight: 81.74g",
+      "Dimension : 60*30*25mm"
+    ]
+  },
+  "Pavo30 Frame Kit": {
+    "facts": [
+      "Wheelbase: 120mm",
+      "Weight: 55.53g（with carbon brace)"
+    ]
+  },
+  "1505 3400KV Brushless Motors": {
+    "facts": [
+      "Weight: 12.52g/pc",
+      "Shaft diameter: 1.5mm",
+      "Size: 21mm*21mm*18mm",
+      "KV (rpm/V): 3400KV",
+      "Input Voltage: 3-4S lipo"
+    ]
+  },
+  "Gemfan D76 5-Blade Propellers 5mm/1.5mm Shaft": {
+    "facts": [
+      "Weight: 3g/pc"
+    ]
+  },
+  "HQ75 5-Blade Propellers 1.5mm Shaft": {
+    "facts": [
+      "Weight: 2.35g/pc"
+    ]
+  },
+  "F4 1S 12A AIO Brushless Flight Controller": {
+    "facts": [
+      "Weight: 4.74 g (without power cable and BT2.0 connector)",
+      "Mounting Hole Size: 26mm x 26mm (suitable for whoop pattern mounting hole)",
+      "Input voltage: 1S Lipo (V1.0 board), 1S-2S (V2.0 board)"
+    ]
+  },
+  "6 Ports 1S Battery Charger & Adapter": {
+    "facts": [
+      "Input voltage range: 5-12V",
+      "Dimensions: 79*46*19mm"
+    ]
+  },
+  "BETAFPV Lite Brushed Flight Controller V2": {
+    "facts": [
+      "Power Cable: 55mm, with JST-PH 2.0 connector, AKA PowerWhoop connector",
+      "Weight: 2.5g"
+    ],
+    "mass": 2.5
+  },
+  "HQ 3520 3-Blade Propellers (1.5mm Shaft)": {
+    "facts": [
+      "Pitch: 2",
+      "Weight: 1.5g/pc"
+    ]
+  },
+  "Gemfan 3520 3-Blade Propellers (1.5-5mm Shaft)": {
+    "facts": [
+      "Pitch: 2",
+      "Weight: 1.92g/pc"
+    ]
+  },
+  "ELRS Nano Receiver": {
+    "facts": [
+      "Weight: 0.7g (receiver only)",
+      "Size: 12mm*19mm",
+      "Frequency bands (2.4G version): 2.4GHz ISM",
+      "Frequency bands (915MHz/868MHz version): 915MHz FCC/868MHz EU",
+      "Input voltage: 5V"
+    ]
+  },
+  "ELRS Nano TX Module": {
+    "facts": [
+      "Frequency bands (Nano RF Module 2.4G version): 2.4GHz ISM",
+      "Frequency bands (Nano RF Module 915MHz/868MHz version): 915MHz FCC/868MHz EU",
+      "Input voltage: 5V~12V"
+    ]
+  },
+  "BETAFPV Dipole T Antenna": {
+    "facts": [
+      "Weight: 0.94g"
+    ],
+    "mass": 0.94
+  },
+  "HX115 LR Frame Kit": {
+    "facts": [
+      "Wheelbase: 126mm",
+      "Weight: 14g"
+    ]
+  },
+  "Micro-Nano Module Adapter": {
+    "facts": [
+      "Size: 65*48*28mm (JR module size）",
+      "Weight: 25g"
+    ],
+    "mass": 25
+  },
+  "X-Knight 35 Frame Kit": {
+    "facts": [
+      "Wheelbase: 155mm",
+      "Weight: 43.22g"
+    ]
+  },
+  "2204 Brushless Motors": {
+    "facts": [
+      "Weight: 21g",
+      "Shaft diameter: 1.5mm",
+      "Input Voltage: 4-6S",
+      "Dimensions: 24.6*24.6*17.2mm"
+    ],
+    "mass": 21
+  },
+  "F4 1S 5A AIO Brushless Flight Controller (ELRS 2.4G)": {
+    "facts": [
+      "Power Cable: 55mm, with BT2.0 connector",
+      "Weight: 3.13g (no power cable included)",
+      "Power supply: 1S",
+      "Current: 5A continuous and peak 6A (3 seconds)"
+    ]
+  },
+  "M03 5.8G VTX": {
+    "facts": [
+      "Output power: PIT/25/100/200/400mW (V1.1, adjustable)",
+      "Supply voltage range: 4.5-5.5V",
+      "Weight: 1.1g (antenna not included)",
+      "Frequency: 5.8GHz 48 channels, with Raceband: 5658~5917 MHz",
+      "Frequency stability: ±100KHz (Typ.)",
+      "Frequency precision: ±200KHz (Typ.)",
+      "Operating temperature: -10℃~+80℃"
+    ]
+  },
+  "SMO 360 Camera": {
+    "facts": [
+      "Weight: 55g",
+      "Size: 40mm×49.6mm×52mm",
+      "Power supply range: 6V-27V (2S-6S Li-Po battery)"
+    ],
+    "mass": 55
+  },
+  "Pavo360 Frame Kit": {
+    "facts": [
+      "Wheelbase: 168 mm",
+      "Weight: 187.22 g"
+    ]
+  },
+  "ELRS Micro TX Module": {
+    "facts": [
+      "Input voltage: 5V~12V"
+    ]
+  },
+  "ELRS Lite Receiver": {
+    "facts": [
+      "Weight: 0.46g (F lat Antenna V1.2 ), 0.47g (Tower Antenna)",
+      "Size: 11mm*10mm*3mm (Flat), 10mm*10mm*6mm (Tower)",
+      "Frequency bands: 2.4GHz ISM",
+      "Input voltage: 5V"
+    ]
+  },
+  "Pavo30 Pro Frame Kit": {
+    "facts": [
+      "Wheelbase: 157mm",
+      "Weight: 146g"
+    ]
+  },
+  "Meteor65 Pro Brushless Whoop Frame": {
+    "facts": [
+      "Size: 66mm",
+      "Weight: 3.20g"
+    ],
+    "mass": 3.2
+  },
+  "Gemfan 35mm 3-Blade Propellers (1.0mm Shaft 4PCS)": {
+    "facts": [
+      "Weight: 1.23g (4pcs)"
+    ]
+  },
+  "Gemfan 40mm 2-Blade Propellers (1.0mm Shaft 4PCS)": {
+    "facts": [
+      "Weight: 1.02g/set (White), 0.99g/set (Transparent)"
+    ]
+  },
+  "LiteRadio Transmitter Nano Gimbal": {
+    "facts": [
+      "Size: 35mm*42mm"
+    ]
+  },
+  "ELRS Micro Receiver": {
+    "facts": [
+      "Weight: 4.5g (with antenna)",
+      "Size: 19mm*32mm*9mm (without antenna)",
+      "Frequency bands: 2.4GHz ISM",
+      "Input voltage: 5V~9V DC @ \"+\" pad",
+      "Power on the Micro receiver and wait for 20 seconds without binding."
+    ]
+  },
+  "LiteRadio 3 Radio Transmitter": {
+    "facts": [
+      "Frequency Range: 2.4G",
+      "Power: ELRS version 25mW/50mW/100mW, Frsky version 100mW"
+    ]
+  },
+  "LiteRadio 3 Pro Radio Transmitter": {
+    "facts": [
+      "Frequency Range: 2.4G"
+    ]
+  },
+  "VR03 FPV Goggles": {
+    "facts": [
+      "Size: 130*145*90mm",
+      "Weight: 300g (without straps)"
+    ]
+  },
+  "HQ 65mm 2-Blade 1.5mm Shaft Propellers": {
+    "facts": [
+      "Weight(2CW+2CCW): 1.6g/set"
+    ]
+  },
+  "Cetus Pro Brushless Whoop Frame": {
+    "facts": [
+      "Size: 76.75mm",
+      "Weight: 9.39g/pc"
+    ]
+  },
+  "A03 400mW 5.8G VTX": {
+    "facts": [
+      "Output power: PIT/RCE/25mW/100mW/400mW (10-26dBm)",
+      "Supply voltage range: 7-35V",
+      "Weight: 4.9g (excluding antenna)",
+      "Mounting Hole Size: 26*26mm",
+      "Frequency: 5.8GHz 48 channels",
+      "Operating temperature: -10℃~+60℃"
+    ]
+  },
+  "Pavo25 Frame Kit": {
+    "facts": [
+      "Wheelbase: 108mm",
+      "Weight: 68g (frame kit), 31.5g (without carbon fiber)",
+      "Propeller size: 2.5-inch"
+    ]
+  },
+  "Gemfan Hurricane 51433 3-Blade Propellers (5.0mm Shaft 4PCS)": {
+    "facts": [
+      "Weight: 3.8g",
+      "Pitch: 3.5 inch"
+    ]
+  },
+  "Gemfan 51466 MCK V2 3-Blade Propellers (5.0mm Shaft 4PCS)": {
+    "facts": [
+      "Weight: 4.2g",
+      "Pitch: 3.6 inch"
+    ]
+  },
+  "Snow 2306 Brushless Motors": {
+    "facts": [
+      "Dimensions: φ29.3*30.6mm",
+      "Shaft Diameter: 5mm",
+      "Input Voltage: 4S/6S Lipo",
+      "Weight: 34g (with wires)",
+      "Takeoff Weight: 580g with 4S battery / 600g with 6S battery"
+    ]
+  },
+  "F4 Brushed Flight Controller": {
+    "facts": [
+      "Power Cable: 55mm, with BT2.0 Connector",
+      "Weight: 3.68g (with Power Cable)"
+    ]
+  },
+  "Pavo25 Walksnail Whoop Kit": {
+    "facts": [
+      "Weight: 146g (without battery and action camera)",
+      "Wheelbase: 108mm"
+    ]
+  },
+  "LiteRadio 1 Radio Transmitter": {
+    "facts": [
+      "Frequency Range: 2.4G",
+      "Size: 130*78*57mm"
+    ]
+  },
+  "Canopy for Micro Camera 2022": {
+    "facts": [
+      "Weight: 1.60g (with camera mount) / 1.93g (with decorations)"
+    ]
+  },
+  "F411 4S 20A Toothpick Brushless Flight Controller V5 BLHeli_S (BMI270)": {
+    "facts": [
+      "Mounting Size: 25.5*25.5mm (M2 Anti-vibration rubber damper available)",
+      "Weight: 8.15g",
+      "Input voltage: 2S-4S Lipo",
+      "Continuous current: 20A"
+    ],
+    "mass": 8.15
+  },
+  "Micro Canopy for HD Camera": {
+    "facts": [
+      "Weight: 2.50g (without decorations), 3.28g (with decorations)"
+    ]
+  },
+  "F4 1S 12A AIO Brushless Flight Controller 2022": {
+    "facts": [
+      "Weight: 4.74 g (without power cable and BT2.0 connector)",
+      "Mounting Hole Size: 26mm x 26mm (suitable for whoop pattern mounting hole)",
+      "Input voltage: 1S-2S"
+    ]
+  },
+  "F405 4S 20A Toothpick Brushless Flight Controller V5 BLHeli_S (ICM42688)": {
+    "facts": [
+      "Mounting Size: 25.5*25.5mm (M2 Anti-vibration rubber damper available)",
+      "Weight: 8.35g",
+      "Input voltage: 2S-4S Lipo",
+      "Continuous current: 20A"
+    ],
+    "mass": 8.35
+  },
+  "F4 1S 5A AIO Brushless Flight Controller": {
+    "facts": [
+      "Mounting Hole Size: 26*26mm",
+      "Power Cable: 55mm, with BT2.0 connector",
+      "Power supply: 1S",
+      "Current: 5A continuous and peak 6A (3 seconds)"
+    ]
+  },
+  "Cetus X Brushless Whoop Frame": {
+    "facts": [
+      "Size: 94.75mm",
+      "Weight: 24.22g"
+    ],
+    "mass": 24.22
+  },
+  "C03 FPV Camera": {
+    "facts": [
+      "Power: DC 3-5.5V",
+      "Current: 100mA@5V / 120mA@3.3V",
+      "Dimensions: 11*15*14mm",
+      "Net weight: 1.45g"
+    ],
+    "mass": 1.45
+  },
+  "SuperD ELRS Diversity Receiver": {
+    "facts": [
+      "Weight excluding antenna: 1.1g (2.4 GHz ) / 1.2g (915 MHz /868 MHz )",
+      "Input voltage: +5V DC @ “+” pad"
+    ]
+  },
+  "Cetus Lite Camera and VTX Module": {
+    "facts": [
+      "Power: DC 3.7V-5.5V",
+      "Dimension: 15.5*14.5*16mm"
+    ]
+  },
+  "450mAh 2S 45C Lipo Battery (2PCS)": {
+    "facts": [
+      "Weight: 28.2g",
+      "Size: 60.8*15.2*14.5mm",
+      "Connector: XT30 with 16AWG silicone wire"
+    ]
+  },
+  "Gemfan 2015 2-Blade Propellers 4PCS (1.5mm Shaft)": {
+    "facts": [
+      "Weight: 0.5g/pc",
+      "Pitch: 1.5 inch"
+    ]
+  },
+  "Meteor85 Brushless Whoop Frame": {
+    "facts": [
+      "Wheelbase: 87.7mm",
+      "Weight: 11.32g"
+    ],
+    "mass": 11.32
+  },
+  "Meteor75 Pro Brushless Whoop Frame": {
+    "facts": [
+      "Wheelbase: 80.8mm",
+      "Weight: 7.73g"
+    ],
+    "mass": 7.73
+  },
+  "Gemfan 45mm 2-Blade & 3-Blade Propellers (1.5mm Shaft 4PCS)": {
+    "facts": [
+      "Weight: 1.69g/set (3-Blade), 1.30g/set (2-Blade)",
+      "Pitch: 1.5 inch"
+    ]
+  },
+  "Micro Canopy Lite": {
+    "facts": [
+      "Weight: 1.12g"
+    ],
+    "mass": 1.12
+  },
+  "BT2.0 550mAh 1S Battery (4PCS)": {
+    "facts": [
+      "Capacity: 550mAh",
+      "Voltage: 3.8V",
+      "Dimension: 69.5*16.2*6.5mm",
+      "Connector: Betafpv BT2.0 connector",
+      "Weight: 13.99g/pc"
+    ]
+  },
+  "SuperP 14CH Diversity Receiver": {
+    "facts": [
+      "Frequency Bands: 2.4GHz ISM, 915MHz FCC/868M EU",
+      "Rated Current: 180mA@5V (2.4GHz), 140mA@5V (915MHz/868MHz)",
+      "Weight: 15.5g (2.4GHz), 15.8g (915MHz/868MHz)",
+      "Size: 46.9mm*32.7mm*14.6mm",
+      "Voltage Detector Range: 1~6S",
+      "Input Voltage: 3.5V~8.4V DC"
+    ]
+  },
+  "HQ 31mm 3-Blade Propellers (0.8mm Shaft 4PCS)": {
+    "facts": [
+      "Weight: 1.16g/set"
+    ]
+  },
+  "F4 1S 12A AIO Brushless Flight Controller V3": {
+    "facts": [
+      "Mounting Hole Size: 26mm x 26mm (suitable for whoop pattern mounting hole)"
+    ]
+  },
+  "Pavo Pico Brushless Whoop Frame": {
+    "facts": [
+      "Wheelbase: 80.8mm",
+      "Weight: 13.80g/11.62g",
+      "Connector for DJI O3"
+    ]
+  },
+  "BETAFPV ND Filter for DJI O3 Camera": {
+    "facts": [
+      "Weight: 0.74g"
+    ],
+    "mass": 0.74
+  },
+  "Gemfan 1210 2-blade Propellers (1.0mm Shaft)": {
+    "facts": [
+      "Pitch: 1 inch",
+      "Weight: 0.73g/set"
+    ]
+  },
+  "Gemfan 1208 3-blade Propellers(1.0mm Shaft)": {
+    "facts": [
+      "Pitch: 0.8 inch",
+      "Weight: 0.81g/set"
+    ]
+  },
+  "BT3.0 Connectors": {
+    "facts": [
+      "Rated Current: 12A"
+    ]
+  },
+  "2S Battery Charger and Voltage Tester": {
+    "facts": [
+      "Input Voltage Range: 5-12V",
+      "Input Power: Maximum 15W",
+      "Weight (per charger): 17.0±1.0g",
+      "Dimensions (L×W ×H): 61*25*17mm"
+    ]
+  },
+  "BT3.0 450mAh 2S Battery (2PCS)": {
+    "facts": [
+      "Battery Capacity: 450mAh",
+      "Rated Voltage: 7.6V",
+      "Discharge Rate: 30C",
+      "Battery Weight: 27±0.5g",
+      "Battery Size: 67*17.5*15mm / 67*16*13.3mm(Installation Size)"
+    ]
+  },
+  "F4 2-3S 20A AIO FC V1": {
+    "facts": [
+      "Mounting Hole Size : 26mm x 26mm",
+      "Connector for DJI O3"
+    ]
+  },
+  "Air65 Brushless Whoop Frame": {
+    "facts": [
+      "Weight: 2.67g",
+      "Wheelbase: 65mm",
+      "Weight: 0.10g (4pcs)",
+      "Mounting Hole Position: 3-M1.4-6.6mm"
+    ]
+  },
+  "Air Canopy": {
+    "facts": [
+      "Weight: 0.74g (Including one Camera Fixed Screw)"
+    ]
+  },
+  "SuperG Nano Transmitter": {
+    "facts": [
+      "Weight: 44.8g",
+      "Frequency Band: 2.4GHz ISM",
+      "Input Voltage: 7V~13V DC",
+      "Rated Current: 8V,1000mA@1000mW, 1:128, Gemini mode"
+    ],
+    "mass": 44.8
+  },
+  "Pavo Series COB LED Strip": {
+    "facts": [
+      "Supply Voltage: 5V",
+      "Current: 450mA~600mA(560mm), 500mA~800mA(750mm)"
+    ]
+  },
+  "Pavo20 Brushless Whoop Frame": {
+    "facts": [
+      "Wheelbase: 90mm",
+      "Weight: 26.7g(With HD VTX Bracket), 13.8g(Whoop Duct), 4.1g(Only HD VTX Bracket)"
+    ]
+  },
+  "Pavo25 V2 Brushless Whoop Frame": {
+    "facts": [
+      "Wheelbase: 112mm",
+      "Weight: 70g"
+    ],
+    "mass": 70
+  },
+  "1505 4600KV Brushless Motor": {
+    "facts": [
+      "Weight: 13.1g",
+      "Shaft Diameter: ø1.5mm"
+    ],
+    "mass": 13.1
+  },
+  "LAVA 4S 850mAh LiPo Battery": {
+    "facts": [
+      "Battery Capacity: 850mAh",
+      "Battery Weight: 98g",
+      "Battery Size: 58*30*30mm"
+    ]
+  },
+  "LAVA 1S 300mAh 75C Battery (5PCS)": {
+    "facts": [
+      "Capacity: 300mAh",
+      "Dimension: 63.5*11*6.4mm",
+      "Weight: 8.3g",
+      "Power: 1.14Wh",
+      "Voltage: 3.8V",
+      "Connector: BT2.0 Connector"
+    ]
+  },
+  "LAVA 1S 450mAh 75C Battery (4PCS)": {
+    "facts": [
+      "Capacity: 450mAh",
+      "Dimension: 61*15.5*6.7mm",
+      "Weight: 12.2g",
+      "Power: 1.71Wh",
+      "Voltage: 3.8V",
+      "Connector: BT2.0 Connector"
+    ]
+  },
+  "LAVA 1S 550mAh 75C Battery (4PCS)": {
+    "facts": [
+      "Capacity: 550mAh",
+      "Dimension: 68*15.5*6.7mm",
+      "Weight: 14g",
+      "Power: 2.09Wh",
+      "Voltage: 3.8V",
+      "Connector: BT2.0 Connector"
+    ]
+  },
+  "LAVA 2S/3S/4S 450mAh 75C Battery (2PCS)": {
+    "facts": [
+      "Capacity: 450mAh",
+      "Dimension: 63*15.5*13.5mm(2S), 63*15.5*21mm(3S), 63*15.5*27mm(4S)",
+      "Weight: 26.1g (2S), 37.8g(3S), 49.4g(4S)",
+      "Power: 3.42Wh (2S), 5.13Wh(3S), 6.84Wh(4S)",
+      "Voltage: 7.6V (2S), 11.4V(3S), 15.2V(4S)",
+      "Connector: XT30 with 16AWG silicone wire"
+    ]
+  },
+  "LAVA 2S/3S/4S 550mAh 75C Battery (2PCS)": {
+    "facts": [
+      "Capacity: 550mAh",
+      "Dimension: 67*15.5*13.5mm(2S), 67*15.5*20mm(3S), 67*15.5*26mm(4S)",
+      "Weight: 29.5g (2S), 43.2g(3S), 56.5g(4S)",
+      "Power: 4.18Wh (2S), 6.27Wh(3S), 8.36Wh(4S)",
+      "Voltage: 7.6V (2S), 11.4V(3S), 15.2V(4S)",
+      "Connector: XT30 with 16AWG silicone wire"
+    ]
+  },
+  "GemFan D90S 3-Blade Propellers (1.5mm Shaft)": {
+    "facts": [
+      "Weight: 2.6g/set",
+      "Pitch: 3 inch"
+    ]
+  },
+  "LAVA 6S 1100mAh LiPo Battery": {
+    "facts": [
+      "Battery Capacity: 1100mAh",
+      "Battery Weight: 192g",
+      "Battery Size: 78*38*36mm"
+    ]
+  },
+  "LAVA Series 2006 Brushless Motors": {
+    "facts": [
+      "Weight: 22.2g",
+      "Shaft Diameter: ø1.5mm"
+    ],
+    "mass": 22.2
+  },
+  "Pavo35 Brushless Whoop Frame": {
+    "facts": [
+      "Wheelbase: 148mm",
+      "Weight: 113.9g"
+    ],
+    "mass": 113.9
+  },
+  "Air75 Brushless Whoop Frame": {
+    "facts": [
+      "Weight: 4.45g",
+      "Wheelbase: 75mm"
+    ],
+    "mass": 4.45
+  },
+  "BT2.0 Whoop Cable Pigtail": {
+    "facts": [
+      "Weight: 1.0g /pc",
+      "Connector: BT2.0 U-shaped Male Connector",
+      "Rated Current: 9A",
+      "Weight: 0.91g/pc"
+    ]
+  },
+  "Beta-45mm 3-Blade Propellers (1.5mm Shaft 4PCS)": {
+    "facts": [
+      "Weight: 1.63g/set"
+    ]
+  },
+  "BT2.0 Female-Male Adapter Cable": {
+    "facts": [
+      "Weight: 1.23g/set"
+    ]
+  },
+  "LAVA Series 1506 4200KV Brushless Motors": {
+    "facts": [
+      "Weight: 13.6g",
+      "Shaft Diameter: ø1.5mm"
+    ],
+    "mass": 13.6
+  },
+  "Gemfan 2023 3-blade Propellers (1.5mm Shaft 4PCS)": {
+    "facts": [
+      "Weight: 3.54g/set"
+    ]
+  },
+  "BT3.0 550mAh 2S Battery (2PCS)": {
+    "facts": [
+      "Connector: BT3.0 Connector",
+      "Capacity: 550mAh",
+      "Rated Voltage: 7.6V",
+      "Discharge Rate: 75C",
+      "Weight: 29±0.5g",
+      "Size: 71*17.5*15mm / 71*15.5*13.8mm(Installation Size)"
+    ]
+  },
+  "C04 Camera and VTX Module": {
+    "facts": [
+      "FOV: 160°",
+      "Output power: 25-400mW (M04 VTX)/ 25-350mW (Cetus VTX V2)",
+      "Supply Voltage: 5V",
+      "Size: 14.5*21*23.5mm (without antenna)",
+      "Weight: 4.14g (with antenna)"
+    ]
+  },
+  "Gemfan 1219S 3-Blade Propellers (1.0mm Shaft)": {
+    "facts": [
+      "Weight: 0.74g/set"
+    ]
+  },
+  "HQ 31mm Ultralight 3-Blade Propellers (1.0mm Shaft)": {
+    "facts": [
+      "Weight: 0.67g/set"
+    ]
+  },
+  "LAVA 1S 260mAh 80C Battery (5PCS)": {
+    "facts": [
+      "Capacity: 260mAh",
+      "Dimension: 54*11*6.5mm",
+      "Weight: 7.11g/pcs",
+      "Power: 0.98Wh",
+      "Voltage: 3.8V",
+      "Connector: BT2.0 Connector"
+    ]
+  },
+  "Air 1S Brushless Flight Controller": {
+    "facts": [
+      "Weight: 2.9g (4IN1 Version) / 3.6g (5IN1 Version)",
+      "Mounting Hole Size: 26mm x 26mm",
+      "Input Voltage: 1S",
+      "Output Power: 25/100/200/400/PIT",
+      "Frequency: 5.8GHz 48 channels, with Raceband: 5658~5917MHz",
+      "Frequency Stability: ±100KHz (Typ.)",
+      "Frequency Precision: ±200KHz (Typ.)",
+      "Operating Temperature: -10℃~+80℃"
+    ]
+  },
+  "LAVA Series 1104 Brushless Motors": {
+    "facts": [
+      "Weight: 5.3g",
+      "Shaft Diameter: ø1.5mm"
+    ],
+    "mass": 5.3
+  },
+  "Gemfan 2218 3-Blade Propellers (1.5mm Shaft)": {
+    "facts": [
+      "Weight: 2.32g/set"
+    ]
+  },
+  "Matrix 1S Brushless Flight Controller (5IN1)": {
+    "facts": [
+      "Mounting hole size: 26mm x 26mm",
+      "Power inpu t: 1S Only",
+      "Current: 5A continuous, 8A peak",
+      "Output power: 25/100/200/400/PIT",
+      "Frequency: 5.8GHz 48 channels, with Raceband: 5658~5917MHz",
+      "Frequency stability: ±100KHz (Typ.)",
+      "Frequency precision: ±200KHz (Typ.)",
+      "Operating temperature: -10℃~+80℃"
+    ]
+  },
+  "Matrix 1S Brushless Flight Controller (3IN1/4IN1)": {
+    "facts": [
+      "Mounting Size: 25.5mm x 25.5mm",
+      "Power Input: 1S only",
+      "Current: 12A continuous, 18A peak"
+    ]
+  },
+  "0702 II Brushless Motors": {
+    "facts": [
+      "Weight: 1.55g (0702 II), 1.45g (0702SE II 23000KV), 1.47g (0702SE II 27000KV)",
+      "Shaft Diameter: 1mm",
+      "Input Voltage: 1S",
+      "Dimensions of the 0702 II Brushless M otor:",
+      "Dimensions of the 0702SE II Brushless Motor:",
+      "Weight (35mm connector included)",
+      "Weight (25mm cable included)"
+    ]
+  },
+  "Canopy for O4 Air Unit": {
+    "facts": [
+      "Weight: 1.00g",
+      "Mounting holes: 25.5mm * 25.5mm"
+    ],
+    "mass": 1
+  },
+  "Pavo Femto Brushless Whoop Frame": {
+    "facts": [
+      "Wheelbase: 75mm"
+    ]
+  },
+  "Shock-absorbing Components for O4 Air Unit": {
+    "facts": [
+      "Weight: 0.82g"
+    ],
+    "mass": 0.82
+  },
+  "Gemfan 1611 3-Blade Propellers (1.5mm Shaft)": {
+    "facts": [
+      "Pitch: 1.1 inch",
+      "Weight: 0.34g/1pcs",
+      "Takeoff weight: 40-80g"
+    ]
+  },
+  "LAVA Series 1102 Brushless Motors": {
+    "facts": [
+      "KV: 14000KV",
+      "Rated voltage: 2S",
+      "Weight: 3.4 (±0.1)g (22mm cable length), 3.6 (±0.1)g (44mm cable length)",
+      "Shaft diameter: ø1.5mm",
+      "Connector: JST1.25-3Pin"
+    ]
+  },
+  "Pavo20 Pro Brushless Whoop Frame": {
+    "facts": [
+      "Wheelbase: 93.7mm"
+    ]
+  },
+  "ND Filter for DJI O4 Pro Camera": {
+    "facts": [
+      "Weight: 1.0g"
+    ],
+    "mass": 1
+  },
+  "Matrix 1-2S Brushed Flight Controller": {
+    "facts": [
+      "Mounting Size: 26mm x 26mm",
+      "Weight: 3.80±0.1g (5IN1), 3.56±0.1g (4IN1)",
+      "Power Input: 1-2S",
+      "Current: Continuous 12A, peak 18A",
+      "Output Power: 25/100/200/400/PIT",
+      "Frequency: 5.8GHz 48 channels, with raceband 5658-5917MHz",
+      "Frequency Stability: ±100KHz (Typ.)",
+      "Frequency Precision: ±200KHz (Typ.)",
+      "Operating Temperature: -10℃ to +80℃"
+    ]
+  },
+  "Matrix 1S Brushless Flight Controller (5IN1 II)": {
+    "facts": [
+      "Mounting hole size: 26mm x 26mm",
+      "Power inpu t: 1S Only",
+      "Current: 12A continuous, 18A peak",
+      "Output power: 25/100/200/400/PIT",
+      "Frequency: 5.8GHz 48 channels, with Raceband: 5658~5917MHz",
+      "Frequency stability: ±100KHz (Typ.)",
+      "Frequency precision: ±200KHz (Typ.)",
+      "Operating temperature: -10℃~80℃"
+    ]
+  },
+  "Air65 II Brushless Whoop Frame": {
+    "facts": [
+      "Weight: 2.65g",
+      "Wheelbase: 65mm"
+    ],
+    "mass": 2.65
+  },
+  "Air75 II Brushless Whoop Frame": {
+    "facts": [
+      "Weight: 4.00g",
+      "Wheelbase: 75mm"
+    ]
+  },
+  "5.8G VTX Antenna Packet": {
+    "facts": [
+      "Frequency range: 5.1GHz – 6.0GHz",
+      "Weight: 0.49g"
+    ],
+    "mass": 0.49
+  },
+  "Pavo Pico II Brushless Whoop Frame": {
+    "facts": [
+      "Wheelbase: 80mm",
+      "Weight: 19g (O4 frame), 9g (whoop duct)"
+    ]
+  },
+  "Pavo20 Pro II Brushless Whoop Frame": {
+    "facts": [
+      "Wheelbase: 93.9mm"
+    ]
+  },
+  "NightFire RGB LED Strip": {
+    "facts": [
+      "Input Voltage: 6V-18V (2S-4S)",
+      "Output Voltage: 5V",
+      "Output Current: 3A"
+    ]
+  },
+  "O4 Air Unit Bracket II": {
+    "facts": [
+      "Weight: 4.1g"
+    ],
+    "mass": 4.1
+  },
+  "Air II Canopy": {
+    "facts": [
+      "Weight: 0.50g (excluding camera fixing screw)"
+    ]
+  },
+  "Air Camera": {
+    "facts": [
+      "FOV: 173° (16:9) / 141° (4:3)",
+      "Power: DC 5-12V",
+      "Current: 60mA@5V",
+      "Connector: JST-0.8mm, cable length 40mm",
+      "Dimensions: 11*13*12.5mm",
+      "Net Weight: 1.48g"
+    ],
+    "mass": 1.48
+  },
+  "VR04 FPV Goggles": {
+    "facts": [
+      "Size: 168.8x182.1x98.5mm",
+      "Weight: 425g±10g"
+    ]
+  },
+  "VR04 HD FPV Goggles": {
+    "facts": [
+      "Size: 168.8x182.1x98.5mm",
+      "Weight: 400g±10g (batteries excluded)"
+    ]
+  },
+  "Aquila20 Three-Way Charging Hub": {
+    "facts": [
+      "Connector: BT3.0",
+      "Input Voltage Range: 9-20V",
+      "Input Power: Maximum 15W per port, 45W in total",
+      "Input Current: 1.8A",
+      "Weight: 97.5±1.0g",
+      "Dimensions (L×W×H): 119*73.5*19mm"
+    ]
+  },
+  "Gemfan 1207 3-Blade Propellers (1.0mm Shaft)": {
+    "facts": [
+      "Pitch: 0.7 inch",
+      "Weight: 0.15g/1pcs",
+      "Takeoff weight: 30g"
+    ]
+  },
+  "Gemfan 1614 3-Blade Propellers (1.0mm Shaft)": {
+    "facts": [
+      "Pitch: 1.4 inch",
+      "Weight: 0.24g/1pcs",
+      "Takeoff weight: 40g"
+    ]
+  },
+  "Air65 Champion Brushless Whoop Frame": {
+    "facts": [
+      "Weight: 2.20g",
+      "Wheelbase: 65mm"
+    ],
+    "mass": 2.2
+  },
+  "1103 Brushless Motors (For Aquila20)": {
+    "facts": [
+      "KV: 10500KV",
+      "Shaft Diameter: 1.5mm",
+      "Mounting Hole Size: 6.6mm",
+      "Input Voltage: 2S",
+      "Weight: 3.5g±0.1g"
+    ]
+  },
+  "Aquila20 Brushless Whoop Frame": {
+    "facts": [
+      "Wheelbase: 100mm"
+    ]
+  },
+  "Cube 2-4S 30A Brushless Flight Controller": {
+    "facts": [
+      "Mounting hole size: 26mm x 26mm",
+      "Power inpu t: 2-4S Lipo/LiHV",
+      "Current: 30A continuous"
+    ]
+  },
+  "Canopy II for O4 Air Unit": {
+    "facts": [
+      "Weight: 2.66g"
+    ],
+    "mass": 2.66
+  },
+  "1102 Brushless Motors (2026)": {
+    "facts": [
+      "KV: 21000KV",
+      "Rated Voltage: 4.2V (1S)",
+      "Weight: 2.85g",
+      "Shaft Diameter: ø1.5mm",
+      "Connector: JST1.25-3Pin"
+    ],
+    "mass": 2.85
+  },
+  "Gemfan 1409 3-Blade Propellers (1.0mm Shaft)": {
+    "facts": [
+      "Pitch: 0.9 inch",
+      "Weight: 0.2g/1pcs",
+      "Takeoff weight: 40g"
+    ]
+  },
+  "Gemfan 1811 3-Blade Propellers (1.5mm Shaft)": {
+    "facts": [
+      "Pitch: 1.8 inch",
+      "Weight: 0.32g/1pcs",
+      "Takeoff weight: 100g"
+    ]
+  },
+  "Meteor75 Pro II Brushless Whoop Frame": {
+    "facts": [
+      "Wheelbase: 80mm",
+      "Weight: 5.80g",
+      "Dimensions: 108.5*108.5*16.2mm"
+    ],
+    "mass": 5.8
+  },
+  "Meteor65 Pro II Brushless Whoop Frame": {
+    "facts": [
+      "Wheelbase: 70mm",
+      "Weight: 4.60g",
+      "Dimensions: 91.4*91.4*15.4mm"
+    ],
+    "mass": 4.6
+  },
+  "C04 FPV Camera": {
+    "facts": [
+      "FOV: 160°",
+      "Supply Voltage: 5V",
+      "Size: 14.3*14*19mm",
+      "Weight: 2.74g"
+    ],
+    "mass": 2.74
+  },
+  "Matrix 1S Brushless Flight Controller (AIO P1 HD VTX)": {
+    "facts": [
+      "Mounting hole size: 25.5* 25.5mm",
+      "Dimensions: 30.5*30.5mm",
+      "Power inpu t: 1S",
+      "Current: 12A continuous, 18A peak",
+      "Frequency: 5.1-5.9GHz",
+      "Power: 200mW",
+      "Resolution: 200 DPI",
+      "FOV: 153°",
+      "Dimensions: 11.9*11.8*14.2mm",
+      "Weight (cable included): 1.34g"
+    ]
+  },
+  "Gemfan D2.2 3-Blade Propellers (1.5mm Shaft)": {
+    "facts": [
+      "Pitch: 1.5 inch",
+      "Weight: 0.95g/1pcs",
+      "Takeoff weight: 140g"
+    ]
+  },
+  "NexRadio Gimbal": {
+    "facts": [
+      "Resolution: 8K",
+      "Operating voltage: 3.3V",
+      "Dimensions: 54.2*52.2*33.2mm",
+      "Mounting hole size: 45.2*40.5*49.9 mm",
+      "Weight: c. 85g/set"
+    ]
+  },
+  "Monitor": {
+    "facts": [
+      "Resolution: 1920*1080@60Hz",
+      "Frequency: 5.3-5.8GHz",
+      "Input voltage: 5.5-26.4V",
+      "Dimensions: 116*84.9*21.2mm ( antennas excluded )",
+      "Weight: 143g ( antennas excluded )"
+    ]
+  },
+  "Air VTX": {
+    "facts": [
+      "Operating voltage: 5V",
+      "Operating current: 150 mA (25mW)",
+      "Output power: 25/PIT",
+      "Frequency: 5.8GHz 48 channels, with Raceband: 5658-5917MHz",
+      "Frequency stability: ±100KHz (Typ.)",
+      "Frequency precision: ±200KHz (Typ.)",
+      "Operating temperature: -10℃~+80℃",
+      "Weight: 0.6g (antenna excluded)"
+    ]
+  },
+  "Air HD Camera & Coaxial Cable": {
+    "facts": [
+      "Resolution: 200 DPI",
+      "FOV: 153°",
+      "Dimensions: 11.9*11.8*14.2mm",
+      "Weight (cable included): 1.34g",
+      "Connector: Double-ended DF35-15P-0.4SD"
+    ]
+  },
+  "[BETA TEST] NexRadio 14 Radio Controller": {
+    "facts": [
+      "Operating voltage: 7.4 V DC (6.6–8.4 V)",
+      "Operating current: 0.6–1.0 A (from minimum to maximum RF output power)",
+      "Dimensions: 180 × 141 × 77 mm",
+      "Weight: 350g (without batteries)"
+    ]
+  },
+  "TBS Crossfire Nano Receiver": {
+    "facts": [
+      "Frequency min: 868 MHz",
+      "Frequency max: 915 MHz",
+      "Input voltage Min: 3.3 V",
+      "Input voltage Max: 8.4 V",
+      "Range: 40 km",
+      "Weight: 0.5 g"
+    ],
+    "mass": 0.5
+  },
+  "P Series PWM Receiver": {
+    "facts": [
+      "Power-cycle the receiver 3 times with a 1-second interval to enter binding mode."
+    ]
+  },
+  "Cube 2-4S 20A Brushless Flight Controller": {
+    "facts": [
+      "Mounting hole size: 25.5mm x 25.5mm",
+      "Dimensions: 32.5mm x 32.5mm",
+      "Power inpu t: 2-4S Lipo/LiHV",
+      "Current: 20A continuous"
+    ]
+  },
+  "HQ Juicy Prop J40 5.1X4X3-Poly Carbonate(2CW+2CCW)": {
+    "facts": [
+      "Pitch : 4",
+      "Weight : 3.4g"
+    ]
+  },
+  "HQProp T2.5X2X3V2S (2CW+2CCW)-Poly Carbonate": {
+    "facts": [
+      "Pitch : 2.5",
+      "Weight :1.2g"
+    ]
+  },
+  "HQProp T76MMX3 for Cinewhoop Grey (2CW+2CCW)-Poly Carbonate": {
+    "facts": [
+      "Pitch : 3",
+      "Weight :2g"
+    ]
+  },
+  "HQProp T3.5X2.5X3 Grey（2CW+2CCW)-Poly Carbonate": {
+    "facts": [
+      "Pitch : 2.5",
+      "Weight : 1.55g"
+    ]
+  },
+  "HQ Juicy Prop J37 (2CW+2CCW)-Poly Carbonate": {
+    "facts": [
+      "Pitch : 3.7",
+      "Weight : 3.4g"
+    ]
+  },
+  "HQ Racing Prop R35 (2CW+2CCW)-Poly Carbonate": {
+    "facts": [
+      "Pitch : 3.5",
+      "Weight :4g"
+    ]
+  },
+  "HQProp 6X2.5X3 Light Grey (2CW+2CCW)-Poly Carbonate": {
+    "facts": [
+      "Pitch : 2.5",
+      "Weight : 5.3g"
+    ]
+  },
+  "HQProp Duct-T90MMX3 for Cinewhoop Grey (2CW+2CCW)-Poly Carbonate": {
+    "facts": [
+      "Pitch : 3",
+      "Weight :2.35g"
+    ]
+  },
+  "HQProp 7.5X3.7X3 Light Grey (2CW+2CCW)-Poly Carbonate": {
+    "facts": [
+      "Pitch : 3.7",
+      "Weight : 9.4g"
+    ]
+  },
+  "HQProp J75 7X5X3 Light Grey (2CW+2CCW)-Poly Carbonate": {
+    "facts": [
+      "Pitch : 5",
+      "Weight : 8.8g"
+    ]
+  },
+  "HQ MacroQuad Prop 9X5X3 Black-Glass Fiber Reinforced Nylon": {
+    "facts": [
+      "Pitch : 5",
+      "Weight : 17.4g"
+    ],
+    "mass": 17.4
+  },
+  "HQ MacroQuad Prop 10X4.5X3 Black-Glass Fiber Reinforced Nylon": {
+    "facts": [
+      "Pitch :4.5",
+      "Weight : 23.8g"
+    ],
+    "mass": 23.8
+  },
+  "HQProp Ethix S5 Light Grey Props (Set of 4)": {
+    "facts": [
+      "Pitch : 4",
+      "Weight :3.7g"
+    ]
+  },
+  "HQProp Ethix S4 Lemon Lime Props (Set of 4)": {
+    "facts": [
+      "Propeller Size: 5\"",
+      "Pitch: 3.7\"",
+      "Weight: 3.7g"
+    ]
+  },
+  "Hex Screw Driver Aluminum Alloy Hollow Tools Kit": {
+    "facts": [
+      "Diameter of handle: 19mm"
+    ]
+  },
+  "Hex Screw Driver Titanium Wrench Tools Kit": {
+    "facts": [
+      "Diameter of handle: 19mm"
+    ]
+  },
+  "Ethix P3.5 Polycarbonate 5.1\" Propeller (Set of 4) - RAD Berry": {
+    "facts": [
+      "Weight: 3.5g",
+      "Pitch: 3.5"
+    ]
+  },
+  "HQProp R38 HeadsUp Racing 5.1x3.8x3 Propeller (Set of 4 - Yellow)": {
+    "facts": [
+      "Pitch: 3.8",
+      "Weight:4.4g"
+    ]
+  },
+  "OSPREY HD LHCP Patch Antenna": {
+    "facts": [
+      "Frequency: 5.8GHz",
+      "Weight: 38g"
+    ],
+    "mass": 38
+  },
+  "Osprey HD 5.8G LHCP Stubby Antennas": {
+    "facts": [
+      "Frequency: 5600-5900MHz",
+      "Weight: 4.2g/pc",
+      "Size: L2.3mm x H1.3mm"
+    ]
+  },
+  "Osprey 5.8Ghz 60mm RP-SMA Antenna - LHCP": {
+    "facts": [
+      "Frequency: 5.8GHz",
+      "Dimensions(head): 14.1mm dia. X 14mm height.",
+      "Weight: 6.9g"
+    ],
+    "mass": 6.9
+  },
+  "Osprey 5.8Ghz 60mm SMA Antenna - RHCP": {
+    "facts": [
+      "Frequency: 5.8GHz",
+      "Dimensions(head): 14.1mm dia. X 14mm height.",
+      "Weight: 6.9g"
+    ],
+    "mass": 6.9
+  },
+  "Osprey 5.8Ghz 150mm RP-SMA Antenna - LHCP": {
+    "facts": [
+      "Frequency: 5.8GHz",
+      "Dimensions(head): 14.1mm dia. X 14mm height.",
+      "Weight:11.29g"
+    ],
+    "mass": 11.29
+  },
+  "Osprey 5.8Ghz 150mm SMA Antenna - RHCP": {
+    "facts": [
+      "Frequency: 5.8GHz",
+      "Dimensions(head): 14.1mm dia. X 14mm height.",
+      "Weight:11.29g"
+    ],
+    "mass": 11.29
+  },
+  "Osprey 5.8Ghz 90mm ipex/UFL FPV Antenna - LHCP": {
+    "facts": [
+      "Frequency: 5.8GHz",
+      "Connector: UFL(ipex 1)",
+      "Dimensions(head): 14.1mm dia. X 14mm height.",
+      "Weight: 2.8g"
+    ],
+    "mass": 2.8
+  },
+  "Osprey 5.8Ghz 140mm ipex/UFL FPV Antenna - LHCP": {
+    "facts": [
+      "Frequency: 5.8GHz",
+      "Connector: UFL(ipex 1)",
+      "Dimensions(head): 14.1mm dia. X 14mm height.",
+      "Weight: 3.56g"
+    ],
+    "mass": 3.56
+  },
+  "Osprey 5.8Ghz 90mm MMCX Antenna - RHCP": {
+    "facts": [
+      "Frequency: 5.8GHz",
+      "Dimensions(head): 14.1mm dia. X 14mm height.",
+      "Weight: 3.77g"
+    ],
+    "mass": 3.77
+  },
+  "DJI FPV Goggles V2": {
+    "facts": [
+      "Weight: 420g (Headband and antennas included)",
+      "Operating Temperature: 32° to 104° F (0° to 40° C)",
+      "Power Input: 7.4-17.6 V",
+      "FOV: Adjustable from 30° to 54°. Adjustable image size from 50%-100%",
+      "Voltage: 9 V (Max.)"
+    ]
+  },
+  "RunCam Link Wasp Digital HD FPV Camera System": {
+    "facts": [
+      "Dimensions: L29mm*W29mm*H13 mm",
+      "Frequency: 5.725-5.850 GHz",
+      "Power: 7.4-26.4 V@ 4-9W",
+      "Net Weight: 19.5 g",
+      "Dimensions L19mm*W19mm*H19mm",
+      "Resolution 720P@120fps(4:3)",
+      "Net Weight 7.5g(With Cable)"
+    ]
+  },
+  "RUNCAM Air Unit Wasp Digital HD FPV Camera System": {
+    "facts": [
+      "Frequency: 5.725-5.850 GHz",
+      "Power: 7.4-17.6 V@ 4-9W",
+      "Dimensions: 44x37.8x14.4 mm",
+      "Net Weight: 33g",
+      "Resolution: 720p@120fps(4:3)",
+      "Dimensions: L19mm*W19mm*H19mm",
+      "Net Weight: 7.5g"
+    ]
+  },
+  "M2 Button Head Screws Pack (20pcs)": {
+    "facts": [
+      "Size: M2x3/4/5/6/7/8/9/10/12/13/14/16/20/22mm (as you choose)"
+    ]
+  },
+  "M2.5 Button Head Screws Pack (20pcs)": {
+    "facts": [
+      "Size: M2.5x6/7/8/9/10/12mm (as you choose)"
+    ]
+  },
+  "M3 Button Head Screws Pack (20pcs)": {
+    "facts": [
+      "Size: M3x6/8/9/10/11/12/14/16/18/20/22/25/28mm (as you choose)"
+    ]
+  },
+  "72 Teeth Mini Ratchet Socket Prop Tool": {
+    "facts": [
+      "Size: Length 9.5cm/3.74\"",
+      "Weight: 63.46g"
+    ],
+    "mass": 63.46
+  },
+  "Walksnail Avatar Digital HD FPV Goggles": {
+    "facts": [
+      "Power Input: 6V-25.2V (2S-6S)",
+      "Dimensions: 24.8x15.3mm",
+      "Weight: 4.2g",
+      "Frequency range (MHz): 5725-5875",
+      "Power Capacity (W): 10"
+    ],
+    "mass": 4.2
+  },
+  "Walksnail Avatar Digital HD VTX Micro Camera kit": {
+    "facts": [
+      "Resolution: 1080p 60FPS / 720P 120FPS / 720P 60FPS",
+      "Dimensions: 19x19x22mm",
+      "Weight: 6g",
+      "Operating Temperature: -20° to 40°",
+      "Dimensions: 33x33x9.5mm",
+      "Input Voltage: 6-25.2V",
+      "Weight: 16g",
+      "Weight: 1.5g"
+    ]
+  },
+  "Walksnail Avatar Digital HD VTX Nano Camera kit": {
+    "facts": [
+      "Resolution: 1080p 60FPS / 720P 120FPS / 720P 60FPS",
+      "Dimensions: 14x14x17mm",
+      "Weight: 3.5g",
+      "Operating Temperature: -20° to 40°",
+      "Dimensions: 33x33x9.5mm",
+      "Input Voltage: 6-25.2V",
+      "Weight: 16g",
+      "Weight: 1.5g"
+    ]
+  },
+  "Walksnail Avatar Digital HD Mini 1S VTX Nano Camera kit": {
+    "facts": [
+      "Resolution: 1080p 60FPS / 720P 120FPS / 720P 60FPS",
+      "Dimensions: 14x14x17mm",
+      "Weight: 3.5g",
+      "Operating Temperature: -20° to 40°c",
+      "Dimensions: 33x33x6.5mm",
+      "Input Voltage: 3.1-5V",
+      "Weight: 6.8g",
+      "Weight: 1.5g"
+    ]
+  },
+  "Osprey 5.8Ghz 130mm SMA Antenna - LHCP": {
+    "facts": [
+      "Frequency: 5.8GHz",
+      "Dimensions(head): 14.1mm dia. X 14mm height.",
+      "Weight:11.29g"
+    ],
+    "mass": 11.29
+  },
+  "7-in-1 FPV Hex screwdriver Kit": {
+    "facts": [
+      "Size: H1.5/H2.0/H2.5/H3.0/H4.0/8.0Box/PH1.0",
+      "Weight(Whole Set): 147.2g"
+    ]
+  },
+  "Volador VX5 FPV Freestyle T700 Frame Kit": {
+    "facts": [
+      "Propeller size: 5~5.1 inch",
+      "Weight: 199.5g(with TPU parts)"
+    ]
+  },
+  "Volador VD5 Deadcat FPV LR T700 Frame Kit": {
+    "facts": [
+      "Propeller size: 5~5.1 inch",
+      "Weight: 205.3g(with TPU parts)",
+      "Wheelbase:225mm"
+    ]
+  },
+  "Volador VD6 Deadcat FPV LR T700 Frame Kit": {
+    "facts": [
+      "Propeller size: 6~6.1 inch",
+      "Weight: 216.1g(with TPU parts) Wheelbase: 260mm"
+    ]
+  },
+  "Volador VX6 FPV Freestyle T700 Frame Kit": {
+    "facts": [
+      "Propeller size: 6~6.1 inch",
+      "Weight: 211.1g(with TPU parts)"
+    ]
+  },
+  "HQProp Ethix K2 Bubble Gum 6x4x2 Propeller (set of 4)": {
+    "facts": [
+      "Pitch: 4",
+      "Weight: 5.1g"
+    ]
+  },
+  "HQProp D6X4.5X3 Grey for Cinewhoop (2CW+2CCW)-Poly Carbonate": {
+    "facts": [
+      "Pitch : 4.5",
+      "Weight : 7.5g"
+    ]
+  },
+  "HQ Durable Prop T3X2X3 (2CW+2CCW)-Poly Carbonate": {
+    "facts": [
+      "Pitch : 2",
+      "Weight :1.2g"
+    ]
+  },
+  "HQProp DT2.9X2.5X4 for DJI Avata (2CW+2CCW)-Poly Carbonate": {
+    "facts": [
+      "Weight: 2.15",
+      "Pitch: 2.5"
+    ]
+  },
+  "DJI O3 Air Unit": {
+    "facts": [
+      "Weight: 8.3g (including coaxial cable)",
+      "Input Voltage: 7.4-26.4V",
+      "Working temperature: -10°C to 40°C (14°F to 104°F)"
+    ]
+  },
+  "DJI Goggles 2": {
+    "facts": [
+      "Operating Temperature Range: -10° to 40° C (14° to 104° F)",
+      "Power Input: DJI Goggles 2 Battery",
+      "FOV (single screen): 51",
+      "Dimensions (L×W×H): 73.04×40.96×26 mm",
+      "Weight: Approx. 122 g",
+      "Voltage: 7-9 V (1.5 A)",
+      "Capacity: 1800 mAh"
+    ]
+  },
+  "Volador DJI Action 2 TPU Adjustable Mount": {
+    "facts": [
+      "Weight: 16.2g"
+    ],
+    "mass": 16.2
+  },
+  "Volador DJI Action 2 TPU 25° Mount": {
+    "facts": [
+      "Weight: 24.9g"
+    ],
+    "mass": 24.9
+  },
+  "Eye Pad Silicone Protective Cover For DJI Avata Goggles 2": {
+    "facts": [
+      "Net weight: 25.5g"
+    ],
+    "mass": 25.5
+  },
+  "FlyFishRC M10QMC-5883L GPS Module": {
+    "facts": [
+      "Input Voltage: 3.3V-5V，current 25mA",
+      "Weight: 8.8g"
+    ],
+    "mass": 8.8
+  },
+  "Volador II VX5 O3 FPV Freestyle T700 Frame Kit": {
+    "facts": [
+      "Propeller size: 5~5.1 inch",
+      "Weight: 177.4g(with TPU parts)"
+    ]
+  },
+  "Volador II VD5 O3 Deadcat FPV T700 Frame Kit": {
+    "facts": [
+      "Propeller size: 5~5.1 inch",
+      "Weight: 186.4g(with TPU parts)"
+    ]
+  },
+  "Volador II VX6 O3 FPV Freestyle T700 Frame Kit": {
+    "facts": [
+      "Propeller size: 6~6.1 inch",
+      "Weight: 188.2g(with TPU parts)"
+    ]
+  },
+  "Volador II VD6 O3 Deadcat FPV T700 Frame Kit": {
+    "facts": [
+      "Propeller size: 6~6.1 inch",
+      "Weight: 200g(with TPU parts)"
+    ]
+  },
+  "FlyFishRC Dual-Band 5.8Ghz/2.4Ghz UFL Antenna For DJI O3": {
+    "facts": [
+      "Frequency Range：2400-2500MHz/5700-5900MHz",
+      "Connector： IPEX*2",
+      "Size：Φ16*17mm"
+    ]
+  },
+  "Osprey 5.8Ghz 40mm ipex/UFL RHCP Stubby Antenna": {
+    "facts": [
+      "Frequency: 5.8GHz",
+      "Dimensions(head): 14.1mm dia. X 14mm height.",
+      "Weight: 2.1g"
+    ],
+    "mass": 2.1
+  },
+  "Osprey 5.8Ghz 40mm ipex/UFL LHCP Stubby Antenna": {
+    "facts": [
+      "Frequency: 5.8GHz",
+      "Dimensions(head): 14.1mm dia. X 14mm height.",
+      "Weight: 2.1g"
+    ],
+    "mass": 2.1
+  },
+  "DJI Goggles Integra": {
+    "facts": [
+      "Weight: .89lbs (410g)",
+      "FOV (single screen): 44°",
+      "Operating Temperature: -10° to 40° C (14° to 104° F)",
+      "Operating Frequency: 2.4000-2.4835 GHz / 5.725-5.850 GHz",
+      "Weight: Approx. 185 g (headband included)",
+      "Dimensions (L×W×H): 120×48.8×71 mm",
+      "Voltage: 5.6-8.4 V: Type: Li-ion",
+      "Capacity: 2450 mAh"
+    ]
+  },
+  "Volador VX3 VX3.5 O3 Freestyle Frame Kit": {
+    "facts": [
+      "Propeller size: 3~3.5 inch"
+    ]
+  },
+  "FlyFishRC M10 Mini GPS Module": {
+    "facts": [
+      "Input Voltage: 3.3~5.5V (typical value 5V)",
+      "Weight: 2.4g (±0.5g)"
+    ]
+  },
+  "Osprey FLIP G2 Dual band Antenna For DJI Goggles 2": {
+    "facts": [
+      "Frequency Range：2.4-2.483GHz/5.7-5.9GHz",
+      "Weight: 8g/pc",
+      "Dimensions: L5.9mm*H2.9mm*T1.4mm"
+    ]
+  },
+  "Osprey 5.8Ghz 140mm ipex/UFL FPV Antenna - RHCP": {
+    "facts": [
+      "Frequency: 5.8GHz",
+      "Connector: UFL(ipex 1)",
+      "Dimensions(head): 14.1mm dia. X 14mm height.",
+      "Weight: 3.56g"
+    ],
+    "mass": 3.56
+  },
+  "FIFTY5 O3 Freestyle FPV Frame Kit": {
+    "facts": [
+      "Wheelbase:255mm",
+      "Propeller size: 5~5.5 inch",
+      "Weight: 127.7g(with TPU parts)"
+    ]
+  },
+  "Tony 5 Sub250 FPV Freestyle Frame": {
+    "facts": [
+      "Wheelbase:215mm",
+      "Propeller size: 5inch",
+      "Weight: 57g(with TPU parts)"
+    ]
+  },
+  "Atlas 4 LR FPV Frame": {
+    "facts": [
+      "Wheelbase: 173mm",
+      "Propeller size: 4inch",
+      "Weight: 55.6g(with TPU parts)"
+    ]
+  },
+  "HQProp T4X2.5 Grey (2CW+2CCW)-Poly Carbonate": {
+    "facts": [
+      "Pitch : 2.5",
+      "Weight :1.45g"
+    ]
+  },
+  "HQ MacroQuad Prop 8X4.5X3R(CW) Black-Glass Fiber Reinforced Nylon": {
+    "facts": [
+      "Pitch : 4.5",
+      "Weight : 15.5g"
+    ],
+    "mass": 15.5
+  },
+  "HQ MacroQuad Prop 8X4.5X3(CCW) Black-Glass Fiber Reinforced Nylon": {
+    "facts": [
+      "Pitch : 4.5",
+      "Weight : 15.5g"
+    ]
+  },
+  "HQProp 4X3X3V2 (2CW+2CCW)-Poly Carbonate": {
+    "facts": [
+      "Pitch : 3",
+      "Weight :2.2g"
+    ]
+  },
+  "HQProp T4X2X3 Grey (2CW+2CCW)-Poly Carbonate": {
+    "facts": [
+      "Pitch : 2",
+      "Weight :2g"
+    ]
+  },
+  "HQProp T3.5X2X3 Grey (2CW+2CCW)-Poly Carbonate": {
+    "facts": [
+      "Pitch : 2",
+      "Weight : 1.5g"
+    ]
+  },
+  "HQ Durable Prop T3X1.5X3 Grey (2CW+2CCW)-Poly Carbonate": {
+    "facts": [
+      "Pitch : 1.5",
+      "Weight :1.13g"
+    ]
+  },
+  "HQProp 5135 (R35) (2CW+2CCW)-Poly Carbonate": {
+    "facts": [
+      "Pitch : 3.5",
+      "Weight :4g"
+    ]
+  },
+  "HQProp T5X3 Grey (2CW+2CCW)-Poly Carbonate": {
+    "facts": [
+      "Pitch : 3",
+      "Weight :2.35g"
+    ]
+  },
+  "HQProp 5.5X3.5X3 V2 Grey (2CW+2CCW)-Poly Carbonate": {
+    "facts": [
+      "Pitch : 3.5",
+      "Weight : 4.6g"
+    ]
+  },
+  "HQProp 5136 (R36) (2CW+2CCW)-Poly Carbonate": {
+    "facts": [
+      "Pitch : 3.6",
+      "Weight :4.1g"
+    ]
+  },
+  "HQ MacroQuad Prop 8X4X3R(CW) Black-Glass Fiber Nylon": {
+    "facts": [
+      "Pitch : 4",
+      "Weight : 12.8g"
+    ],
+    "mass": 12.8
+  },
+  "HQ MacroQuad Prop 8X4X3(CCW) Black-Glass Fiber Nylon": {
+    "facts": [
+      "Pitch : 4",
+      "Weight : 12.8g"
+    ]
+  },
+  "HQProp DT76MMX3 V2 for Cinewhoop Grey (2CW+2CCW)-Poly Carbonate": {
+    "facts": [
+      "Pitch : 3",
+      "Weight :1.65g"
+    ]
+  },
+  "Volador VX3 VX3.5 O4 Pro Freestyle Frame Kit": {
+    "facts": [
+      "Propeller size: 3~3.5 inch"
+    ]
+  },
+  "Volador II VX5 O4 Pro FPV Freestyle T700 Frame Kit": {
+    "facts": [
+      "Propeller size: 5~5.1 inch",
+      "Weight: 177.4g(with TPU parts)"
+    ]
+  },
+  "Volador II VD5 O4 Pro Deadcat FPV T700 Frame Kit": {
+    "facts": [
+      "Propeller size: 5~5.1 inch",
+      "Weight: 186.4g(with TPU parts)"
+    ]
+  },
+  "Volador II VX6 O4 Pro FPV Freestyle T700 Frame Kit": {
+    "facts": [
+      "Propeller size: 6~6.1 inch",
+      "Weight: 188.2g(with TPU parts)"
+    ]
+  },
+  "Volador II VD6 O4 Pro Deadcat FPV T700 Frame Kit": {
+    "facts": [
+      "Propeller size: 6~6.1 inch",
+      "Weight: 200g(with TPU parts)"
+    ]
+  },
+  "FIFTY5 O4 Pro Freestyle FPV Frame Kit": {
+    "facts": [
+      "Wheelbase:255mm",
+      "Propeller size: 5~5.5 inch",
+      "Weight: 127.7g(with TPU parts)"
+    ]
+  },
+  "Atlas 4 O4 Pro LR FPV Frame": {
+    "facts": [
+      "Wheelbase: 173mm",
+      "Propeller size: 4inch",
+      "Weight: 55.6g(with TPU parts)"
+    ]
+  },
+  "Tony 5 O4 Pro Sub250 FPV Freestyle Frame": {
+    "facts": [
+      "Wheelbase:215mm",
+      "Propeller size: 5inch",
+      "Weight: 57g(with TPU parts)"
+    ]
+  },
+  "Volador VD4 O4 Pro Deadcat FPV T700 Frame Kit": {
+    "facts": [
+      "Propeller Size: 4 inch",
+      "Weight: Approx. 127g (including printed parts)",
+      "Wheelbase: 183mm"
+    ]
+  },
+  "FlyFishRC M10-IST8310 GPS Module": {
+    "facts": [
+      "Input Voltage:3.3V-5V",
+      "Dimensions:20x20x11mm",
+      "Weight:9g"
+    ],
+    "mass": 9
+  },
+  "Hunter 5 FPV Racing T700 Frame Kit": {
+    "facts": [
+      "Weight: 51g (excluding TPU prints)",
+      "Propeller Size: 5.1 inch",
+      "Wheelbase: 190mm"
+    ]
+  },
+  "RadioMaster Sbus Wireless Trainer Modules": {
+    "facts": [
+      "Working Voltage: DC 5.0 - 8.4V",
+      "Weight: Micro Module: 25.10g / Nano Module: 18.9g",
+      "Dimensions: Micro: 33*48.7*68mm / Nano: 26.3*71.2*42mm"
+    ]
+  },
+  "ERS-GPS – Precision GPS Sensor for compatible ExpressLRS PWM receivers": {
+    "facts": [
+      "Size: 32.8 x 25.5 x 12.8mm",
+      "Weight: 13.35g",
+      "Power Supply: DC 3.0 - 12.0V",
+      "Current: 35mA (5V)"
+    ],
+    "mass": 13.35
+  },
+  "RadioMaster Ultra Battery Strap (2pcs)": {
+    "facts": [
+      "Size: 260*20mm",
+      "Weight: 9.26g"
+    ]
+  },
+  "IPEX1 2.4GHz / Sub-G 900MHz Dual-Band T Antenna": {
+    "facts": [
+      "Connector: IPEX1",
+      "Dimensions: 155 * 120MM",
+      "Weight: 3g"
+    ],
+    "mass": 3
+  },
+  "XR1 Nano Multi-Frequency ExpressLRS Receiver": {
+    "facts": [
+      "Frequency Range: 2.4GHz or Sub-G 900MHz",
+      "Working voltage: 5V",
+      "Weight: 1.0g (without antenna)",
+      "Dimension: 20mm * 13mm * 3mm"
+    ]
+  },
+  "XR2 Nano 2.4GHz ExpressLRS Receiver": {
+    "facts": [
+      "Frequency Range: 2.400 - 2.479GHz",
+      "Working voltage: 5V",
+      "Weight: 0.8g",
+      "Dimension: 16mm * 12mm * 6mm"
+    ],
+    "mass": 0.8
+  },
+  "XR3 Nano Multi-Frequency Antenna Diversity ExpressLRS Receiver": {
+    "facts": [
+      "Frequency Range: 2.4GHz / Sub-G 900MHz",
+      "Working voltage: DC 4.5 - 8.4V",
+      "Weight: 1.3g (without antenna)",
+      "Dimension: 22mm * 15mm * 4mm"
+    ]
+  },
+  "XR4 Gemini Xrossband Dual-Band ExpressLRS Receiver": {
+    "facts": [
+      "Frequency Range: 2.4GHz / Sub-G 900MHz",
+      "Working voltage: DC 4.5 - 8.4V",
+      "Weight: 1.7g (without antenna)",
+      "Dimension: 22mm * 18mm * 4mm"
+    ]
+  },
+  "GX12 Dual-Band Gemini-X Radio Controller (M2)": {
+    "facts": [
+      "Size: 183*148*78mm",
+      "Weight: 573g",
+      "Frequency: 2.400GHz and Sub-G 900MHz",
+      "Voltage Range: 6.6 - 8.4V DC",
+      "Current: 390mA - 1000mA (Depending on Rf output)"
+    ],
+    "mass": 573
+  },
+  "Dual Band 2.4GHz / SUB-G 900MHz Antenna": {
+    "facts": [
+      "Frequency: 2.4GHz | Sub-G 900MHz",
+      "Weight: 15.78g"
+    ],
+    "mass": 15.78
+  },
+  "DBR4 Dual Band Xross Gemini ExpressLRS Receiver": {
+    "facts": [
+      "Frequency Range: 2.404 - 2.479 GHz / 903.5 - 926.9 MHz",
+      "Working voltage: DC 4.5 - 8.4V",
+      "Weight: Without antennas 2.70g / With antennas 5.30g",
+      "Dimension: 27.20 *27.20mm"
+    ]
+  },
+  "RP4TD-M ExpressLRS 2.4GHz Mini True Diversity Receiver": {
+    "facts": [
+      "Frequency Range: 2.4GHz",
+      "Working Voltage: DC 5.0V",
+      "Weight: 1.00g [Without antennas] / 3.30g [With antennas]",
+      "Dimension: 18.10 x 16.0mm"
+    ]
+  },
+  "AG01 NANO CNC Hall Gimbals for Pocket Radio": {
+    "facts": [
+      "Working voltage: DC 3.3V",
+      "Temperature range: -20°C-85°C",
+      "Size: 42*37*43mm",
+      "Weight: 32g(±0.3g)"
+    ]
+  },
+  "Pocket Crush Radio Controller (M2)": {
+    "facts": [
+      "Weight: 288 grams",
+      "Operating frequency: 2.400GHz-2.480GHz"
+    ],
+    "mass": 288
+  },
+  "Boxer Crush Radio Controller (M2)": {
+    "facts": [
+      "Size: 235*178*77mm",
+      "Weight: 617.1g",
+      "Frequency: 2.400GHz-2.480GHz",
+      "Voltage Range: 6.6-8.4V DC"
+    ],
+    "mass": 617.1
+  },
+  "RP3-H ExpressLRS 2.4GHz Nano Receiver": {
+    "facts": [
+      "Frequency Range: 2.404 - 2.479 GHz",
+      "Working voltage: DC 4.5 - 8.4V",
+      "Battery voltage detection range: DC 4.0 - 35V",
+      "Weight: 5.1g (Including two antenna)",
+      "Dimension: 28mm*24mm*8mm"
+    ]
+  },
+  "GR-01 ExpressLRS 2.4GHz Receiver for DJI RS Camera Gimbals": {
+    "facts": [
+      "Frequency: ISM2400MHz (2.4GHz)",
+      "Frequency Range: 2400 MHz to 2480 MHz",
+      "Voltage: 5V",
+      "Weight: 18.80g(without antenna)",
+      "Dimension: 43.00×27.70×27.50mm"
+    ]
+  },
+  "UFL 915/868MHz T & Y Antenna for BR Series Receivers": {
+    "facts": [
+      "Weight: 2.02g (T Antenna), 1.0g (Y Antenna)"
+    ]
+  },
+  "Bandit 915/868MHz T Antenna": {
+    "facts": [
+      "Dimension: 107*98mm",
+      "Weight: 14.00g"
+    ],
+    "mass": 14
+  },
+  "Bandit 915/868MHz Moxon Antenna": {
+    "facts": [
+      "Dimension: 107*155mm",
+      "Weight: 47.44g"
+    ],
+    "mass": 47.44
+  },
+  "Bandit BR3 ExpressLRS 915MHz Receiver": {
+    "facts": [
+      "Working Voltage: DC 4.5-8.4V",
+      "Dimension: 24*14.2mm",
+      "Weight: 5.5g (with antennas)"
+    ]
+  },
+  "Bandit BR1 ExpressLRS 915MHz Receiver": {
+    "facts": [
+      "Working Voltage: DC 5.0V",
+      "Dimension: 18*13.8mm",
+      "Weight: 2.9g (with T antenna)"
+    ]
+  },
+  "RP4TD ExpressLRS 2.4GHz True Diversity Receiver": {
+    "facts": [
+      "Frequency Range: 2.4GHz",
+      "Working Voltage: DC 4.5-12.0V",
+      "Weight: 1.4g (without antenna)",
+      "Dimension: 23.7*16.3*4.0mm"
+    ]
+  },
+  "ER5C-i 2.4GHz ELRS PWM Receiver": {
+    "facts": [
+      "Power supply: DC 4.5 - 8.4V",
+      "Battery voltage detection range: DC 4.0 - 35V",
+      "Weight: 5.0 grams",
+      "Dimensions: 30.0*18.5*13.0 mm"
+    ],
+    "mass": 5
+  },
+  "ER5C V2 2.4GHz ELRS PWM Receiver": {
+    "facts": [
+      "Power supply: DC 4.5-8.4V",
+      "Weight: 5.7 grams",
+      "Size: 30.0 * 18.5 * 13.0mm"
+    ],
+    "mass": 5.7
+  },
+  "ER5A V2 2.4GHz ELRS PWM Receiver": {
+    "facts": [
+      "Power supply: DC 4.5-8.4V",
+      "Weight: 6.7 grams",
+      "Size: 37.0 * 19.3 * 13.0mm"
+    ],
+    "mass": 6.7
+  },
+  "R85C Receiver": {
+    "facts": [
+      "Power supply: DC 4.5 - 8.4V",
+      "Frequency range: 2400-2483.5Mhz",
+      "Weight: 5.55 grams",
+      "Dimensions: 31.0*18.5*13.0 mm"
+    ],
+    "mass": 5.55
+  },
+  "ER3C-i 2.4GHz ELRS PWM Receiver": {
+    "facts": [
+      "Power supply: DC 4.5 - 8.4V",
+      "Battery voltage detection range: DC 4.0 - 35V",
+      "Weight: 4.2 grams",
+      "Dimensions: 26.1*18.5*13.0 mm"
+    ],
+    "mass": 4.2
+  },
+  "MT12 Surface Radio Controller": {
+    "facts": [
+      "Weight: 480 grams",
+      "Operating frequency: 2.400GHz-2.480GHz",
+      "Power supply: DC 4.5 - 8.4V",
+      "Battery voltage detection range: DC 4.0 - 35V",
+      "Weight: 4.2 grams",
+      "Dimensions: 26.1*18.5*13.0 mm",
+      "Frequency range: 2400-2483.5Mhz",
+      "Weight: 5.7 grams",
+      "Dimensions: 31.0*18.5*13.0 mm"
+    ]
+  },
+  "Sticky360 SLIM Gimbal Stick Ends for AG01 & AG01-V": {
+    "facts": [
+      "Weight: 1.9g",
+      "Size: Φ8.3 * 19mm"
+    ]
+  },
+  "AG01-V CNC Metal Gimbal Set": {
+    "facts": [
+      "Working voltage: DC 3.3V",
+      "Temperature range: -20°C-85°C",
+      "Size: 58.7*54.9*33.3mm",
+      "Weight: 76.1g/pc"
+    ]
+  },
+  "Boxer Max Radio Controller (M2)": {
+    "facts": [
+      "Size: 235*178*77mm",
+      "Weight: 532.5g",
+      "Frequency: 2.400GHz-2.480GHz",
+      "Voltage Range: 6.6-8.4V DC"
+    ],
+    "mass": 532.5
+  },
+  "Pocket Radio Controller (M2)": {
+    "facts": [
+      "Weight: 288 grams",
+      "Operating frequency: 2.400GHz-2.480GHz"
+    ],
+    "mass": 288
+  },
+  "ER8G & ER8GV 2.4GHz ELRS PWM Receiver": {
+    "facts": [
+      "Power supply: DC 3.5 - 8.4V",
+      "Battery voltage detection range: DC 4.0 - 35V",
+      "Weight: 12 grams",
+      "Dimensions: 60*13.5*13mm"
+    ]
+  },
+  "ER6G & ER6GV 2.4GHz ELRS PWM Receiver": {
+    "facts": [
+      "Power supply: DC 3.5 - 8.4V",
+      "Battery voltage detection range: DC 3.0 - 26V",
+      "Weight: 5.0 grams",
+      "Dimensions: 42*13*8mm"
+    ]
+  },
+  "ER8 2.4GHz ELRS PWM Receiver": {
+    "facts": [
+      "Power supply: DC 4.5 - 8.4V",
+      "Battery voltage detection range: DC 4.0 - 35V",
+      "Weight: 16.5 grams",
+      "Size: 43*30*15mm"
+    ],
+    "mass": 16.5
+  },
+  "ER6 2.4GHz ELRS PWM Receiver": {
+    "facts": [
+      "Power supply: DC 4.5 - 8.4V",
+      "Weight: 14.5 grams",
+      "Dimensions: 43*25*15mm"
+    ],
+    "mass": 14.5
+  },
+  "ER4 2.4GHz ELRS PWM Receiver": {
+    "facts": [
+      "Power supply: DC 4.5 - 8.4V",
+      "Battery voltage detection range: DC 4.0- 35V",
+      "Weight: 3.0 grams",
+      "Dimensions: 30*15*5mm"
+    ],
+    "mass": 3
+  },
+  "AG01 MINI CNC Hall Gimbals Set New Colors": {
+    "facts": [
+      "Working voltage: DC 3.3V",
+      "Temperature range: -20°C-85°C",
+      "Size: 49*42*48mm",
+      "Weight: 42g(±0.3g)"
+    ]
+  },
+  "AG01 CNC Hall Gimbal (HOLLOW SHAFT Version）": {
+    "facts": [
+      "Working voltage: DC 3.3V",
+      "Temperature range: -20°c-85°c",
+      "Size: 60*53*56mm",
+      "Weight: 162g/set"
+    ]
+  },
+  "TX16S Mark II Radio Controller Silver & Gold (ELRS, M2)": {
+    "facts": [
+      "Size: 287x129x184mm",
+      "Weight: 750g (without battery)",
+      "Working current: 400mA",
+      "Working voltage: 6.6-8.4v DC"
+    ]
+  },
+  "2S 7.4V 6200mAh Lipo Battery": {
+    "facts": [
+      "Nominal Voltage: 7.4V",
+      "Capacity: 6200mAh",
+      "Connector: JST-XH and XT30",
+      "Dimensions: 85mm x 50mm x 21mm",
+      "Weight: 203g"
+    ],
+    "mass": 203
+  },
+  "Boxer Radio Controller (M2)": {
+    "facts": [
+      "Size: 235*178*77mm",
+      "Weight: 532.5g",
+      "Frequency: 2.400GHz-2.480GHz",
+      "Voltage Range: 6.6-8.4V DC"
+    ],
+    "mass": 532.5
+  },
+  "Ranger Nano 2.4GHZ ELRS Module": {
+    "facts": [
+      "Frequency Range: 2400 MHz - 2480 MHz",
+      "Weight: 48g (with antenna) / 39g (without antenna)",
+      "Dimension: 136*42*26mm (with T antenna) / 74*42*26mm (without antenna)"
+    ]
+  },
+  "Ranger Micro 2.4GHZ ELRS Module": {
+    "facts": [
+      "Frequency Range: 2400 MHz - 2480 MHz",
+      "Weight: 50g (with antenna) / 40.5g (without antenna)",
+      "Dimension: 136*49*33mm (with T antenna) / 74*49*33mm (without antenna)"
+    ]
+  },
+  "RP3 V2 ExpressLRS 2.4ghz Nano Receiver": {
+    "facts": [
+      "Frequency Range: 2.404 - 2.479 Ghz",
+      "Working voltage: DC 5V",
+      "Weight: 4.6g (Including two antenna)",
+      "Dimension: 22mm*13mm*4mm"
+    ]
+  },
+  "Ranger 2.4GHz ELRS Module": {
+    "facts": [
+      "Frequency Range: 2400 MHz - 2480 MHz",
+      "Weight: 138g (with Moxon antenna) / 135g (with T antenna) / 126g (without antenna)",
+      "Dimension: 95*51*25mm (without antenna)"
+    ]
+  },
+  "2.4GHz Moxon Directional Antenna": {
+    "facts": [
+      "Frequency: 2.4GHz",
+      "Weight: 12g"
+    ],
+    "mass": 12
+  },
+  "2.4GHz T Antenna": {
+    "facts": [
+      "Frequency: 2.4GHz",
+      "Weight: 9.5g"
+    ],
+    "mass": 9.5
+  },
+  "ER5C 2.4GHz 5Ch ELRS PWM Receiver": {
+    "facts": [
+      "Power supply: DC 4.5-8.4V",
+      "Weight: 6.6 grams",
+      "Size: 37*19*13mm"
+    ],
+    "mass": 6.6
+  },
+  "ER5A 2.4GHz 5Ch ELRS PWM Receiver": {
+    "facts": [
+      "Power supply: DC 4.5-8.4V",
+      "Weight: 6.6 grams",
+      "Size: 37*19*13mm"
+    ],
+    "mass": 6.6
+  },
+  "AG01 CNC Hall Gimbal Sets New Colors": {
+    "facts": [
+      "Working voltage: DC 3.3V",
+      "Temperature range: -20°c-85°c",
+      "Size: 60*53*56mm",
+      "Weight: 162g/set"
+    ]
+  },
+  "UFL 2.4Ghz T Antenna 65mm/95mm for ELRS Receivers": {
+    "facts": [
+      "Weight: 1.76g(65mm), 1.9g(95mm)"
+    ]
+  },
+  "RP2 V2 ExpressLRS 2.4ghz Nano Receiver": {
+    "facts": [
+      "Frequency Range: 2.404 - 2.479 Ghz",
+      "Working voltage: 5v",
+      "Weight: 0.55g (On Board antenna)",
+      "Dimension: 13mm*11mm*7mm"
+    ]
+  },
+  "RP1 V2 ExpressLRS 2.4ghz Nano Receiver": {
+    "facts": [
+      "Frequency Range: 2.404 - 2.479 Ghz",
+      "Working voltage: 5v",
+      "Weight: 2.2g (Including antenna)",
+      "Dimension: 13mm*11mm*3mm"
+    ]
+  },
+  "TX12 Mark II Radio Controller (M2)": {
+    "facts": [
+      "Size: 170*159*108mm",
+      "Weight: 363g",
+      "Frequency: 2.400GHZ-2.480GHZ",
+      "Working Current: 320mA@8.4V (ELRS) / 180mA@8.4V (CC2500)",
+      "Voltage Range: 6.6-8.4v DC"
+    ],
+    "mass": 363
+  },
+  "Sticky360 Mini Gimbal Stick Ends for Zorro & TX12": {
+    "facts": [
+      "Weight: 1.2g",
+      "Size: Φ7.9*21.6mm"
+    ]
+  },
+  "Sticky360 Gimbal Stick Ends for TX16S": {
+    "facts": [
+      "Weight: 1.9g",
+      "Size: Φ9.2* 24mm"
+    ]
+  },
+  "AG01 MINI CNC Hall Gimbals for TX12 & Zorro": {
+    "facts": [
+      "Working voltage: DC 3.3V",
+      "Temperature range: -20°C-85°C",
+      "Size: 49*42*48mm",
+      "Weight: 42g(±0.3g)"
+    ]
+  },
+  "TX16S Mark II Max Radio Controller (Joshua Bardwell Edition / ELRS / M2)": {
+    "facts": [
+      "Size: 287x129x184mm",
+      "Weight: 750g (without battery)",
+      "Working current: 400mA",
+      "Working voltage: 6.6-8.4v DC"
+    ]
+  },
+  "TX16S Mark II Max Radio Controller (M2)": {
+    "facts": [
+      "Size: 287x129x184mm",
+      "Weight: 750g (without battery)",
+      "Working current: 400mA",
+      "Working voltage: 6.6-8.4v DC"
+    ]
+  },
+  "TX16S Mark II Radio Controller (Mode 2)": {
+    "facts": [
+      "Size: 287x129x184mm",
+      "Weight: 750g (without battery)",
+      "Working current: 400mA",
+      "Working voltage: 6.6-8.4v DC"
+    ]
+  },
+  "TX8 Radio Controller": {
+    "facts": [
+      "Size: 158 x 150 x 58mm",
+      "Weight: 338g (without battery)",
+      "Working current: 88Ma@8.4V",
+      "Working voltage: DC4.5-DC18V"
+    ]
+  },
+  "T8 Radio Controller": {
+    "facts": [
+      "Size: 160*130*45mm",
+      "Weight: 218g",
+      "Frequency: 2.400GHZ-2.480GHZ"
+    ],
+    "mass": 218
+  },
+  "TX16S MAX Radio Controller(V1) Hall Gimbal Edition": {
+    "facts": [
+      "Size: 286.9*128.9*183.8mm",
+      "Weight: 750g (without battery)/820g (with 2 x 18650 batteries installed)",
+      "Voltage: DC7-8.4V",
+      "Current: 350mah (NO CRSF)"
+    ]
+  },
+  "TX16S (V1) Hall Gimbal Edition-Silver-Mode 2": {
+    "facts": [
+      "Size: 286.9*128.9*183.8mm",
+      "Weight: 750g (without battery) / 820g (with 2 x 18650 batteries installed)",
+      "Voltage: DC7-8.4V",
+      "Current: 350mah (NO CRSF)"
+    ]
+  },
+  "TX16S Hall Radio Controller with TBS MicroTX (V1) Hall Gimbal Edition-Mode 2": {
+    "facts": [
+      "Size: 286.9*128.9*183.8mm",
+      "Weight: 750g (without battery) / 820g (with 2 x 18650 batteries installed)",
+      "Voltage: DC7-8.4V",
+      "Current: 350mah (NO CRSF)"
+    ]
+  },
+  "TX16S (V1) Hall Gimbal Edition-Mode 2": {
+    "facts": [
+      "Size: 286.9*128.9*183.8mm",
+      "Weight: 750g (without battery) / 820g (with 2 x 18650 batteries installed)",
+      "Voltage: DC7-8.4V",
+      "Current: 350mah (NO CRSF)"
+    ]
+  },
+  "900mah 3.7v Li-ion 18350 Battery for Zorro Radio Controller (2pcs)": {
+    "facts": [
+      "Capacity: 900mah",
+      "Voltage: 3.7v"
+    ]
+  },
+  "TX16S MKII Removable Antenna Set V2": {
+    "facts": [
+      "Frequency: 2.4GHz"
+    ]
+  },
+  "21700 5000mAh Battery for TX16S and TX12 MKII": {
+    "facts": [
+      "Capacity: 5000mAh",
+      "Voltage: 7.4V",
+      "Connector: JST-XH and XT30",
+      "Dimensions: 71.5 x 43.5 x 23.5 mm",
+      "Weight: 155g"
+    ],
+    "mass": 155
+  },
+  "TX16S Hall Radio Controller with TBS MicroTX": {
+    "facts": [
+      "Size: 286.9*128.9*183.8mm",
+      "Weight: 750g (without battery) / 820g (with 2 x 18650 batteries installed)",
+      "Voltage: DC7-8.4V",
+      "Current: 350mah (NO CRSF)"
+    ]
+  },
+  "T8 Pro Radio Controller": {
+    "facts": [
+      "Size: 160*130*60mm",
+      "Weight: 266g",
+      "Frequency: 2.400GHZ-2.480GHZ"
+    ],
+    "mass": 266
+  },
+  "TX16S Mark II MAX Radio Controller (Customized Version)": {
+    "facts": [
+      "Size: 287x129x184mm",
+      "Weight: 750g (without battery)",
+      "Working current: 400mA",
+      "Working voltage: 6.6-8.4v DC"
+    ]
+  },
+  "TX16S MAX Radio Controller": {
+    "facts": [
+      "Size: 286.9*128.9*183.8mm",
+      "Weight: 750g (without battery)/820g (with 2 x 18650 batteries installed)",
+      "Voltage: DC7-8.4V",
+      "Current: 350mah (NO CRSF)"
+    ]
+  },
+  "T8 Lite Radio Controller": {
+    "facts": [
+      "Size: 160*130*45mm",
+      "Weight: 218g",
+      "Frequency: 2.400GHZ-2.480GHZ"
+    ],
+    "mass": 218
+  },
+  "R88 V2 Receiver": {
+    "facts": [
+      "Frequency range: 2400-2483.5Mhz",
+      "Range: more than 1km",
+      "Size: 40x26x16mm",
+      "Weight:11 grams"
+    ],
+    "mass": 11
+  },
+  "R86C V2 Receiver": {
+    "facts": [
+      "Frequency range: 2400-2483.5Mhz",
+      "Power input range: 4.5-8.4V (4.5-6.6V when using SBUS)",
+      "Range: more than 1km",
+      "Size: 45x21.2x12.7mm",
+      "Weight: 8 grams"
+    ],
+    "mass": 8
+  },
+  "R84 V2 Receiver": {
+    "facts": [
+      "Frequency range: 2400-2483.5Mhz",
+      "Size: 17x11mm",
+      "Weight: 2 grams"
+    ],
+    "mass": 2
+  },
+  "R81 V2 Receiver": {
+    "facts": [
+      "Frequency range: 2400-2483.5Mhz",
+      "Power input range: 4.5-6V",
+      "Range: more than 1km",
+      "Size: 17x11mm",
+      "Weight: 2 grams"
+    ],
+    "mass": 2
+  },
+  "TX16S Hall Radio Controller": {
+    "facts": [
+      "Size: 286.9*128.9*183.8mm",
+      "Weight: 750g (without battery) / 820g (with 2 x 18650 batteries installed)",
+      "Voltage: DC7-8.4V",
+      "Current: 350mah (NO CRSF)"
+    ]
+  },
+  "R86 V2 Receiver": {
+    "facts": [
+      "Frequency range: 2400-2483.5Mhz",
+      "Range: more than 1km",
+      "Size: 28x16.5x11mm",
+      "Weight: 4.8 grams"
+    ],
+    "mass": 4.8
+  },
+  "TX16S Hall Radio Controller (Special Color Edition)": {
+    "facts": [
+      "Size: 286.9*128.9*183.8mm",
+      "Weight: 750g (without battery) / 820g (with 2 x 18650 batteries installed)",
+      "Voltage: DC7-8.4V",
+      "Current: 350mah (NO CRSF)"
+    ]
+  },
+  "AG01 CNC Hall Gimbals for TX16S & Boxer": {
+    "facts": [
+      "Working voltage: DC 3.3V",
+      "Temperature range: -20°c-85°c",
+      "Size: 60*53*56mm",
+      "Weight: 125g/pc"
+    ]
+  },
+  "NEXUS-XR Flight Controller Integrated 2.4GHz ExpressLRS Receiver": {
+    "facts": [
+      "Voltage Supply(DC): 5 - 16V",
+      "Frequency Range: 2.4GHz",
+      "Weight: 24.1g"
+    ]
+  },
+  "TX15 Radio Controller (ELRS / M2)": {
+    "facts": [
+      "Size: 178*168*81mm",
+      "Weight: 605g (without battery)",
+      "Frequency: 2.400GHz OR Sub-G 900MHz",
+      "Current: 875mA at max power output",
+      "Voltage Range: 6.6 - 8.4V DC"
+    ]
+  },
+  "TX15 Max Radio Controller (ELRS / M2)": {
+    "facts": [
+      "Size: 178*168*81mm",
+      "Weight: 672g (without battery)",
+      "Frequency: 2.400GHz OR Sub-G 900MHz",
+      "Current: 875mA at max power output",
+      "Voltage Range: 6.6 - 8.4V DC"
+    ]
+  },
+  "AG02 CNC Hall Gimbals for GX15 & TX15 & TX16S & Boxer Radio": {
+    "facts": [
+      "Operating Voltage: DC 3.3V",
+      "Operating Temperature Range: -20°C to +85°C",
+      "Dimensions (Excluding Stick Ends): 53 × 53 × 33.3 mm",
+      "Weight: 73 g ± 1 g (per unit)"
+    ]
+  },
+  "LED Gimbal Rings for TX15 Series Radio": {
+    "facts": [
+      "Operating Voltage: 5.0V",
+      "Operating Current: ≤200mA (varies with lighting effects)"
+    ]
+  },
+  "GX12 Crush Radio Controller (ELRS / M2)": {
+    "facts": [
+      "Size: 183*148*78mm",
+      "Weight: 573g",
+      "Frequency: 2.400GHz and Sub-G 900MHz",
+      "Voltage Range: 6.6 - 8.4V DC",
+      "Current: 390mA - 1000mA (Depending on Rf output)"
+    ],
+    "mass": 573
+  },
+  "T8L Radio Controller (M2)": {
+    "facts": [
+      "Size: 165*120*70mm",
+      "Weight: 204g",
+      "Frequency: 2.400GHz-2.480GHz"
+    ],
+    "mass": 204
+  },
+  "TX16S MK3 Radio Controller (ELRS / M2)": {
+    "facts": [
+      "Voltage Range: 6.6 - 8.4V DC",
+      "Working Current: 1.10A (at max RF output power)",
+      "Frequency: ISM 2.4GHz and Sub-G 900MHz",
+      "Dimensions: 200*178*88mm",
+      "Weight: 813g (without battery)"
+    ]
+  },
+  "TX16S MK3 MAX Radio Controller (ELRS / M2)": {
+    "facts": [
+      "Voltage Range: 6.6 - 8.4V DC",
+      "Working Current: 1.10A (at max RF output power)",
+      "Frequency: ISM 2.4GHz and Sub-G 900MHz",
+      "Dimensions: 200*178*88mm",
+      "Weight: 864g (without battery)"
+    ]
+  },
+  "ERS-CU01 - Real-Time Current Sensor for compatible ExpressLRS PWM Receivers": {
+    "facts": [
+      "Operating voltage: 5–8.4V",
+      "Operating current: 22mA",
+      "Current range: 1–150A",
+      "Current accuracy: ±0.5A",
+      "Voltage accuracy: ±0.1V",
+      "Continuous current: 100A",
+      "Temperature range: –10 ℃ to +85 ℃",
+      "Size: 30 × 25 × 10.5mm",
+      "Weight: 20.6g"
+    ],
+    "mass": 20.6
+  },
+  "ERS-RB01 - Brushless Tachometer for Compatible ExpressLRS PWM Receivers": {
+    "facts": [
+      "Operating voltage: 5–8.4V",
+      "Operating current: 10mA",
+      "Range: 200–300, 000RPM",
+      "Temperature range: –10 ℃ to +85 ℃",
+      "Size: 28 × 12 × 8mm",
+      "Weight: 4.8g"
+    ],
+    "mass": 4.8
+  },
+  "ERS-RC01 - CDI Gas Engine Tachometer for Compatible ExpressLRS PWM Receivers": {
+    "facts": [
+      "Operating voltage: 5–8.4V",
+      "Operating current: 8mA",
+      "Connector type: 3 pin",
+      "Range: 200–300, 000RPM",
+      "Temperature range: –10 ℃ to +85 ℃",
+      "Size: 28 × 12 × 8mm",
+      "Weight: 6.0g"
+    ],
+    "mass": 6
+  },
+  "AG02 Hollow Shaft M5 CNC Hall Gimbal (For custom sticks)": {
+    "facts": [
+      "Operating Voltage: DC 3.3V",
+      "Operating Temperature Range: -20°C to +85°C",
+      "Dimensions (Excluding Stick Ends): 54.6 × 53 × 33.3 mm",
+      "Weight: 67.9 g ± 1 g (per unit)"
+    ]
+  },
+  "AX12 Android Radio Controller": {
+    "facts": [
+      "Working Current: 1.10A (at max output power)",
+      "Frequency: 2.400GHz OR Sub-G 900MHz",
+      "Dimensions: 171*168*73mm",
+      "Weight: 640g"
+    ],
+    "mass": 640
+  },
+  "V6 Hall Effect Gimbal": {
+    "facts": [
+      "Operating Voltage: DC 3.3V",
+      "Operating Temperature: -20°C to 85°C",
+      "Dimensions: 53.0 × 53.0 × 33.3 mm",
+      "Weight: 49.2g (per unit)"
+    ]
+  },
+  "Shorty360 Gimbal Stick Ends Thomas Bitmatta Edition": {
+    "facts": [
+      "Weight: 1.6g",
+      "Dimensions: Ø9.2 × 20mm"
+    ]
+  },
+  "GX15 Radio Controller": {
+    "facts": [
+      "Voltage Range: 6.6 - 8.4V DC",
+      "Current: 850mA (at max output power)",
+      "Frequency: 2.400GHz",
+      "Dimensions: 199*197*78mm",
+      "Weight: 681g (without battery)"
+    ]
+  },
+  "GX15 MAX Radio Controller": {
+    "facts": [
+      "Voltage Range: 6.6 - 8.4V DC",
+      "Current: 850mA (at max output power)",
+      "Frequency: 2.400GHz",
+      "Dimensions: 199*197*78mm",
+      "Weight: 725g (without battery)"
+    ]
+  },
+  "ER12 PWM - Dual-Band GEMINI and GEMINI-X Receiver": {
+    "facts": [
+      "Input Voltage: DC 5.0 – 12.0V",
+      "Voltage Detection Range (EXT-V): DC 4.0 – 70V",
+      "Weight: 22.5 g (without antenna)",
+      "Dimensions: 51.0 × 37.6 × 14.5 mm"
+    ]
+  },
+  "ER16 PWM - Dual-Band GEMINI and GEMINI-X Receiver": {
+    "facts": [
+      "Input Voltage: DC 5.0 – 12.0V",
+      "Voltage Detection Range (EXT-V): DC 4.0 – 70V",
+      "Weight: 33.0 g (without antenna)",
+      "Dimensions: 61.5 × 43.8 × 16.8 mm"
+    ]
+  },
+  "ER3 PRO PWM - Dual-Band GEMINI and GEMINI-X Receiver": {
+    "facts": [
+      "Input Voltage: DC 5.0 – 12.0V",
+      "Voltage Detection Range (EXT-V): DC 4.0 – 70V",
+      "Weight: 13.5 g (without antenna)",
+      "Dimensions: 49.2 × 26.8 × 13.0 mm"
+    ]
+  },
+  "[Pre-order] GX10 Radio Controller": {
+    "facts": [
+      "Dimensions: 180 × 165 × 83 mm",
+      "Weight: 456 g (excluding batteries)",
+      "Frequency Range: 2.4GHz ISM or Sub-G 900MHz (depending on configuration)",
+      "Operating Voltage: 6.6 – 8.4V DC"
+    ]
+  },
+  "[Pre-order] GX10 Max Radio Controller": {
+    "facts": [
+      "Dimensions: 180 × 165 × 83 mm",
+      "Weight: 485 g (excluding batteries)",
+      "Frequency Range: 2.4GHz ISM or Sub-G 900MHz (depending on configuration)",
+      "Operating Voltage: 6.6 – 8.4V DC"
+    ]
+  },
+  "X4 V2 Hall Sensor Gimbals": {
+    "facts": [
+      "Operating temperature range: -20°C to +85°C",
+      "Operating Voltage: DC 3.3V",
+      "Operating Temperature Range: -20°C to +85°C",
+      "Dimensions (Excluding Stick Ends): 49 × 42 × 48 mm",
+      "Weight: 25 g ± 0.3 g (per unit)"
+    ]
+  },
+  "AG01 Mini V2 CNC Hall Sensor Gimbals": {
+    "facts": [
+      "Operating temperature range: -20°C to +85°C",
+      "Operating Voltage: DC 3.3V",
+      "Operating Temperature Range: -20°C to +85°C",
+      "Dimensions (Excluding Stick Ends): 49 × 42 × 48 mm",
+      "Weight: 42 g ± 0.3 g (per unit)"
+    ]
+  },
+  "[Pre-order] MT8 Surface Radio Controller": {
+    "facts": [
+      "Dimensions: 114 × 71 × 162mm",
+      "Weight (without battery): 146g with base / 132g without base",
+      "Frequency: 2.400GHz–2.480GHz"
+    ]
+  },
+  "[Pre-order] ER4C 2.4GHz ExpressLRS Surface PWM Receiver": {
+    "facts": [
+      "Power Supply: DC 3.3–8.4V",
+      "Weight: 6.2 g",
+      "Dimensions: 27.3 × 23.8 × 13.0 mm"
+    ],
+    "mass": 6.2
+  },
+  "[Pre-order] ER10C 2.4GHz ExpressLRS Surface PWM Receiver": {
+    "facts": [
+      "Power Supply: DC 3.3–8.4V",
+      "Weight: 8.8 g",
+      "Dimensions: 38.2 × 24.0 × 13.0 mm"
+    ],
+    "mass": 8.8
+  },
+  "Pixhawk 5X": {
+    "facts": [
+      "FMU Processor: STM32F765",
+      "32 Bit Arm® Cortex®-M7, 216MHz, 2MB memory, 512KB RAM",
+      "IO Processor: STM32F100",
+      "32 Bit Arm® Cortex®-M3, 24MHz, 8KB SRAM",
+      "Max input voltage: 6V",
+      "USB Power Input: 4.75~5.25V"
+    ]
+  },
+  "M9N GPS": {
+    "facts": [
+      "High-gain 25*25*4mm antenna",
+      "Up to 25 Hz (single GNSS),",
+      "Up to 25 Hz (4 concurrent GNSS)",
+      "Up to 10 Hz (4 concurrent GNSS)",
+      "25 x 25 x 4 mm ceramic patch antenna"
+    ]
+  },
+  "SiK Telemetry Radio V3": {
+    "facts": [
+      "SiK Telemetry Radio 100mW",
+      "SiK Telemetry Radio 500mW",
+      "SiK Telemetry Radio 1W",
+      "20 dBm",
+      "27 dBm",
+      "30 dBm"
+    ]
+  },
+  "Pixhawk 4 cable set": {
+    "facts": [
+      "6 to 6 pin cable 26AWG L=150mm N.W=2.2g (power) *3",
+      "4 to 4 pin cable 26AWG L=150mm N.W=1.4g (CAN) *2",
+      "10 to 10 pin cable 26AWG L=150mm N.W=3.8g (PWM) *2",
+      "8 to 8 pin cable 26AWG L=150mm N.W=3.2g (AUX) *1",
+      "7 to 7 pin cable 26AWG L=150mm N.W=1.4g(SPI) *1",
+      "PPM/SBUS out cable 26AWG L=150mm N.W=1.6g *1"
+    ]
+  },
+  "Pixhawk 4 mini cable set": {
+    "facts": [
+      "1、6 to 6 pin cable 26AWG L=150mm N.W=2.2g (power) *2",
+      "2、4 to 4 pin cable 26AWG L=150mm N.W=1.4g (CAN) *1",
+      "4、DEBUG cable 26AWG L=150mm N.W=1.6g *1",
+      "5、XSR receiver cable 26AWG L=150mm N.W=1.2g *1",
+      "6、SBUS receiver cable 26AWG L=150mm N.W=2.6g *1",
+      "7、DSMX receiver cable 26AWG L=150mm N.W=1.4g *1"
+    ]
+  },
+  "Microhard Telemetry Radio": {
+    "facts": [
+      "High voltage BEC onboard, Support DC7~35V voltage supply",
+      "902 to 928 MHz",
+      "840 to 845 MHz",
+      "410 to 480 MHz",
+      "100mW to 1W (20-30dBm)"
+    ]
+  },
+  "Ripper 1404 3800KV Ultralight Brushless Motor": {
+    "facts": [
+      "1x Ripper 1404 3800KV Motor",
+      "4x M2*7mm Screws",
+      "4x M2*10mm Screws"
+    ]
+  },
+  "High Precision RTK GNSS Antennas": {
+    "facts": [
+      "X622A: 31267",
+      "X625A: 33003"
+    ]
+  },
+  "Pixhawk 6X (Rev 3)": {
+    "facts": [
+      "High performance STM32H753 Processor with clock speed up to 480 MHz",
+      "FMU Processor: STM32H753",
+      "32 Bit Arm® Cortex®-M7, 480MHz, 2MB flash memory, 1MB RAM",
+      "IO Processor: STM32F103",
+      "32 Bit Arm® Cortex®-M3, 72MHz, 64KB SRAM",
+      "Max input voltage: 6V"
+    ]
+  },
+  "Pix32 cable set": {
+    "facts": [
+      "1、3P2.54mmpitch 100mm cable*1",
+      "2、6P 1.25mmpitch 150mm cable*2",
+      "3、4P 1.25mmpitch 150mm cable*1"
+    ]
+  },
+  "Kakute H7 Mini cable for DJI air unit": {
+    "facts": [
+      "1136 JST GH 8pin to JST SH 6pin 150mm cable*1",
+      "1137 JST GH 8pin to JST SH 6pin 80mm cable*1"
+    ]
+  },
+  "Kakute H7 cable for DJI air unit": {
+    "facts": [
+      "1120 JST GH 8pin to JST GH 6pin 80mm cable*1",
+      "1125 JST GH 8pin to JST GH 6pin 150mm cable*1"
+    ]
+  },
+  "MMCX to SMA RF Cable (1PC) For DJI Air Unit": {
+    "facts": [
+      "Cable Lengh: 10cm",
+      "Cable for Atlatl 5.8G VTx"
+    ]
+  },
+  "UART Cable for Pixhawk Flight Controllers": {
+    "facts": [
+      "JST GH 6pin to Dupont 1Pin*3 300mm cable*1"
+    ]
+  },
+  "Pixhawk PWM Cable for Tekko32 4in1 ESC": {
+    "facts": [
+      "JST GHR 10Pin to JST SHR 8Pin 28awg 20cm.",
+      "2.54mm Dupont to JST SHR 8Pin 28awg 20cm."
+    ]
+  },
+  "Zorro Radio Controller (M2)": {
+    "facts": [
+      "170*159*108mm",
+      "350 grams",
+      "2.400GHz-2.480GHz",
+      "CC2500: 20dBm max.",
+      "4-in-1: 20dBm max."
+    ]
+  },
+  "Tripod mount": {
+    "facts": [
+      "Mounting screw: 5/8''-11 inch thread"
+    ]
+  },
+  "H-RTK Unicore UM982 (Dual Antenna Heading)": {
+    "facts": [
+      "Galileo E1/E5a/E5b",
+      "Horizontal: 0.8cm + 1ppm",
+      "Vertical: 1.5cm + 1ppm",
+      "20 Hz Raw Data observation",
+      "GH 10P: 150mm"
+    ]
+  },
+  "Pixhawk 6C to SIYI Air Unit Cable": {
+    "facts": [
+      "Includes: JST GH 3pin to JST GH 5pin 250mm cable*1",
+      "JST GH 3Pin to 5Pin 200mm cable*1"
+    ]
+  },
+  "ELRS Receivers Series": {
+    "facts": [
+      "1 * RP1/RP2 ExpressLRS 2.4ghz Nano Receiver",
+      "1 * RP3 ExpressLRS 2.4ghz Nano Receiver",
+      "2 * 65mm UFL 2.4Ghz T Antenna"
+    ]
+  },
+  "Micro M10 GPS": {
+    "facts": [
+      "Up to 25 Hz (single GNSS),",
+      "Up to 10 Hz (4 concurrent GNSS)",
+      "Up to 25 Hz (4 concerrent GNSS)",
+      "25 x 25 x 4 mm ceramic patch antenna"
+    ]
+  },
+  "Micro M9N GPS": {
+    "facts": [
+      "Up to 25 Hz (single GNSS),",
+      "Up to 10 Hz (4 concurrent GNSS)",
+      "Up to 25 Hz (4 concerrent GNSS)",
+      "25 x 25 x 4 mm ceramic patch antenna"
+    ]
+  },
+  "M10 GPS": {
+    "facts": [
+      "High-gain 25*25*4mm antenna",
+      "Up to 25 Hz (single GNSS)",
+      "Up to 25 Hz (4 concurrent GNSS)",
+      "Up to 10 Hz (4 concurrent GNSS)",
+      "25 x 25 x 4 mm ceramic patch antenna"
+    ]
+  },
+  "H-RTK ZED-F9P Ultralight": {
+    "facts": [
+      "Ultralight weight, less than 25 grams",
+      "1cm+1ppm (Horizontal) 3",
+      "≤ 4 g",
+      "1. All satellites at ≥ -130dBm"
+    ]
+  },
+  "30° Antenna Mount": {
+    "facts": [
+      "1x 40cm Antenna Extension Cable For H-RTK Helical",
+      "2x 40cm Antenna Extension Cable For H-RTK Helical"
+    ]
+  },
+  "Pixhawk 6X-RT": {
+    "facts": [
+      "MCU: i.MXRT1176",
+      "Cortex-M7 @ 1GHz",
+      "Cortex-M4 @ 400MHz",
+      "2MB SRAM",
+      "64MB Octal SPI Flash",
+      "IO Processor: STM32F103"
+    ]
+  },
+  "Atlatl HV 5.8G 3W VTx": {
+    "facts": [
+      "Transmission Channel: 56",
+      "Standard: 25mW,1.6W, 2W, 2.5W, 3W",
+      "1.3A/12VDC @ 3000mW",
+      "Standard: 40.8 mm 24.8 mm 13.3mm",
+      "Pro: 53.79 mm 27.8 mm 13.5 mm"
+    ]
+  },
+  "H-RTK mosaic-H (Dual Antenna Heading)": {
+    "facts": [
+      "Horizontal accuracy 0.6 cm + 0.5 ppm",
+      "Vertical accuracy 1 cm + 1 ppm",
+      "0.6cm+0.5ppm",
+      "1.0cm+1ppm",
+      "Standalone, SBAS, DGPS + attitude 50 Hz"
+    ]
+  },
+  "Mounting Plate - Pixhawk 6X": {
+    "facts": [
+      "Standard V2A/B Baseboard Mounting Plate Dimensions"
+    ]
+  },
+  "Microhard Telemetry Radio V2": {
+    "facts": [
+      "XT30 power port with high voltage BEC onboard, supports DC7~35V voltage supply",
+      "902 to 928 MHz",
+      "410 to 480 MHz",
+      "100mW to 1W (20-30dBm)",
+      "Tx Peak: 2A"
+    ]
+  },
+  "Zephyr ELRS Receiver Cable For Pixhawk Flight Controllers": {
+    "facts": [
+      "JST-SH 1.0mm 4-pin to JST-GHR 6-pin adapter cable*1"
+    ]
+  },
+  "M9N & M10 GPS V2 (IP67)": {
+    "facts": [
+      "High-gain 25*25*4mm antenna",
+      "Up to 25 Hz (single GNSS),",
+      "Up to 25 Hz (4 concurrent GNSS)",
+      "Up to 10 Hz (4 concurrent GNSS)",
+      "25 x 25 x 4 mm ceramic patch antenna"
+    ]
+  },
+  "H-RTK NEO-F9P Module": {
+    "facts": [
+      "L1: 2dBi",
+      "L5: 2dBi",
+      "L1: 3.5dBi",
+      "L5: 3.5dBi",
+      "L1: 5.5dBi",
+      "L5: 4dBi"
+    ]
+  },
+  "H-RTK mosaic-G5 (Dual Antenna Heading)": {
+    "facts": [
+      "Beidou: B1I, B1C, B2a, B2I, B2b, B3I",
+      "Galileo: E1, E5a, E5b, E6",
+      "Horizontal accuracy 0.6 cm + 0.5 ppm",
+      "Vertical accuracy 1 cm + 1 ppm",
+      "0.6cm+0.5ppm",
+      "1.0cm+1ppm"
+    ]
+  },
+  "Standard Precision Digital Airspeed Sensors": {
+    "facts": [
+      "1x Rubber Tubing 40cm",
+      "1x Rubber Tubing 100cm"
+    ]
+  },
+  "Breakout deck": {
+    "facts": [
+      "2.54mm header that fits a breadboard (not included)"
+    ]
+  },
+  "micro-USB cable (48cm)": {
+    "facts": [
+      "48cm in length (~19 inches)"
+    ]
+  },
+  "Crazyflie 2.X: 4 x spare 7 mm motor mounts": {
+    "facts": [
+      "4 x 7mm motor mounts"
+    ]
+  },
+  "Motion capture marker deck": {
+    "facts": [
+      "35 marker mount holes (M3) with 5 mm spacing"
+    ]
+  },
+  "Crazyflie Bolt": {
+    "facts": [
+      "Integrated power distribution (max 8A / motor)"
+    ]
+  },
+  "AI-deck 1.1": {
+    "facts": [
+      "2 x Long pin headers ( pin 15mm - plastic 4mm - pin 6mm)"
+    ]
+  },
+  "AI-deck monocrome camera module": {
+    "facts": [
+      "Less than 4mW at QVGA 60FPS",
+      "Less than 2mW at QVGA 30FPS,",
+      "Less than 1.1mW at QQVGA 30FPS.",
+      "324 x 244 window mode up to 60FPS",
+      "2x2 monochrome binning mode up to 120FPS"
+    ]
+  },
+  "AI-deck color camera module": {
+    "facts": [
+      "Less than 4mW at QVGA 60FPS",
+      "Less than 2mW at QVGA 30FPS,",
+      "Less than 1.1mW at QQVGA 30FPS.",
+      "324 x 244 window mode up to 60FPS",
+      "2x2 monochrome binning mode up to 120FPS"
+    ]
+  },
+  "Crazyflie Bolt 1.1": {
+    "facts": [
+      "PCB thickness has been reduced from 1.6mm to 1mm to save weight.",
+      "Integrated power distribution (max 8A / motor)"
+    ]
+  },
+  "Crazyradio 2.0": {
+    "facts": [
+      "Radio power amplifier giving 20dBm output power",
+      "1 x Duck antenna 2dBi"
+    ]
+  },
+  "65mm Micro Whoop Frame for 6x15mm Motors (Eachine E010 Version)": {
+    "facts": [
+      "1 * 65mm Micro Whoop Frame (Eachine E010 Version)"
+    ]
+  },
+  "Transparent 31mm 3-blade Micro Whoop Propellers (0.8mm shaft)": {
+    "facts": [
+      "Inner diameter(31mm props): 0.8mm Shaft",
+      "Height: 7.2mm",
+      "2 * CW 3-blade 31mm Props",
+      "2 * CCW 3-blade 31mm Props"
+    ]
+  },
+  "Screws and Rubber Dampers": {
+    "facts": [
+      "M1.2* 4 screws fit for stock Blade Indcutrix frame / 65mm frames.",
+      "M1.4* 5 screws fit for Eachine black E010 frame / 75mm / 85mm frames.",
+      "Black rubber dampers has a gap of 0.8mm, suitable for ALL brushed FC boards .",
+      "Blue rubber dampers has a gap of 1.8mm, suitable for 2-4S AIO FC boards ."
+    ]
+  },
+  "JST Charging Harness Charger Adapter Cable (2PCS)": {
+    "facts": [
+      "Plug: Male 4mm Banana Plug",
+      "Wire Type:18 AWG Silicone",
+      "Length: 13cm"
+    ]
+  },
+  "48mm 3-blade Micro Whoop Propellers (1.0mm shaft)": {
+    "facts": [
+      "Motors: 8.5x20mm 16000KV motors",
+      "Battery: 550mAh 1S Lipo HV battery",
+      "Props: 48mm 3-blade props",
+      "Inner diameter: 1.0mm Shaft",
+      "Height: 7.2mm",
+      "2 * CW 3-blade 48mm Whoop Props"
+    ]
+  },
+  "75mm Micro Whoop Frame for 8x20mm Motors": {
+    "facts": [
+      "Motors: 8x20mm 14000KV motors",
+      "Frames: 40mm 3-blades props / 40mm 4-blades props",
+      "1 * 75mm Whoop clear plastic frame (Fit 8x20 motors)"
+    ]
+  },
+  "85mm Micro Whoop Frame for 8.5x20mm Motors": {
+    "facts": [
+      "Motors: 8.5x20mm 16000KV motors",
+      "Frames: 48mm 3-blade props",
+      "Battery: 550mAh 1S Lipo HV battery",
+      "1 * 85mm Whoop clear plastic frame (Fit 8.5x20 motors)"
+    ]
+  },
+  "Beta65 Pro Micro Brushless Whoop Frame": {
+    "facts": [
+      "Motor: 0603 brushless motors",
+      "Props: 31mm props (1.0mm shaft version)",
+      "All tested with 4-blades props. 31mm props or 40mm props.",
+      "All throttle values are tested on full charged 550mAh batteries.",
+      "The KV value of 0703/0603 motors are both 15000KV.",
+      "1 * 65mm micro brushless whoop frame"
+    ]
+  },
+  "Sleek Beta65S Frames for 7x16 Motors": {
+    "facts": [
+      "Frame base: 65mm wheelbase distance",
+      "Frame motor holder: 7x16mm coreless motors"
+    ]
+  },
+  "Combo of Beta75S Chameleon (Frame+Canopy+Props)": {
+    "facts": [
+      "Frame base: 75mm wheelbase distance",
+      "Frame motor holder: 8x20 mm motors",
+      "Propeller: 40mm 3-blade 1.0 shaft",
+      "4* CW 3-blade 40mm Whoop Props (1.0 shaft)",
+      "4* CCW 3-blade 40mm Whoop Props (1.0 shaft)"
+    ]
+  },
+  "40mm 3-blade Chameleon Propellers (1.0mm shaft)": {
+    "facts": [
+      "Motors: 8x20mm Coreless Brush Motor , 17500KV",
+      "Props: 40mm 3-blade props (1.0 shaft) (just this one)",
+      "2 * CW 3-blade 40mm Whoop Props (1.0mm shaft)",
+      "2 * CCW 3-blade 40mm Whoop Props (1.0mm shaft)"
+    ]
+  },
+  "AlienWhoop ZER0 Brushed Flight Controller": {
+    "facts": [
+      "5V 2A BEC with 3.3V regulator",
+      "4 * M1.2x4mm screws (Fit for stock Inductrix frame)",
+      "4 * M1.4x5mm screws (Fit for Beta75 etc 75mm frame)"
+    ]
+  },
+  "BETAFPV LED Strip Light (1 PC)": {
+    "facts": [
+      "120cm for Race Flag / 180cm for Circle Gate / 200cm for Arch Gate",
+      "Length: 120cm for Race Flag / 180cm for Circle Gate / 200cm for Arch Gate"
+    ]
+  },
+  "ND Filter ND8 ND16 for Turtle V2 / RunCam Split Mini 2": {
+    "facts": [
+      "Adapt Camera: Turtle V2 camera , RunCam Split Mini 2"
+    ]
+  },
+  "Sleek Beta65S Frames for 7x16 Motors (Grinding Version)": {
+    "facts": [
+      "Frame base: 65mm wheelbase distance",
+      "Frame motor holder: 7x16mm coreless motors"
+    ]
+  },
+  "Power Whoop Connector Cable Set for Beta85X": {
+    "facts": [
+      "Adapt Camera: EOS2 , Turtle V2 and Tarsier 4K Camera",
+      "1 * 7-Pin 4S 16A ESC Cable"
+    ]
+  },
+  "EREADRONE Simulator : Steam Key": {
+    "facts": [
+      "Intel i5 2.4Ghz or Higher / AMD 3Ghz or Higher",
+      "2,4 GHz Intel Core i5"
+    ]
+  },
+  "Lipo Battery Strap Kit": {
+    "facts": [
+      "10*115mm Battery Strap suitable for 2-3S battery",
+      "10*150mm Battery Strap suitable for 3-4S battery",
+      "15x200mm Battery Strap suitable for 4-5S battery",
+      "3* 10x115mm 2-3S Battery Strap",
+      "3* 10x150mm 3-4S Battery Strap",
+      "2* 15x200mm 4-5S Battery Strap"
+    ]
+  },
+  "Beta75 Pro Micro Brushless Whoop Frame": {
+    "facts": [
+      "Propellers: 40mm 4-blade props",
+      "Batteries: 550mAh 1S Lipo HV batteries",
+      "All tested with 4-blades props. 31mm props or 40mm props.",
+      "All throttle values are tested on full charged 550mAh batteries.",
+      "The KV value of 0703/0603 motors are both 15000KV.",
+      "1 * 75mm Micro Brushless Whoop frame"
+    ]
+  },
+  "Wall AC/DC Power Adapter": {
+    "facts": [
+      "Input: 100-240V AC 50/60Hz",
+      "Output : DC12V 3.0A",
+      "Cable length: 80cm"
+    ]
+  },
+  "Caddx Ratel 19mm Micro Starlight 1200TVL HDR Low-Light FPV Camera": {
+    "facts": [
+      "2.1mm Lens",
+      "2.1mm lens +ND8",
+      "1.66mm lens",
+      "1.66mm,2.1mm",
+      "19mm*19mm*19mm",
+      "DC 5-40V"
+    ]
+  },
+  "BETAFPV Moxon Antenna": {
+    "facts": [
+      "Coaxial cable length: 49mm(2.4G)/72mm(915M/868M)",
+      "Gain: 5.6dBi(2.4G)/5.7dBi(915M)/5.7dBi(868M)",
+      "Coaxial cable length: 65mm (2.4G)/90mm (915M)",
+      "Gain: 5.4dBi (2.4G)/5.9dBi (915M)/5.7dBi (868M)",
+      "Suggested for: Any 2.4G/915MHz TX module or radios"
+    ]
+  },
+  "LiteRadio 2 SE Radio Transmitter Main Board": {
+    "facts": [
+      "Protocol ExpressLRS 2.4G",
+      "RF power support 25mW, 50mW and 100mW",
+      "Packet rate support 50Hz, 150Hz, 250Hz and 500Hz"
+    ]
+  },
+  "ELRS Micro TX Module Case and Cooling Fan": {
+    "facts": [
+      "Case Weight: 20g",
+      "Cooling Fan Weight: 6g",
+      "USB Port Size: 6.5*13.5mm",
+      "Cooling Fan Size: 25.5*25.5*10.7mm"
+    ]
+  },
+  "CNC Vista Adapter": {
+    "facts": [
+      "VTX Mounting Hole Size: 20*20mm",
+      "FC Mounting Hole Size: 36.4*36.4mm"
+    ]
+  },
+  "BETAFPV Loop Antenna": {
+    "facts": [
+      "Coaxial cable length: 65mm (2.4G)/90mm ( 868MHz / 915MHz )",
+      "Gain: 2.3dBi (2.4G)/2.3dBi ( 868MHz / 915MHz )",
+      "1 * BETAFPV Loop Antenna (2.4G or 868MHz / 915MHz )"
+    ]
+  },
+  "0702 Brushless Motors": {
+    "facts": [
+      "27000KV, 30000KV",
+      "23000KV, 25000KV, 27000KV"
+    ]
+  },
+  "Pavo Series Battery Strap (2PCS)": {
+    "facts": [
+      "14*130mm Battery Strap suitable for 2~4S 450/650mAh battery",
+      "14*180mm Battery Strap suitable for 4S 850mAh battery",
+      "14*220mm Battery Strap suitable for 4~6S 1000~1500mAh battery",
+      "14*130mm Battery Strap: Pavo20 , Pavo Pico",
+      "14*180mm Battery Strap : Pavo25 V2"
+    ]
+  },
+  "LiteRadio 4 Radio Transmitter": {
+    "facts": [
+      "ExpressLRS 2.4G",
+      "25mW / 50mW / 100mW (adjustable)",
+      "Built-in 1S 1000mAh LiPo",
+      "Built-in 1S 2000mAh LiPo",
+      "5V, max 3A",
+      "4-5 hours at 100mW or max 8 hours at 25mW"
+    ]
+  },
+  "SuperX ELRS Gemini Xross Receiver": {
+    "facts": [
+      "LoRa and blistering 1000Hz FSK modes",
+      "Supports 900M Gemini, 2.4G Gemini, 900M+2.4G GemX"
+    ]
+  },
+  "P1 Air Unit HD VTX": {
+    "facts": [
+      "Air Unit (Camera excluded): Approx. 3.61g",
+      "Air Unit (Camera included): Approx. 6.5g",
+      "Antenna: Approx. 0.44g",
+      "25.5*25.5mm",
+      "ø2.5mm",
+      "Air Unit: 30*30*5.5mm"
+    ]
+  },
+  "HexaCharger 1S Charger": {
+    "facts": [
+      "5V 3A Max~12V 2.5A Max",
+      "5V 3A Max~20V 5A Max",
+      "1A Max ( All Ports In Use)",
+      "3A Max (All Ports In Use)",
+      "24W Max",
+      "78W Max"
+    ]
+  },
+  "Mini HDMI Cable": {
+    "facts": [
+      "Length (connectors not included): 75mm (angled cable), 50mm (straight cable)"
+    ]
+  },
+  "BTF01 Optical Flow & Range Sensor": {
+    "facts": [
+      "LVTTL (3.3V), baud rate: 115200",
+      "50Hz",
+      "21.6 × 16mm"
+    ]
+  },
+  "Flash 2207 FPV Motor-Black": {
+    "facts": [
+      "-41.5g (including 150mm wires)-2207 1950KV",
+      "-42.5g (including 150mm wires)-2207 2005KV",
+      "- KV: 1950KV / 2005KV (select)",
+      "- Motor dimensions (Dia *Len): 28.4*32.3MM",
+      "- Weight: 41.5g with short wire (2207 1950KV)",
+      "- Weight: 42.5g with short wire (2207 2005KV)"
+    ]
+  },
+  "Flash 2207 FPV Motor": {
+    "facts": [
+      "-34.2g (including 150mm wires)",
+      "- KV: 1850KV/2750KV (select)",
+      "- Motor dimensions (Dia *Len): 28.4*32.3MM",
+      "- Weight: 34.3g with short wire",
+      "- Wire length: 20AWG 150mm",
+      "- Mounting pattern: 16*16mm"
+    ]
+  },
+  "Flash 2306 FPV Motor - Black": {
+    "facts": [
+      "-41g (including 150mm wires)",
+      "- KV: 1750KV/2550KV (select)",
+      "- Motor dimensions (Dia *Len): 29.4*31.8MM",
+      "- Weight: 41g with short wire (2306 1750KV)",
+      "- Weight: 42g with short wire (2306 2550KV)",
+      "- Wire length: 20AWG 150mm"
+    ]
+  },
+  "Flash 2306 FPV Motor": {
+    "facts": [
+      "-40g (including 150mm wires)",
+      "- KV: 1750KV",
+      "- Motor dimensions (Dia *Len): 29.4*31.8MM",
+      "- Weight: 40g with short wire",
+      "- Wire length: 20AWG 150mm",
+      "- Mounting pattern: 16*16mm"
+    ]
+  },
+  "Flash 2806.5 FPV Long Range Motor": {
+    "facts": [
+      "- KV: 1350KV / 1850KV (select)",
+      "- Motor dimensions (Dia *Len): 34.6*33.5MM",
+      "- Weight: 48g with short wire",
+      "- Wire length: 20AWG 250mm",
+      "- Mounting pattern: 19*19mm"
+    ]
+  },
+  "Flash 1404 4500KV FPV Motor": {
+    "facts": [
+      "- KV: 4500KV",
+      "- Shaft Diameter: 1.5mm",
+      "- Motor dimensions (Dia *Len): 19.3*15.5MM",
+      "- Weight: 11.5g with short wire",
+      "- Wire length: 24AWG 120mm",
+      "- Mounting pattern: 9*9mm"
+    ]
+  },
+  "FlyFishRC 20mm Lipo Battery Strap - 5Pcs": {
+    "facts": [
+      "Width: 20mm",
+      "20x200mm",
+      "20x250mm",
+      "20x300mm ( as you choose )"
+    ]
+  },
+  "Flash 2207 Replacement Motor Bell - Black": {
+    "facts": [
+      "Replacement Bell For Flash 2207 1950KV/2005KV Motor - Black",
+      "1x M3x4mm Screw"
+    ]
+  },
+  "Flash 2207 Replacement Motor Bell": {
+    "facts": [
+      "Replacement Bell For Flash 2207 1850KV/2750KV Motor",
+      "1x M3x4mm Screw"
+    ]
+  },
+  "Flash 2306 Replacement Motor Bell - Black": {
+    "facts": [
+      "Replacement Bell For Flash 2306 1750KV/2550KV Motor - Black",
+      "1x M3x4mm Screw"
+    ]
+  },
+  "Flash 2306 Replacement Motor Bell": {
+    "facts": [
+      "Replacement Bell For Flash 2306 1750KV/2550KV Motor",
+      "1x M3x4mm Screw"
+    ]
+  },
+  "Volador Gopro 9/10/11 TPU Adjustable Mount": {
+    "facts": [
+      "Suitable Camera: GoPro 9/10/11"
+    ]
+  },
+  "DJI O3 Coaxial Camera Cable": {
+    "facts": [
+      "Length: 60mm/100mm/150mm/170mm/200mm/300mm (Optional)"
+    ]
+  },
+  "Flash 2406 FPV Motor": {
+    "facts": [
+      "- KV: 1800KV/1950KV (select)",
+      "- Motor dimensions (Dia *Len): 30.8*31.9MM",
+      "- Weight: 42 g with short wire",
+      "- Wire length: 20AWG 150mm",
+      "- Mounting pattern: 16*16mm"
+    ]
+  },
+  "Flash 2506 FPV Motor": {
+    "facts": [
+      "- KV: 1550KV/1750KV (select)",
+      "- Motor dimensions (Dia *Len): 31.4*31.9MM",
+      "- Weight: 43 g with short wire",
+      "- Wire length: 20AWG 150mm",
+      "- Mounting pattern: 16*16mm"
+    ]
+  },
+  "FlyFishRC Motor Wire Protection Tube 10mm -20Pcs": {
+    "facts": [
+      "Width:10mm",
+      "98mm:2.2g/pc",
+      "72mm:1.5g/pc",
+      "60mm:1.4g/pc",
+      "50mm:1.2g/pc",
+      "40mm:0.8g/pc"
+    ]
+  },
+  "CNC Aluminum Camera Side Plate For Volador V2 5-6inch O3 frame": {
+    "facts": [
+      "It is fit for Volador V1 V2 II 5/6inch Frame.",
+      "1pair x Black 19mm Silicone Vibration Dampers",
+      "1pair x Black 20mm Silicone Vibration Dampers"
+    ]
+  },
+  "Replacement Motor Bell For Flash 2506": {
+    "facts": [
+      "Replacement Motor Bell For FlyFishRC Flash 2506 1550kv 1750kv."
+    ]
+  },
+  "Replacement Motor Bell For Flash 2406": {
+    "facts": [
+      "Replacement Motor Bell For FlyFishRC Flash 2406 1800kv 1950kv."
+    ]
+  },
+  "Flash 1303.5 5500kv FPV Motor": {
+    "facts": [
+      "- KV: 5500KV",
+      "- Motor dimensions (Dia *Len): 17.6*14.5MM",
+      "- Weight: 10g(with 120mm wire)",
+      "- Wire length: 24AWG 120mm",
+      "- Mounting pattern: 9*9mm"
+    ]
+  },
+  "Flash 2806.5 FPV Long Range Motor -Black": {
+    "facts": [
+      "- KV: 1350KV / 1750KV (select)",
+      "- Motor dimensions (Dia *Len): 34.6*33.5MM",
+      "- Weight: 51g with 250mm wire(48g short wire)",
+      "- Wire length: 20AWG 250mm",
+      "- Mounting pattern: 19*19mm"
+    ]
+  },
+  "Flash 1804 2450KV 3500KV Freestyle Motor": {
+    "facts": [
+      "-14g (including 150mm wires)",
+      "- KV: 3500KV/ 2450KV (select)",
+      "- Motor dimensions (Dia *Len): 23.8*16.5MM",
+      "- Weight: 14g with short wire (1804 2450KV)",
+      "- Weight: 16.5g with short wire (1804 3500KV)",
+      "- Wire length: 22AWG 150mm"
+    ]
+  },
+  "Flash 2004 1800KV 2900KV FPV Motor": {
+    "facts": [
+      "-16g (including 150mm wires)",
+      "- KV: 1800KV/2900KV (select)",
+      "- Motor dimensions (Dia *Len): 26*16.5MM",
+      "- Weight: 16g (including 150mm wires)",
+      "- Wire length: 22AWG 150mm",
+      "- Mounting pattern: 12*12mm"
+    ]
+  },
+  "Flash 2812 900KV Cinelifter Motor": {
+    "facts": [
+      "- KV: 900KV",
+      "- Mounting pattern: 19*19mm M3",
+      "1x Flash 2812 900kv motor"
+    ]
+  },
+  "Sword 2207 6S FPV Motor": {
+    "facts": [
+      "- KV: 1850KV / 1950KV/2050KV (select)",
+      "- Shaft diameter: 4mm",
+      "- Motor dimensions (Dia *Len): 26.9*32.4mm",
+      "- Weight: 38 g with short wire",
+      "- Wire length: 20AWG 150mm",
+      "- Mounting pattern: 16*16mm"
+    ]
+  },
+  "FlyFishRC 15mm 20mm Lipo Battery Strap - 5PCS": {
+    "facts": [
+      "Width: 15/20mm",
+      "15x180mm",
+      "15x200mm",
+      "15x250mm",
+      "20x200mm",
+      "20x250mm ( as you choose )"
+    ]
+  },
+  "DJI O4 Air Unit": {
+    "facts": [
+      "Air Unit Weight (camera module included): 8.2g",
+      "Camera Module Dimensions: 13.4 × 12.4 × 16.5mm",
+      "Air Unit Dimensions: 30 × 30 × 6mm"
+    ]
+  },
+  "DJI O4 Air Unit Pro": {
+    "facts": [
+      "Air Unit Weight (camera module included): 32g",
+      "Camera Module Dimensions: 25.6 × 20 × 23.3mm",
+      "Air Unit Dimensions: 33.5 × 33.5 × 13mm"
+    ]
+  },
+  "CNC Aluminum Camera Side Plate For Volador V2 5-6inch O4 Pro Frame": {
+    "facts": [
+      "It is fit for Volador V1 V2 II 5/6inch Frame-DJI O4 Air Unit Pro Version"
+    ]
+  },
+  "DJI O4 Pro Coaxial Camera Cable": {
+    "facts": [
+      "Length: 150mm/200mm/300mm (Optional)"
+    ]
+  },
+  "Zorro External Antenna Upgrade Kit": {
+    "facts": [
+      "18350 900mah Battery"
+    ]
+  },
+  "TX16S MK3 Custom Radio Controller": {
+    "facts": [
+      "6200mAh Battery",
+      "1 * 1.5mm Hex Wrench"
+    ]
+  },
+  "GX15 2.4G Antenna Kit": {
+    "facts": [
+      "1 * GX15 2.4G Antenna Kit"
+    ]
+  }
+}

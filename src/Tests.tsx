@@ -1,4 +1,4 @@
-import { errors, fmt, readCSV, type Project } from "./model";
+import { errors, fmt, type Project, readCSV } from "./model";
 export function Tests({
 	p,
 	change,
@@ -95,8 +95,8 @@ export function Tests({
 							<tr>
 								<th>Predicted W</th>
 								<th>Measured W</th>
-								<th>Residual W</th>
-								<th>Error %</th>
+								<th>Measured minus predicted W</th>
+								<th>Absolute error %</th>
 							</tr>
 						</thead>
 						<tbody>
@@ -105,7 +105,7 @@ export function Tests({
 									<td>{v}</td>
 									<td>{m}</td>
 									<td>{fmt(stats.diff[i])}</td>
-									<td>{fmt(m ? (100 * stats.diff[i]) / m : null)}</td>
+									<td>{fmt(m ? Math.abs((100 * stats.diff[i]) / m) : null)}</td>
 								</tr>
 							))}
 						</tbody>

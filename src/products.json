@@ -1,0 +1,5177 @@
+[
+	[
+		"Tekko32 F4 4in1 50A ESC(AM32)",
+		"Holybro",
+		"ESC",
+		"https://holybro.com/products/tekko32-f4-4in1-50a-esc"
+	],
+	[
+		"Pixhawk 5X",
+		"Holybro",
+		"Flight controller",
+		"https://holybro.com/products/pixhawk-5x"
+	],
+	["M9N GPS", "Holybro", "Navigation", "https://holybro.com/products/m9n-gps"],
+	[
+		"Kakute H7",
+		"Holybro",
+		"Flight controller",
+		"https://holybro.com/products/kakute-h7"
+	],
+	[
+		"Tekko32 F4 Metal 4in1 65A ESC (AM32)",
+		"Holybro",
+		"ESC",
+		"https://holybro.com/products/tekko32-f4-metal-4in1-65a-esc-65a"
+	],
+	[
+		"PM07 Power Module (14S)",
+		"Holybro",
+		"Power module",
+		"https://holybro.com/products/pixhawk-4-power-module-pm07"
+	],
+	[
+		"PM06 V2 Power Module",
+		"Holybro",
+		"Power module",
+		"https://holybro.com/products/micro-power-module-pm06-v2"
+	],
+	[
+		"Micro M8N GPS",
+		"Holybro",
+		"Navigation",
+		"https://holybro.com/products/micro-m8n-gps"
+	],
+	[
+		"SiK Telemetry Radio V3",
+		"Holybro",
+		"Telemetry",
+		"https://holybro.com/products/sik-telemetry-radio-v3"
+	],
+	[
+		"Pixhawk 4 cable set",
+		"Holybro",
+		"Harness",
+		"https://holybro.com/products/pixhawk-4-cable-set"
+	],
+	[
+		"Pixhawk 4 mini cable set",
+		"Holybro",
+		"Harness",
+		"https://holybro.com/products/pixhawk-4-mini-cable-set"
+	],
+	[
+		"Durandal",
+		"Holybro",
+		"Flight controller",
+		"https://holybro.com/products/durandal"
+	],
+	[
+		"H-RTK F9P Rover (IST8310 Compass)",
+		"Holybro",
+		"Navigation",
+		"https://holybro.com/products/h-rtk-f9p-gnss-series"
+	],
+	[
+		"Nano M8 5883 GPS Module",
+		"Holybro",
+		"Navigation",
+		"https://holybro.com/products/nano-m8-5883-gps-module"
+	],
+	[
+		"XBP9X Telemetry Radio",
+		"Holybro",
+		"Telemetry",
+		"https://holybro.com/products/xbp9x-radio"
+	],
+	[
+		"ST VL53L1X Lidar",
+		"Holybro",
+		"Sensor",
+		"https://holybro.com/products/st-vl53l1x-lidar"
+	],
+	[
+		"Holybro Mini FOC ESC Based on VESC®6",
+		"Holybro",
+		"ESC",
+		"https://holybro.com/products/holybro-mini-foc-esc-based-on-vesc%C2%AE6"
+	],
+	[
+		"Tekko32 F4 4in1 Mini 45A ESC (AM32)",
+		"Holybro",
+		"ESC",
+		"https://holybro.com/products/tekko32-f4-4in1-mini-45a-esc"
+	],
+	[
+		"Microhard Telemetry Radio",
+		"Holybro",
+		"Telemetry",
+		"https://holybro.com/products/microhard-radio"
+	],
+	[
+		"Holybro FETtec FC G4 v1.7",
+		"Holybro",
+		"Flight controller",
+		"https://holybro.com/products/holybro-fettec-fc-g4"
+	],
+	[
+		"Ripper 1404 3800KV Ultralight Brushless Motor",
+		"Holybro",
+		"Motor",
+		"https://holybro.com/products/ripper-1404-3800kv-ultralight-brushless-motor"
+	],
+	[
+		"Kakute H7 v2 Stacks",
+		"Holybro",
+		"Flight controller",
+		"https://holybro.com/products/kakute-h7-v2-stacks"
+	],
+	[
+		"Holybro FETTEC FC-G4 Stacks",
+		"Holybro",
+		"Flight controller",
+		"https://holybro.com/products/fettec-fc-g4-stacks"
+	],
+	[
+		"Tekko32 F4 45A ESC (AM32)",
+		"Holybro",
+		"ESC",
+		"https://holybro.com/products/tekko32-f4-45a-esc"
+	],
+	[
+		"Kakute H7 Mini Stacks",
+		"Holybro",
+		"Flight controller",
+		"https://holybro.com/products/kakute-h7-mini-stacks"
+	],
+	[
+		"Pixhawk Debug Adapter",
+		"Holybro",
+		"Harness",
+		"https://holybro.com/products/pixhawk-debug-adapter"
+	],
+	[
+		"PM03D Power Module",
+		"Holybro",
+		"Power module",
+		"https://holybro.com/products/pm03d-power-module"
+	],
+	[
+		"Power Distribution Board (PDB) 60A",
+		"Holybro",
+		"Power module",
+		"https://holybro.com/products/power-distribution-board-pdb"
+	],
+	[
+		"Pixhawk 5X cable set",
+		"Holybro",
+		"Harness",
+		"https://holybro.com/products/pixhawk-5x-cable-set"
+	],
+	[
+		"High Precision RTK GNSS Antennas",
+		"Holybro",
+		"Antenna",
+		"https://holybro.com/products/high-precision-rtk-gnss-antennas"
+	],
+	[
+		"RadioMaster TX16S Mark II Radio Controller (Mode 2)",
+		"Holybro",
+		"Ground equipment",
+		"https://holybro.com/products/radiomaster-tx16s"
+	],
+	[
+		"RadioMaster R81 Receiver",
+		"Holybro",
+		"Receiver",
+		"https://holybro.com/products/radiomaster-r81-receiver"
+	],
+	[
+		"Pixhawk 6C",
+		"Holybro",
+		"Flight controller",
+		"https://holybro.com/products/pixhawk-6c"
+	],
+	[
+		"Pixhawk 6C Cable Set",
+		"Holybro",
+		"Harness",
+		"https://holybro.com/products/pixhawk-6c-cable-set"
+	],
+	[
+		"Pixhawk RPi CM4/5 Baseboard",
+		"Holybro",
+		"Flight controller",
+		"https://holybro.com/products/pixhawk-rpi-cm4-baseboard"
+	],
+	[
+		"Kakute H7 V2",
+		"Holybro",
+		"Flight controller",
+		"https://holybro.com/products/kakute-h7-v2"
+	],
+	[
+		"Pixhawk 6X (Rev 3)",
+		"Holybro",
+		"Flight controller",
+		"https://holybro.com/products/pixhawk-6x-rev3"
+	],
+	[
+		"Pix32 cable set",
+		"Holybro",
+		"Harness",
+		"https://holybro.com/products/spare-parts-pix32-v5-cable-set"
+	],
+	[
+		"UART to USB Converter",
+		"Holybro",
+		"Interface",
+		"https://holybro.com/products/uart-to-usb-converter"
+	],
+	[
+		"Kakute H7 Mini cable for DJI air unit",
+		"Holybro",
+		"Harness",
+		"https://holybro.com/products/kakute-h7-mini-cable-for-dji-air-unit"
+	],
+	[
+		"GPS Extended Length Cable",
+		"Holybro",
+		"Harness",
+		"https://holybro.com/products/gps-extended-length-cable-42cm"
+	],
+	[
+		"Kakute H7 cable for DJI air unit",
+		"Holybro",
+		"Harness",
+		"https://holybro.com/products/kakute-h7-cable-for-dji-air-unit"
+	],
+	[
+		"PM02 V3 Power Module (12S)",
+		"Holybro",
+		"Power module",
+		"https://holybro.com/products/pm02-v3-12s-power-module"
+	],
+	[
+		"MMCX to SMA RF Cable (1PC) For DJI Air Unit",
+		"Holybro",
+		"Harness",
+		"https://holybro.com/products/sma-k-to-mmcx-j-rg178-80mm"
+	],
+	[
+		"MMCX to SMA Female 200mm Antenna Extension Cable For DJI Air Unit",
+		"Holybro",
+		"Harness",
+		"https://holybro.com/products/mmcx-to-sma-female-200mm-antenna-extension-cable-for-dji-air-unit"
+	],
+	[
+		"UART Cable for Pixhawk Flight Controllers",
+		"Holybro",
+		"Harness",
+		"https://holybro.com/products/uart-cable-for-pixhawk-flight-controllers"
+	],
+	[
+		"Strap battery strap",
+		"Holybro",
+		"Mechanical",
+		"https://holybro.com/products/strap20-200mm-battery-strap2pcs"
+	],
+	[
+		"PM02D Power Module(2S-12S)",
+		"Holybro",
+		"Power module",
+		"https://holybro.com/products/pm02d-power-module"
+	],
+	[
+		"Pixhawk 6X Cable Set",
+		"Holybro",
+		"Harness",
+		"https://holybro.com/products/pixhawk-6x-cable-set"
+	],
+	[
+		"Pixhawk Baseboards",
+		"Holybro",
+		"Flight controller",
+		"https://holybro.com/products/pixhawk-baseboards"
+	],
+	[
+		"DroneCAN GPS Extended Length Cable (45cm)",
+		"Holybro",
+		"Harness",
+		"https://holybro.com/products/dronecan-gps-extended-length-cable-45cm"
+	],
+	[
+		"Kakute H7 cable for DJI O3 Air Unit",
+		"Holybro",
+		"Harness",
+		"https://holybro.com/products/kakute-h7-cable-for-dji-o3-air-unit"
+	],
+	[
+		"Pixhawk PWM Cable for Tekko32 4in1 ESC",
+		"Holybro",
+		"ESC",
+		"https://holybro.com/products/pixhawk-pwm-cable-for-tekko32-4in1-esc"
+	],
+	[
+		"PMW3901 Optical Flow Sensor",
+		"Holybro",
+		"Navigation",
+		"https://holybro.com/products/pmw3901-optical-flow-sensor"
+	],
+	[
+		"Zorro Radio Controller (M2)",
+		"Holybro",
+		"Ground equipment",
+		"https://holybro.com/products/zorro-radio-controller-m2"
+	],
+	[
+		"Radiomaster TX12 Mark II Radio Controller",
+		"Holybro",
+		"Ground equipment",
+		"https://holybro.com/products/tx12-mark-ii-radio-controller-m2"
+	],
+	[
+		"RadioMaster Boxer Radio Controller",
+		"Holybro",
+		"Ground equipment",
+		"https://holybro.com/products/boxer-radio-controller-m2"
+	],
+	[
+		"JST GH 10Pin Cable",
+		"Holybro",
+		"Harness",
+		"https://holybro.com/products/jst-gh-10pin-cable"
+	],
+	[
+		"Depth Camera Mount",
+		"Holybro",
+		"Mechanical",
+		"https://holybro.com/products/depth-camera-mount"
+	],
+	[
+		"DroneCAN H-RTK F9P Helical",
+		"Holybro",
+		"Navigation",
+		"https://holybro.com/products/dronecan-h-rtk-f9p-helical"
+	],
+	[
+		"DroneCAN H-RTK F9P Rover",
+		"Holybro",
+		"Navigation",
+		"https://holybro.com/products/dronecan-h-rtk-f9p-rover"
+	],
+	[
+		"1/4\"-20 UNC Adapter for H-RTK",
+		"Holybro",
+		"Harness",
+		"https://holybro.com/products/1-4-20-unc-adapter-for-h-rtk"
+	],
+	[
+		"Antenna Extension Cable For H-RTK Helical",
+		"Holybro",
+		"Harness",
+		"https://holybro.com/products/antenna-extension-cable-for-h-rtk-helical"
+	],
+	[
+		"Fixed Carbon Fiber GPS mount",
+		"Holybro",
+		"Mechanical",
+		"https://holybro.com/products/fixed-carbon-fiber-gps-mount"
+	],
+	[
+		"Tripod mount",
+		"Holybro",
+		"Mechanical",
+		"https://holybro.com/products/tripod-mount"
+	],
+	[
+		"H-RTK Helical Mount",
+		"Holybro",
+		"Mechanical",
+		"https://holybro.com/products/vertical-mount-for-h-rtk-helical"
+	],
+	[
+		"H-RTK Unicore UM982 (Dual Antenna Heading)",
+		"Holybro",
+		"Navigation",
+		"https://holybro.com/products/h-rtk-unicore-um982"
+	],
+	[
+		"Pixhawk 6C to SIYI Air Unit Cable",
+		"Holybro",
+		"Harness",
+		"https://holybro.com/products/pixhawk-6c-to-siyi-air-unit-cable"
+	],
+	[
+		"Pixhawk 6C Mini A&B Cable Set",
+		"Holybro",
+		"Harness",
+		"https://holybro.com/products/pixhawk-6c-mini-cable-set"
+	],
+	[
+		"PM06D Power Module (14S)",
+		"Holybro",
+		"Power module",
+		"https://holybro.com/products/pm06d-power-module"
+	],
+	[
+		"DroneCAN RM3100 Professional Grade Compass (IP66)",
+		"Holybro",
+		"Navigation",
+		"https://holybro.com/products/dronecan-rm3100-compass"
+	],
+	[
+		"DroneCAN M9N GPS",
+		"Holybro",
+		"Navigation",
+		"https://holybro.com/products/dronecan-m9n-gps"
+	],
+	[
+		"RadioMaster R86C V2 Receiver",
+		"Holybro",
+		"Receiver",
+		"https://holybro.com/products/radiomaster-r86c-receiver"
+	],
+	[
+		"ELRS Receivers Series",
+		"Holybro",
+		"Receiver",
+		"https://holybro.com/products/elrs-receivers-series"
+	],
+	[
+		"Kakute H7 v1.5 Stacks",
+		"Holybro",
+		"Flight controller",
+		"https://holybro.com/products/kakute-h7-v1-stacks"
+	],
+	[
+		"Micro M10 GPS",
+		"Holybro",
+		"Navigation",
+		"https://holybro.com/products/micro-m10-gps"
+	],
+	[
+		"Micro M9N GPS",
+		"Holybro",
+		"Navigation",
+		"https://holybro.com/products/micro-m9n-gps"
+	],
+	[
+		"Kakute F4 V2.4 (MPU6000)",
+		"Holybro",
+		"Flight controller",
+		"https://holybro.com/products/kakute-f4-v2-4"
+	],
+	[
+		"Kakute F4 V2.4 Stacks",
+		"Holybro",
+		"Flight controller",
+		"https://holybro.com/products/kakute-f4-v2-4-stacks"
+	],
+	[
+		"Tekko32 F4 4in1 60A ESC (AM32)",
+		"Holybro",
+		"ESC",
+		"https://holybro.com/products/tekko32-f4-4in1-60a-esc"
+	],
+	[
+		"Tekko32 F4 4in1 Mini 50A ESC (AM32)",
+		"Holybro",
+		"ESC",
+		"https://holybro.com/products/tekko32-f4-4in1-mini-50a-esc"
+	],
+	[
+		"Kakute H743-Wing",
+		"Holybro",
+		"Flight controller",
+		"https://holybro.com/products/kakute-h743-wing"
+	],
+	["M10 GPS", "Holybro", "Navigation", "https://holybro.com/products/m10-gps"],
+	[
+		"Durandal Cable Set",
+		"Holybro",
+		"Harness",
+		"https://holybro.com/products/durandal-cable-set"
+	],
+	[
+		"PIX32 V6 Cable Set",
+		"Holybro",
+		"Harness",
+		"https://holybro.com/products/pix32-v6-cable-set"
+	],
+	[
+		"Pix32 V6 Baseboards",
+		"Holybro",
+		"Interface",
+		"https://holybro.com/products/pix32-v6-baseboards"
+	],
+	[
+		"H-RTK ZED-F9P Ultralight",
+		"Holybro",
+		"Navigation",
+		"https://holybro.com/products/h-rtk-f9p-ultralight"
+	],
+	[
+		"40cm Antenna Extension Cable For Telemetry Radio",
+		"Holybro",
+		"Harness",
+		"https://holybro.com/products/antenna-extension-cable-for-microhard-telemetry-radio"
+	],
+	[
+		"30° Antenna Mount",
+		"Holybro",
+		"Mechanical",
+		"https://holybro.com/products/30-antenna-mount"
+	],
+	[
+		"Pixhawk 6X-RT",
+		"Holybro",
+		"Flight controller",
+		"https://holybro.com/products/pixhawk-6x-rt"
+	],
+	[
+		"Kakute G4 AIO FC w/ 35A ESC (AM32)",
+		"Holybro",
+		"Flight controller",
+		"https://holybro.com/products/kakute-g4-aio-35a"
+	],
+	[
+		"Atlatl HV 5.8G 3W VTx",
+		"Holybro",
+		"Video transmitter",
+		"https://holybro.com/products/atlatl-3w-vtx"
+	],
+	[
+		"Atlatl HV V2 VTX - 1.2GHz 1W",
+		"Holybro",
+		"Video transmitter",
+		"https://holybro.com/products/atlatl-hv-v2-1-2ghz-vtx"
+	],
+	[
+		"H-RTK mosaic-H (Dual Antenna Heading)",
+		"Holybro",
+		"Navigation",
+		"https://holybro.com/products/h-rtk-mosaic"
+	],
+	[
+		"Kakute F722 Flight Controller",
+		"Holybro",
+		"Flight controller",
+		"https://holybro.com/products/kakute-f722"
+	],
+	[
+		"Pixhawk 6X Pro",
+		"Holybro",
+		"Flight controller",
+		"https://holybro.com/products/pixhawk-6x-pro"
+	],
+	[
+		"Kakute F722 Stacks",
+		"Holybro",
+		"Flight controller",
+		"https://holybro.com/products/kakute-f722-stacks"
+	],
+	[
+		"Pixhawk 4",
+		"Holybro",
+		"Flight controller",
+		"https://holybro.com/products/pixhawk-4"
+	],
+	[
+		"Pixhawk 6X",
+		"Holybro",
+		"Flight controller",
+		"https://holybro.com/products/pixhawk-6x"
+	],
+	[
+		"PM08-CAN Power Module 14S, 200A",
+		"Holybro",
+		"Power module",
+		"https://holybro.com/products/dronecan-pm08-power-module-14s-200a"
+	],
+	[
+		"Power Adapter for Jetson Orin (15V /4.3A)",
+		"Holybro",
+		"Harness",
+		"https://holybro.com/products/power_adapter_for_jetson_orin"
+	],
+	[
+		"Pixhawk Jetson Baseboard Cable Set",
+		"Holybro",
+		"Harness",
+		"https://holybro.com/products/pixhawk-jetson-baseboard-cable-set"
+	],
+	[
+		"Kakute F405-Wing Mini",
+		"Holybro",
+		"Flight controller",
+		"https://holybro.com/products/kakute-f405-wing-mini"
+	],
+	[
+		"High Precision DroneCAN Airspeed Sensor - DLVR",
+		"Holybro",
+		"Sensor",
+		"https://holybro.com/products/high-precision-dronecan-airspeed-sensor-dlvr"
+	],
+	[
+		"H-RTK ZED-F9P Rover (IP66, RM3100 Compass)",
+		"Holybro",
+		"Navigation",
+		"https://holybro.com/products/h-rtk-zed-f9p-rover"
+	],
+	[
+		"Mounting Plate - Pixhawk 6X",
+		"Holybro",
+		"Mechanical",
+		"https://holybro.com/products/standard-baseboard-mounting-plate"
+	],
+	[
+		"Tekko32 F4 4in1 Mini 50A ESC(AM32)",
+		"Holybro",
+		"ESC",
+		"https://holybro.com/products/tekko32-f4-4in1-mini-50a-escam32"
+	],
+	[
+		"High-Precision Vertical Array Patch Antennas (IP67)",
+		"Holybro",
+		"Antenna",
+		"https://holybro.com/products/high-precision-vertical-array-patch-antenna"
+	],
+	[
+		"Pixhawk 6C Mini",
+		"Holybro",
+		"Flight controller",
+		"https://holybro.com/products/pixhawk-6c-mini"
+	],
+	[
+		"Kakute H7 Mini",
+		"Holybro",
+		"Flight controller",
+		"https://holybro.com/products/kakute-h7-mini"
+	],
+	[
+		"H-RTK NEO-F9P Rover (IP66, RM3100 Compass)",
+		"Holybro",
+		"Navigation",
+		"https://holybro.com/products/h-rtk-neo-f9p-rover-rm3100-compass"
+	],
+	[
+		"H-Flow (Optical Flow and Distance Sensor Module)",
+		"Holybro",
+		"Navigation",
+		"https://holybro.com/products/h-flow"
+	],
+	[
+		"Power Distribution Board (PDB) 300A - Top Entry",
+		"Holybro",
+		"Power module",
+		"https://holybro.com/products/power-distribution-board-pdb-300a-top-entry"
+	],
+	[
+		"Power Distribution Board (PDB) 300A - Side Entry",
+		"Holybro",
+		"Power module",
+		"https://holybro.com/products/power-distribution-board-pdb-300a-side-entry"
+	],
+	[
+		"High-Precision Aviation Antenna (HANT-X601A)",
+		"Holybro",
+		"Antenna",
+		"https://holybro.com/products/high-precision-aviation-antennas-ip67"
+	],
+	[
+		"SiK Telemetry Radio - Long Range",
+		"Holybro",
+		"Telemetry",
+		"https://holybro.com/products/sik-telemetry-radio-1w"
+	],
+	[
+		"Microhard Telemetry Radio V2",
+		"Holybro",
+		"Telemetry",
+		"https://holybro.com/products/microhard-telemetry-radio-v2"
+	],
+	[
+		"Zephyr ELRS Gemini X dual band receiver",
+		"Holybro",
+		"Receiver",
+		"https://holybro.com/products/zephyr_elrs_rx"
+	],
+	[
+		"Zephyr ELRS Receiver Cable For Pixhawk Flight Controllers",
+		"Holybro",
+		"Harness",
+		"https://holybro.com/products/zephyr-pixhawkcable"
+	],
+	[
+		"PWM EXT Board",
+		"Holybro",
+		"Interface",
+		"https://holybro.com/products/pwm-ext-board"
+	],
+	[
+		"M9N & M10 GPS V2 (IP67)",
+		"Holybro",
+		"Navigation",
+		"https://holybro.com/products/m9n-m10-gps-v2"
+	],
+	[
+		"H-RTK NEO-F9P Module",
+		"Holybro",
+		"Navigation",
+		"https://holybro.com/products/h-rtk-neo-f9p-module"
+	],
+	[
+		"H-RTK mosaic-G5 (Dual Antenna Heading)",
+		"Holybro",
+		"Navigation",
+		"https://holybro.com/products/h-rtk-mosaic-g5-dual-antenna-heading"
+	],
+	[
+		"2.4GHz/900MHz Dual-Band T Antenna(IPEX1)",
+		"Holybro",
+		"Antenna",
+		"https://holybro.com/products/zephyr-dual-band-antenna"
+	],
+	[
+		"Standard Precision Digital Airspeed Sensors",
+		"Holybro",
+		"Sensor",
+		"https://holybro.com/products/digital-air-speed-sensor-standard"
+	],
+	[
+		"H-RTK F9P Base",
+		"Holybro",
+		"Navigation",
+		"https://holybro.com/products/h-rtk-f9p-base"
+	],
+	[
+		"H-RTK F9P Helical (IST8310 Compass)",
+		"Holybro",
+		"Navigation",
+		"https://holybro.com/products/h-rtk-f9p-helical"
+	],
+	[
+		"Debug adapter",
+		"Bitcraze",
+		"Harness",
+		"https://store.bitcraze.io/products/debug-adapter"
+	],
+	[
+		"BigQuad deck",
+		"Bitcraze",
+		"Kit",
+		"https://store.bitcraze.io/products/bigquad-deck"
+	],
+	[
+		"Buzzer deck",
+		"Bitcraze",
+		"Lighting",
+		"https://store.bitcraze.io/products/buzzer-deck"
+	],
+	[
+		"Prototyping deck",
+		"Bitcraze",
+		"Interface",
+		"https://store.bitcraze.io/products/prototyping-deck"
+	],
+	[
+		"Breakout deck",
+		"Bitcraze",
+		"Interface",
+		"https://store.bitcraze.io/products/breakout-deck"
+	],
+	[
+		"LED-ring deck",
+		"Bitcraze",
+		"Lighting",
+		"https://store.bitcraze.io/products/led-ring-deck"
+	],
+	[
+		"Propeller pack",
+		"Bitcraze",
+		"Propeller",
+		"https://store.bitcraze.io/products/propeller-pack"
+	],
+	[
+		"7 mm DC-motor",
+		"Bitcraze",
+		"Motor",
+		"https://store.bitcraze.io/products/7-mm-dc-motor"
+	],
+	[
+		"Battery holder deck",
+		"Bitcraze",
+		"Mechanical",
+		"https://store.bitcraze.io/products/battery-holder-deck"
+	],
+	[
+		"Female deck connector",
+		"Bitcraze",
+		"Harness",
+		"https://store.bitcraze.io/products/female-deck-connector"
+	],
+	[
+		"Loco positioning node",
+		"Bitcraze",
+		"Navigation",
+		"https://store.bitcraze.io/products/loco-positioning-node"
+	],
+	[
+		"Loco positioning deck",
+		"Bitcraze",
+		"Navigation",
+		"https://store.bitcraze.io/products/loco-positioning-deck"
+	],
+	[
+		"micro-USB cable (48cm)",
+		"Bitcraze",
+		"Harness",
+		"https://store.bitcraze.io/products/micro-usb-cable-48cm"
+	],
+	[
+		"Crazyflie 2.X: 4 x spare 7 mm motor mounts",
+		"Bitcraze",
+		"Mechanical",
+		"https://store.bitcraze.io/products/crazyflie-2-0-4-x-spare-7-mm-motor-mounts"
+	],
+	[
+		"500mA LiPo USB charger",
+		"Bitcraze",
+		"Charger",
+		"https://store.bitcraze.io/products/500ma-lipo-usb-charger"
+	],
+	[
+		"4 x 7 mm DC-motor pack for Crazyflie 2.X",
+		"Bitcraze",
+		"Motor",
+		"https://store.bitcraze.io/products/4-x-7-mm-dc-motor-pack-for-crazyflie-2"
+	],
+	[
+		"SD-card deck",
+		"Bitcraze",
+		"Interface",
+		"https://store.bitcraze.io/products/sd-card-deck"
+	],
+	[
+		"Z-ranger deck",
+		"Bitcraze",
+		"Sensor",
+		"https://store.bitcraze.io/products/z-ranger-deck"
+	],
+	[
+		"Flow deck",
+		"Bitcraze",
+		"Navigation",
+		"https://store.bitcraze.io/products/flow-deck"
+	],
+	[
+		"Flow breakout board",
+		"Bitcraze",
+		"Interface",
+		"https://store.bitcraze.io/products/flow-breakout"
+	],
+	[
+		"Multi-ranger deck",
+		"Bitcraze",
+		"Sensor",
+		"https://store.bitcraze.io/products/multi-ranger-deck"
+	],
+	[
+		"Lighthouse positioning deck",
+		"Bitcraze",
+		"Navigation",
+		"https://store.bitcraze.io/products/lighthouse-positioning-deck"
+	],
+	[
+		"Qi 1.2 wireless charging deck",
+		"Bitcraze",
+		"Charger",
+		"https://store.bitcraze.io/products/qi-1-2-wireless-charging-deck"
+	],
+	[
+		"Motion capture marker deck",
+		"Bitcraze",
+		"Interface",
+		"https://store.bitcraze.io/products/motion-capture-marker-deck"
+	],
+	[
+		"Crazyflie Bolt",
+		"Bitcraze",
+		"Flight controller",
+		"https://store.bitcraze.io/products/crazyflie-bolt"
+	],
+	[
+		"Active marker deck",
+		"Bitcraze",
+		"Interface",
+		"https://store.bitcraze.io/products/active-marker-deck"
+	],
+	[
+		"AI-deck 1.1",
+		"Bitcraze",
+		"Interface",
+		"https://store.bitcraze.io/products/ai-deck-1-1"
+	],
+	[
+		"AI-deck monocrome camera module",
+		"Bitcraze",
+		"Camera",
+		"https://store.bitcraze.io/products/ai-deck-monocrome-camera-module"
+	],
+	[
+		"AI-deck color camera module",
+		"Bitcraze",
+		"Camera",
+		"https://store.bitcraze.io/products/copy-of-ai-deck-color-camera-module"
+	],
+	[
+		"250mAh LiPo battery",
+		"Bitcraze",
+		"Battery",
+		"https://store.bitcraze.io/products/250mah-lipo-battery"
+	],
+	[
+		"Crazyflie Bolt 1.1",
+		"Bitcraze",
+		"Flight controller",
+		"https://store.bitcraze.io/products/crazyflie-bolt-1-1"
+	],
+	[
+		"4 x 7x20 mm DC-motor pack for Crazyflie 2.X (thrust upgrade)",
+		"Bitcraze",
+		"Motor",
+		"https://store.bitcraze.io/products/4-x-7x20-mm-dc-motor-pack-for-crazyflie-2-x-thrust-upgrade"
+	],
+	[
+		"Propeller 47-17 (4CCW+4CW) (green)",
+		"Bitcraze",
+		"Propeller",
+		"https://store.bitcraze.io/products/propeller-47-17-green"
+	],
+	[
+		"Propeller 47-17 (4CCW+4CW) (black)",
+		"Bitcraze",
+		"Propeller",
+		"https://store.bitcraze.io/products/propeller-47-17-black"
+	],
+	[
+		"350mAh LiPo battery",
+		"Bitcraze",
+		"Battery",
+		"https://store.bitcraze.io/products/350mah-lipo-battery"
+	],
+	[
+		"HQ Ultralight prop 51MMX2-1MM Light Grey (2CW+2CCW)",
+		"Bitcraze",
+		"Propeller",
+		"https://store.bitcraze.io/products/hqprop-51mmx2-1mm-light-grey-2cw-2ccw"
+	],
+	[
+		"Propeller 55-35 (4CCW+4CW) (green)",
+		"Bitcraze",
+		"Propeller",
+		"https://store.bitcraze.io/products/propeller-55-35-4ccw-4cw-green"
+	],
+	[
+		"Propeller 55-35 (4CCW+4CW) (black)",
+		"Bitcraze",
+		"Propeller",
+		"https://store.bitcraze.io/products/propeller-55-35-4ccw-4cw-black"
+	],
+	[
+		"Crazyflie 2.1 Brushless: 08028-10000KV brushless motor",
+		"Bitcraze",
+		"Motor",
+		"https://store.bitcraze.io/products/crazyflie-2-1-brushless-08028-10000kv-brushless-motor"
+	],
+	[
+		"Crazyflie 2.1 Brushless charging dock",
+		"Bitcraze",
+		"Charger",
+		"https://store.bitcraze.io/products/crazyflie-2-1-brushless-charging-dock-3d"
+	],
+	[
+		"250mAh LiPo battery including 500mA USB charger",
+		"Bitcraze",
+		"Charger",
+		"https://store.bitcraze.io/products/250mah-lipo-battery-including-500ma-usb-charger"
+	],
+	[
+		"Flow deck v2",
+		"Bitcraze",
+		"Navigation",
+		"https://store.bitcraze.io/products/flow-deck-v2"
+	],
+	[
+		"Crazyradio 2.0",
+		"Bitcraze",
+		"Telemetry",
+		"https://store.bitcraze.io/products/crazyradio-2-0"
+	],
+	[
+		"Lighthouse V2 base station",
+		"Bitcraze",
+		"Navigation",
+		"https://store.bitcraze.io/products/lighthouse-v2-base-station"
+	],
+	[
+		"Crazyflie Color LED Deck - Top Mounted",
+		"Bitcraze",
+		"Mechanical",
+		"https://store.bitcraze.io/products/color-led-deck-top-mounted"
+	],
+	[
+		"Crazyflie Color LED Deck - Bottom Mounted",
+		"Bitcraze",
+		"Mechanical",
+		"https://store.bitcraze.io/products/color-led-deck-bottom-mounted"
+	],
+	[
+		"LED diffuser",
+		"Bitcraze",
+		"Lighting",
+		"https://store.bitcraze.io/products/led-diffuser"
+	],
+	[
+		"Crazyflie 2.1 bare PCB",
+		"Bitcraze",
+		"Interface",
+		"https://store.bitcraze.io/products/crazyflie-2-1-bare-pcb-vn"
+	],
+	[
+		"Spare battery cable",
+		"Bitcraze",
+		"Harness",
+		"https://store.bitcraze.io/products/spare-battery-cable"
+	],
+	[
+		"Crazyflie® WiFi Camera Deck",
+		"Bitcraze",
+		"Camera",
+		"https://store.bitcraze.io/products/wifi-camera-deck"
+	],
+	[
+		"F3 EVO Brushed Flight Controller (Frsky Rx)",
+		"BETAFPV",
+		"Flight controller",
+		"https://betafpv.com/products/f3-brushed-fc"
+	],
+	[
+		"31mm 3-blade Micro Whoop Propellers (0.8mm shaft 4 Sets)",
+		"BETAFPV",
+		"Propeller",
+		"https://betafpv.com/products/3-blade-tiny-whoop-propellers"
+	],
+	[
+		"65mm Micro Whoop Frame for 6x15mm Motors (Eachine E010 Version)",
+		"BETAFPV",
+		"Airframe",
+		"https://betafpv.com/products/transparent-durable-spare-tiny-whoop-airframe"
+	],
+	[
+		"7x20mm 17500KV Brushed Motors (2CW+2CCW)",
+		"BETAFPV",
+		"Propeller",
+		"https://betafpv.com/products/7x20mm-coreless-brushed-motors-for-beta75"
+	],
+	[
+		"Z01 AIO Camera 5.8G 25mW VTX",
+		"BETAFPV",
+		"Camera",
+		"https://betafpv.com/products/z01-aio-fpv-5-8g-25mw-transmitter-camera"
+	],
+	[
+		"H01 AIO Camera 5.8G 25mW VTX",
+		"BETAFPV",
+		"Camera",
+		"https://betafpv.com/products/h01-fpv-aio-camera-5-8g-40ch-25mw-transmitter"
+	],
+	[
+		"1S LiPo Battery Voltage Tester",
+		"BETAFPV",
+		"Ground equipment",
+		"https://betafpv.com/products/whoop-lipo-battery-voltage-checker"
+	],
+	[
+		"PH2.0 Connector 1S Lipo LiHV Charger Board",
+		"BETAFPV",
+		"Harness",
+		"https://betafpv.com/products/betafpv-1s-lipo-lihv-charger-board"
+	],
+	[
+		"F3 Brushed Flight Controller (NO Receiver + OSD)",
+		"BETAFPV",
+		"Flight controller",
+		"https://betafpv.com/products/betafpv-f3-evo-whoop-brushed-flight-controller-no-receiver-version"
+	],
+	[
+		"Transparent 31mm 3-blade Micro Whoop Propellers (0.8mm shaft)",
+		"BETAFPV",
+		"Propeller",
+		"https://betafpv.com/products/transparent-3-blade-micro-whoop-propellers"
+	],
+	[
+		"1735 4-Blades PC Propellers (4 PCS)",
+		"BETAFPV",
+		"Propeller",
+		"https://betafpv.com/products/1735-pc-propellers-for-micro-fpv-racing-quads-12pcs"
+	],
+	[
+		"F3 Brushed Flight Controller (Frsky Rx + OSD)",
+		"BETAFPV",
+		"Flight controller",
+		"https://betafpv.com/products/f3-brushed-flight-controller-frsky-rx-osd"
+	],
+	[
+		"JST-PH 2.0 PowerWhoop Power Cable Pigtail",
+		"BETAFPV",
+		"Harness",
+		"https://betafpv.com/products/jst-ph-2-0-powerwhoop-power-cable-pigtail"
+	],
+	[
+		"Screws and Rubber Dampers",
+		"BETAFPV",
+		"Mechanical",
+		"https://betafpv.com/products/screws-and-rubber-dampers"
+	],
+	[
+		"JST Charging Harness Charger Adapter Cable (2PCS)",
+		"BETAFPV",
+		"Harness",
+		"https://betafpv.com/products/jst-charging-harness-charger-adapter-cable"
+	],
+	[
+		"H02 AIO Camera 5.8G 25mW VTX OSD",
+		"BETAFPV",
+		"Camera",
+		"https://betafpv.com/products/h02-aio-camera-5-8g-25mw-vtx"
+	],
+	[
+		"F3 Brushed Flight Controller (DSMX Rx + OSD)",
+		"BETAFPV",
+		"Flight controller",
+		"https://betafpv.com/products/f3-brushed-flight-controller-dsmx-rx-osd"
+	],
+	[
+		"8x20mm 15000KV Brushed Motors (2CW+2CCW)",
+		"BETAFPV",
+		"Propeller",
+		"https://betafpv.com/products/8x20mm-14000kv-brushed-motors-2cw-2ccw"
+	],
+	[
+		"AlienWhoop F4 Brushed Flight Controller",
+		"BETAFPV",
+		"Flight controller",
+		"https://betafpv.com/products/alienwhoop-f4-brushed-flight-controller"
+	],
+	[
+		"40mm 3-blade Micro Whoop Propellers (1.0mm shaft 4 Sets)",
+		"BETAFPV",
+		"Propeller",
+		"https://betafpv.com/products/40mm-3-blade-micro-whoop-propellers-4-sets"
+	],
+	[
+		"48mm 3-blade Micro Whoop Propellers (1.0mm shaft)",
+		"BETAFPV",
+		"Propeller",
+		"https://betafpv.com/products/48mm-3-blade-micro-whoop-propellers"
+	],
+	[
+		"75mm Micro Whoop Frame for 8x20mm Motors",
+		"BETAFPV",
+		"Airframe",
+		"https://betafpv.com/products/75mm-micro-whoop-frame-for-8x20mm-motors"
+	],
+	[
+		"85mm Micro Whoop Frame for 8.5x20mm Motors",
+		"BETAFPV",
+		"Airframe",
+		"https://betafpv.com/products/85mm-micro-whoop-frame-for-8-5x20mm-motors"
+	],
+	[
+		"Beta65 Pro Micro Brushless Whoop Frame",
+		"BETAFPV",
+		"Airframe",
+		"https://betafpv.com/products/beta65-pro-micro-brushless-whoop-frame"
+	],
+	[
+		"F3 Brushless 1S Flight Controller (ESC + OSD)",
+		"BETAFPV",
+		"Flight controller",
+		"https://betafpv.com/products/f3-brushless-1s-flight-controller-esc-osd"
+	],
+	[
+		"Flysky RX2A Pro Receiver for Micro Drone(Upgraded)",
+		"BETAFPV",
+		"Receiver",
+		"https://betafpv.com/products/flysky-rx2a-pro-receiver-for-micro-drone"
+	],
+	[
+		"TX02 Radio Transmitter (Frsky Version)",
+		"BETAFPV",
+		"Ground equipment",
+		"https://betafpv.com/products/tiny-x8-radio-transmitter"
+	],
+	[
+		"31mm 3-blade Micro Whoop Propellers (0.8mm Shaft)",
+		"BETAFPV",
+		"Propeller",
+		"https://betafpv.com/products/31mm-3-blade-micro-whoop-propellers-1-0mm-shaft"
+	],
+	[
+		"0703 1S Brushless Motors",
+		"BETAFPV",
+		"Motor",
+		"https://betafpv.com/products/0703-15000kv-brushless-motors"
+	],
+	[
+		"8.5x20mm 16000KV Brushed Motors (2CW+2CCW)",
+		"BETAFPV",
+		"Propeller",
+		"https://betafpv.com/products/8-5x20mm-16000kv-brushed-motors-2cw-2ccw"
+	],
+	[
+		"31mm 4-blade Micro Whoop Propellers (1.0mm Shaft)",
+		"BETAFPV",
+		"Propeller",
+		"https://betafpv.com/products/31mm-4-blade-micro-whoop-propellers-1-0mm-shaft"
+	],
+	[
+		"BETAFPV Lite Brushed Flight Controller V3",
+		"BETAFPV",
+		"Flight controller",
+		"https://betafpv.com/products/betafpv-lite-brushed-flight-controller"
+	],
+	[
+		"Z01 Camera VTX Holder",
+		"BETAFPV",
+		"Mechanical",
+		"https://betafpv.com/products/z01-camera-holder"
+	],
+	[
+		"31mm 4-blade Micro Whoop Propellers (0.8mm shaft)",
+		"BETAFPV",
+		"Propeller",
+		"https://betafpv.com/products/31mm-4-blade-micro-whoop-propellers"
+	],
+	[
+		"0603 1S Brushless Motors",
+		"BETAFPV",
+		"Motor",
+		"https://betafpv.com/products/0603-brushless-motors"
+	],
+	[
+		"0705 15000KV Brushless Motors",
+		"BETAFPV",
+		"Motor",
+		"https://betafpv.com/products/0705-15000kv-brushless-motors"
+	],
+	[
+		"F3 Brushed Flight Controller (Frsky Rx + OSD V2)",
+		"BETAFPV",
+		"Flight controller",
+		"https://betafpv.com/products/f3-brushed-flight-controller-frsky-rx-osd-v2"
+	],
+	[
+		"F4 Brushed Flight Controller (Frsky Rx / No RX)",
+		"BETAFPV",
+		"Flight controller",
+		"https://betafpv.com/products/f4-brushed-flight-controller-frsky-rx-osd"
+	],
+	[
+		"FrSky Taranis X-Lite 2.4GHz Radio Transmitter",
+		"BETAFPV",
+		"Ground equipment",
+		"https://betafpv.com/products/frsky-taranis-x-lite-2-4ghz-radio-transmitter"
+	],
+	[
+		"Sleek Beta65S Frames for 7x16 Motors",
+		"BETAFPV",
+		"Motor",
+		"https://betafpv.com/products/sleek-frame"
+	],
+	[
+		"Combo of Beta75S Chameleon (Frame+Canopy+Props)",
+		"BETAFPV",
+		"Mechanical",
+		"https://betafpv.com/products/combo-of-beta75s-chameleon-frames-canopy-prop"
+	],
+	[
+		"40mm 3-blade Chameleon Propellers (1.0mm shaft)",
+		"BETAFPV",
+		"Propeller",
+		"https://betafpv.com/products/40mm-3-blade-chameleon-propellers"
+	],
+	[
+		"AlienWhoop ZER0 Brushed Flight Controller",
+		"BETAFPV",
+		"Flight controller",
+		"https://betafpv.com/products/alienwhoop-zer0-brushed-flight-controller"
+	],
+	[
+		"FrSky XM+ SBUS Mini Receiver (Repair Component)",
+		"BETAFPV",
+		"Receiver",
+		"https://betafpv.com/products/frsky-xm-sbus-mini-receiver"
+	],
+	[
+		"BETAPFV Customized EOSV2 FPV Camera NTSC",
+		"BETAFPV",
+		"Camera",
+		"https://betafpv.com/products/betapfv-customized-eos2-micro-fpv-camera-ntsc-1200tvl-black"
+	],
+	[
+		"AC900 Dual Mode Receiver (FrSky & FUTABA)",
+		"BETAFPV",
+		"Receiver",
+		"https://betafpv.com/products/x-boss-ac900-dual-mode-receiver-frsky-rx-futaba-rx"
+	],
+	[
+		"1103 Brushless Motors",
+		"BETAFPV",
+		"Motor",
+		"https://betafpv.com/products/1103-brushless-motors"
+	],
+	[
+		"F4 1S Brushless Flight Controller ( Frsky RX )",
+		"BETAFPV",
+		"Flight controller",
+		"https://betafpv.com/products/f4-1s-brushless-flight-controller"
+	],
+	[
+		"BETAFPV 1200TVL Camera",
+		"BETAFPV",
+		"Camera",
+		"https://betafpv.com/products/hd-1200tvl-camera"
+	],
+	[
+		"PH2.0 300mAh 1S 30C Battery (8PCS)",
+		"BETAFPV",
+		"Battery",
+		"https://betafpv.com/products/300mah-1s-30c-hv-battery-8pcs"
+	],
+	[
+		"Z02 AIO Camera 5.8G VTX (Pin-Connected Version)",
+		"BETAFPV",
+		"Camera",
+		"https://betafpv.com/products/z02-aio-camera"
+	],
+	[
+		"F405 Brushless Flight Controller",
+		"BETAFPV",
+		"Flight controller",
+		"https://betafpv.com/products/f4-2s-brushless-flight-controller-and-esc"
+	],
+	[
+		"DSMX Micro Receiver",
+		"BETAFPV",
+		"Receiver",
+		"https://betafpv.com/products/fullspeed-dsmx-receiver"
+	],
+	[
+		"BETAFPV LED Strip Light (1 PC)",
+		"BETAFPV",
+		"Lighting",
+		"https://betafpv.com/products/betafpv-led-strip-1-pc"
+	],
+	[
+		"F3 Brushed Flight Controller (Flysky Rx + OSD V1)",
+		"BETAFPV",
+		"Flight controller",
+		"https://betafpv.com/products/f3-brushed-flight-controller-flysky-rx-osd"
+	],
+	[
+		"Beta75X Whoop Frame",
+		"BETAFPV",
+		"Airframe",
+		"https://betafpv.com/products/beta75x-2s-whoop-frame"
+	],
+	[
+		"40mm 4-blade 2S Whoop Propellers (1.5mm Shaft Hole)",
+		"BETAFPV",
+		"Propeller",
+		"https://betafpv.com/products/40mm-4-blade-2s-whoop-propellers-1-5mm-shaft-hole"
+	],
+	[
+		"2S Whoop Cable Pigtail (JST-PH 2.0)",
+		"BETAFPV",
+		"Harness",
+		"https://betafpv.com/products/2s-whoop-cable-pigtail-jst-ph-2-0"
+	],
+	[
+		"2S Whoop Cable Pigtail (XT30)",
+		"BETAFPV",
+		"Harness",
+		"https://betafpv.com/products/2s-whoop-cable-pigtail-xt30"
+	],
+	[
+		"Beta65X / Beta65 Pro 2 Micro Whoop Frame",
+		"BETAFPV",
+		"Airframe",
+		"https://betafpv.com/products/beta65x-2s-whoop-frame"
+	],
+	[
+		"0802 Brushless Motors",
+		"BETAFPV",
+		"Motor",
+		"https://betafpv.com/products/0802-brushless-motors-4pcs"
+	],
+	[
+		"300mAh 2S 45C Lipo Battery (2PCS)",
+		"BETAFPV",
+		"Battery",
+		"https://betafpv.com/products/300mah-2s-lipo-battery-2pcs"
+	],
+	[
+		"F4 Brushed Flight Controller (No Rx + OSD)",
+		"BETAFPV",
+		"Flight controller",
+		"https://betafpv.com/products/f4-brushed-flight-controller-no-rx-osd"
+	],
+	[
+		"7x16mm Brushed Motors (2CW+2CCW)",
+		"BETAFPV",
+		"Propeller",
+		"https://betafpv.com/products/7x16mm-19000kv-brushed-motors-2cw-2ccw"
+	],
+	[
+		"65mm Micro Whoop Frame for 7x16mm Motors Version 4",
+		"BETAFPV",
+		"Airframe",
+		"https://betafpv.com/products/65mm-micro-whoop-frame-for-7x16mm-motors-v4-version"
+	],
+	[
+		"Z02 AIO Camera 5.8G VTX (Wire-Connected Version)",
+		"BETAFPV",
+		"Camera",
+		"https://betafpv.com/products/copy-of-z02-aio-camera-5-8g-vtx"
+	],
+	[
+		"550mAh 1S Lipo HV Battery (4PCS)",
+		"BETAFPV",
+		"Battery",
+		"https://betafpv.com/products/copy-of-550mah-1s-lipo-hv-battery-2pcs"
+	],
+	[
+		"650mAh 1S 50C HV Battery (4 PCS)",
+		"BETAFPV",
+		"Battery",
+		"https://betafpv.com/products/copy-of-650mah-1s-50c-hv-battery-2-pcs"
+	],
+	[
+		"350mAh 2S 35C Lipo Battery (2PCS)",
+		"BETAFPV",
+		"Battery",
+		"https://betafpv.com/products/350mah-2s-lipo-battery-2pcs"
+	],
+	[
+		"F4 1S Brushless Flight Controller (No RX+OSD)",
+		"BETAFPV",
+		"Flight controller",
+		"https://betafpv.com/products/f4-1s-brushless-flight-controller-no-rx-osd"
+	],
+	[
+		"F4 Brushed Flight Controller (SPI FUTABA RX + OSD)",
+		"BETAFPV",
+		"Flight controller",
+		"https://betafpv.com/products/f4-brushed-flight-controller-spi-futaba-rx-osd"
+	],
+	[
+		"BETAFPV LED Board (2PCS)",
+		"BETAFPV",
+		"Lighting",
+		"https://betafpv.com/products/betafpv-led-board-2pcs"
+	],
+	[
+		"T01 AIO Camera 25mW 5.8G",
+		"BETAFPV",
+		"Camera",
+		"https://betafpv.com/products/t01-aio-camera-25mw-5-8g"
+	],
+	[
+		"F4 Brushed Flight Controller (DSMX Rx + OSD)",
+		"BETAFPV",
+		"Flight controller",
+		"https://betafpv.com/products/f4-brushed-flight-controller-dsmx-rx-osd"
+	],
+	[
+		"F4 1-2S AIO Brushless Flight Controller",
+		"BETAFPV",
+		"Flight controller",
+		"https://betafpv.com/products/f4-2s-aio-brushless-flight-controller-frsky-rx-osd-esc"
+	],
+	[
+		"Beta75 Pro 2 Whoop Frame",
+		"BETAFPV",
+		"Airframe",
+		"https://betafpv.com/products/beta75-pro-2-frame"
+	],
+	[
+		"1105 Brushless Motors",
+		"BETAFPV",
+		"Motor",
+		"https://betafpv.com/products/1105-6000kv-motors-4-pcs"
+	],
+	[
+		"F4 Brushless Flight Controller and ESC (BLHeli_32)",
+		"BETAFPV",
+		"Flight controller",
+		"https://betafpv.com/products/f4-brushless-flight-controller-and-esc-blheli_32"
+	],
+	[
+		"Gemfan 40mm 4-Blade Propellers (1.0mm Shaft)",
+		"BETAFPV",
+		"Propeller",
+		"https://betafpv.com/products/copy-of-40mm-4-blade-micro-whoop-propellers-1-0mm-shaft"
+	],
+	[
+		"Gemfan 40mm 4-Blade Propellers (1.5mm Shaft)",
+		"BETAFPV",
+		"Propeller",
+		"https://betafpv.com/products/gemfan-40mm-4-blade-propellers-1-5mm-shaft"
+	],
+	[
+		"Gemfan 40mm 3-Blade Propellers (1.5mm Shaft)",
+		"BETAFPV",
+		"Propeller",
+		"https://betafpv.com/products/gemfan-40mm-3-blade-propellers-1-5mm-shaft-2"
+	],
+	[
+		"Gemfan 40mm 3-Blade Propellers (1.0mm Shaft 4 Sets)",
+		"BETAFPV",
+		"Propeller",
+		"https://betafpv.com/products/gemfan-40mm-3-blade-propellers-1-0mm-shaft-16pcs"
+	],
+	[
+		"08028 12000KV Brushless Motors",
+		"BETAFPV",
+		"Motor",
+		"https://betafpv.com/products/08028-12000kv-brushless-motors"
+	],
+	[
+		"450mAh 4S 75C Lipo Battery (2PCS)",
+		"BETAFPV",
+		"Battery",
+		"https://betafpv.com/products/450mah-4s-75c-lipo-battery"
+	],
+	[
+		"EMAX Avan 2'' 4-Blade Propellers (1.5mm Shaft)",
+		"BETAFPV",
+		"Propeller",
+		"https://betafpv.com/products/emax-avan-2-4-blades-propellers-1-5mm-shaft"
+	],
+	[
+		"Canopy for Mini Camera",
+		"BETAFPV",
+		"Mechanical",
+		"https://betafpv.com/products/sleek-canopy-for-turtle-v2-camera"
+	],
+	[
+		"450mAh 3S 75C Lipo Battery (2PCS)",
+		"BETAFPV",
+		"Battery",
+		"https://betafpv.com/products/450mah-3s-75c-lipo-battery-2pcs"
+	],
+	[
+		"ND Filter ND8 ND16 for Turtle V2 / RunCam Split Mini 2",
+		"BETAFPV",
+		"Camera",
+		"https://betafpv.com/products/ultra-light-nd8-nd16-lens-filter"
+	],
+	[
+		"Pagoda 2 5.8G FPV Antenna (2PCS)",
+		"BETAFPV",
+		"Antenna",
+		"https://betafpv.com/products/pagoda-2-5-8g-fpv-antenna-2-pcs"
+	],
+	[
+		"F4 2-4S AIO Brushless Flight Controller 12A V2 (BLHeli_S)",
+		"BETAFPV",
+		"Flight controller",
+		"https://betafpv.com/products/f4-2-4s-aio-brushless-flight-controller-12a-blheli_s"
+	],
+	[
+		"Foxeer 5.8G Lollipop 3 Antenna RHCP UFL (2PCS)",
+		"BETAFPV",
+		"Antenna",
+		"https://betafpv.com/products/foxeer-5-8g-lollipop-3-fpv-antenna-2pcs"
+	],
+	[
+		"300mAh 3S 45C Lipo Battery R-Version (2PCS)",
+		"BETAFPV",
+		"Battery",
+		"https://betafpv.com/products/300mah-3s-45c-lipo-battery-2pcs"
+	],
+	[
+		"Sleek Beta65S Frames for 7x16 Motors (Grinding Version)",
+		"BETAFPV",
+		"Motor",
+		"https://betafpv.com/products/sleek-beta65s-frames-for-7x16-motors-grinding-version"
+	],
+	[
+		"F4 Brushless Flight Controller and ESC V2.0 (BLHeli_32)",
+		"BETAFPV",
+		"Flight controller",
+		"https://betafpv.com/products/f405-4s-brushless-flight-controller-and-esc-blheli_32"
+	],
+	[
+		"4S Whoop Cable Pigtail (XT30)",
+		"BETAFPV",
+		"Harness",
+		"https://betafpv.com/products/4s-whoop-cable-pigtail-xt30"
+	],
+	[
+		"Stiffener Brace of Carbon Fiber for Beta85X Frame (2 PCS)",
+		"BETAFPV",
+		"Airframe",
+		"https://betafpv.com/products/frame-stiffener-brace-of-carbon-fiber-for-beta85x"
+	],
+	[
+		"Power Whoop Connector Cable Set for Beta85X",
+		"BETAFPV",
+		"Harness",
+		"https://betafpv.com/products/power-whoop-connector-cable-set-for-f4-v2-4s-fc"
+	],
+	[
+		"Beta85X 4S 4K Frame Kit (Upgrade)",
+		"BETAFPV",
+		"Airframe",
+		"https://betafpv.com/products/beta85x-4k-frame-kit"
+	],
+	[
+		"48mm 4-Blade Propellers for HX100 FPV Quad (1.5mm shaft )",
+		"BETAFPV",
+		"Kit",
+		"https://betafpv.com/products/48mm-4-blade-propellers-for-hx100-fpv-quad"
+	],
+	[
+		"HX100 Carbon Fiber Frame",
+		"BETAFPV",
+		"Airframe",
+		"https://betafpv.com/products/hx100-carbon-fiber-frame"
+	],
+	[
+		"65mm 2-Blade Propellers for HX100 FPV Quad (1.5mm Shaft)",
+		"BETAFPV",
+		"Kit",
+		"https://betafpv.com/products/65mm-2-blade-propellers-for-hx100-fpv-quad-1-5mm-shaft"
+	],
+	[
+		"BETAFPV Lite 2S Brushless Flight Controller (BetaTest)",
+		"BETAFPV",
+		"Flight controller",
+		"https://betafpv.com/products/betafpv-lite-2s-brushless-flight-controller"
+	],
+	[
+		"300mAh 3S 45C Lipo Battery S-Version (2PCS)",
+		"BETAFPV",
+		"Battery",
+		"https://betafpv.com/products/300mah-3s-45c-lipo-battery-s-version-2pcs"
+	],
+	[
+		"1106 Brushless Motors",
+		"BETAFPV",
+		"Motor",
+		"https://betafpv.com/products/1106-5000kv-brushless-motors"
+	],
+	[
+		"EREADRONE Simulator : Steam Key",
+		"BETAFPV",
+		"Ground equipment",
+		"https://betafpv.com/products/betafpv-ereadrone-simulator-steam-key"
+	],
+	[
+		"Toothpick F4 2-4S AIO Brushless Flight Controller 12A(BLHeli_S)",
+		"BETAFPV",
+		"Flight controller",
+		"https://betafpv.com/products/f4-2-4s-aio-brushless-fc-12a-for-toothpick"
+	],
+	[
+		"Lipo Battery Strap Kit",
+		"BETAFPV",
+		"Mechanical",
+		"https://betafpv.com/products/battery-cable-tie-kit"
+	],
+	[
+		"HQ 3030 3-Blade Propellers",
+		"BETAFPV",
+		"Propeller",
+		"https://betafpv.com/products/hq-3030-2-blade-propellers-1-5-shaft-16-pcs"
+	],
+	[
+		"HQ 3020 2-Blade Propellers 1.5mm Shaft",
+		"BETAFPV",
+		"Propeller",
+		"https://betafpv.com/products/hq-3020-2-blade-propellers"
+	],
+	[
+		"M01 AIO Camera 5.8G VTX V2.1(Pin-Connected)",
+		"BETAFPV",
+		"Camera",
+		"https://betafpv.com/products/m01-aio-camera-5-8g-vtx"
+	],
+	[
+		"A01 AIO Camera 5.8G VTX (Pin-Connected Version)",
+		"BETAFPV",
+		"Camera",
+		"https://betafpv.com/products/a01-aio-camera-vtx"
+	],
+	[
+		"F4 1S Brushless Flight Controller V2.2",
+		"BETAFPV",
+		"Flight controller",
+		"https://betafpv.com/products/f4-1s-brushless-flight-controller-v2-0-frsky-rx"
+	],
+	[
+		"Toothpick F4 2-4S AIO Brushless Flight Controller 20A(BLHeli_S)",
+		"BETAFPV",
+		"Flight controller",
+		"https://betafpv.com/products/toothpick-f4-20a-aio-brushless-flight-controller"
+	],
+	[
+		"F405 2-4S AIO Brushless Flight Controller (BLHeli_S) V3",
+		"BETAFPV",
+		"Flight controller",
+		"https://betafpv.com/products/f405-20a-aio-2-4s-brushless-flight-controllerblheli_s-v3"
+	],
+	[
+		"1204 5000KV Brushless Motors",
+		"BETAFPV",
+		"Motor",
+		"https://betafpv.com/products/1204-5000kv-brushless-motors"
+	],
+	[
+		"Customized Runcam Split 3 Nano Camera",
+		"BETAFPV",
+		"Camera",
+		"https://betafpv.com/products/customized-runcam-split-3-nano-camera"
+	],
+	[
+		"Customized Caddx Kangaroo Camera",
+		"BETAFPV",
+		"Camera",
+		"https://betafpv.com/products/customized-caddx-kangaroo-camera"
+	],
+	[
+		"HX115 T700 Carbon Fiber Frame",
+		"BETAFPV",
+		"Airframe",
+		"https://betafpv.com/products/hx115-carbon-fiber-frame"
+	],
+	[
+		"Gemfan 31mm 3-blade Micro Whoop Propellers (1.0mm Shaft)",
+		"BETAFPV",
+		"Propeller",
+		"https://betafpv.com/products/31mm-3-blade-micro-whoop-propellers-1-0mm-shaft-1"
+	],
+	[
+		"Lite 1S Brushless Flight Controller (Silverware Firmware)",
+		"BETAFPV",
+		"Flight controller",
+		"https://betafpv.com/products/lite-1s-brushless-flight-controller"
+	],
+	[
+		"BT2.0 Battery Charger and Voltage Tester",
+		"BETAFPV",
+		"Ground equipment",
+		"https://betafpv.com/products/bt2-0-battery-charger-and-voltage-tester"
+	],
+	[
+		"Lite 2S Brushless Flight Controller (Silverware Firmware)",
+		"BETAFPV",
+		"Flight controller",
+		"https://betafpv.com/products/lite-2s-brushless-flight-controller-frsky"
+	],
+	[
+		"BT2.0-PH2.0 Adapter Cable",
+		"BETAFPV",
+		"Harness",
+		"https://betafpv.com/products/bt2-0-ph2-0-adapter-cable"
+	],
+	[
+		"BT2.0 Connectors (10pcs)",
+		"BETAFPV",
+		"Harness",
+		"https://betafpv.com/products/bt2-0-connectors-10pcs"
+	],
+	[
+		"1102 Brushless Motors",
+		"BETAFPV",
+		"Motor",
+		"https://betafpv.com/products/1102-13500kv-brushless-motors"
+	],
+	[
+		"BT2.0 300mAh 1S 30C Battery (8PCS)",
+		"BETAFPV",
+		"Battery",
+		"https://betafpv.com/products/bt2-0-300mah-1s-30c-battery-8pcs"
+	],
+	[
+		"Meteor65 Micro Brushless Whoop Frame",
+		"BETAFPV",
+		"Airframe",
+		"https://betafpv.com/products/meteor65-micro-brushless-whoop-frame"
+	],
+	[
+		"HX100 SE T300 Carbon Fiber Frame",
+		"BETAFPV",
+		"Airframe",
+		"https://betafpv.com/products/hx100-se-t300-carbon-fiber-frame"
+	],
+	[
+		"Beta75 Pro Micro Brushless Whoop Frame",
+		"BETAFPV",
+		"Airframe",
+		"https://betafpv.com/products/beta75-pro-micro-brushless-whoop-frame"
+	],
+	[
+		"1505 3600KV Brushless Motors",
+		"BETAFPV",
+		"Motor",
+		"https://betafpv.com/products/1505-3600kv-brushless-motors"
+	],
+	[
+		"BT2.0 450mAh 1S 30C Battery (4PCS)",
+		"BETAFPV",
+		"Battery",
+		"https://betafpv.com/products/bt2-0-450mah-1s-30c-battery-4pcs"
+	],
+	[
+		"HQ 4025 2-Blade Propellers 1.5mm Shaft",
+		"BETAFPV",
+		"Propeller",
+		"https://betafpv.com/products/hq-4025-2-blade-propellers-1-5mm-shaft"
+	],
+	[
+		"1404 3800KV Brushless Motors",
+		"BETAFPV",
+		"Motor",
+		"https://betafpv.com/products/1404-3800kv-brushless-motors"
+	],
+	[
+		"PH2.0 Battery Charger and Voltage Tester",
+		"BETAFPV",
+		"Ground equipment",
+		"https://betafpv.com/products/ph-battery-charger-and-voltage-tester"
+	],
+	[
+		"BT2.0 Connector 1S Lipo Charger Board & Adapter",
+		"BETAFPV",
+		"Harness",
+		"https://betafpv.com/products/bt2-0-connector-lipo-charger-board"
+	],
+	[
+		"Wall AC/DC Power Adapter",
+		"BETAFPV",
+		"Harness",
+		"https://betafpv.com/products/wall-ac-dc-adapter"
+	],
+	[
+		"BT2.0 260mAh 1S 30C Battery (8PCS)",
+		"BETAFPV",
+		"Battery",
+		"https://betafpv.com/products/bt2-0-260mah-1s-30c-battery-8pcs"
+	],
+	[
+		"X-Knight Carbon Fiber Frame Kit",
+		"BETAFPV",
+		"Airframe",
+		"https://betafpv.com/products/x-knight-4inch-fpv-racing-carbon-fiber-frame-kit"
+	],
+	[
+		"Beta95X Frame Kit",
+		"BETAFPV",
+		"Airframe",
+		"https://betafpv.com/products/beta95x-frame-kit"
+	],
+	[
+		"Gemfan 2540 3-Blade Propellers",
+		"BETAFPV",
+		"Propeller",
+		"https://betafpv.com/products/gemfan-2540-3-blade-propellers"
+	],
+	[
+		"Caddx Vista Digital HD System for DJI HD FPV",
+		"BETAFPV",
+		"Camera",
+		"https://betafpv.com/products/caddx-vista-compatible-with-dji-digital-fpv-system"
+	],
+	[
+		"4-5S Whoop Cable Pigtail (XT60)",
+		"BETAFPV",
+		"Harness",
+		"https://betafpv.com/products/4s-whoop-cable-pigtail-xt60"
+	],
+	[
+		"TWIG XL 3\" Frame Kit",
+		"BETAFPV",
+		"Airframe",
+		"https://betafpv.com/products/twig-xl-3-toothpick-frame"
+	],
+	[
+		"TWIG Mutant 4 4'' Frame Kit (True-X)",
+		"BETAFPV",
+		"Airframe",
+		"https://betafpv.com/products/twig-mutant-4-4-toothpick-frame-kit"
+	],
+	[
+		"TWIGLET 2.5'' Frame Kit",
+		"BETAFPV",
+		"Airframe",
+		"https://betafpv.com/products/twiglet-2-5-frame-kit"
+	],
+	[
+		"Toothpick F4 2-6S AIO Brushless Flight Controller 35A(BLHeli_32)",
+		"BETAFPV",
+		"Flight controller",
+		"https://betafpv.com/products/toothpick-f4-2-6s-aio-brushless-flight-controller-35ablheli_32"
+	],
+	[
+		"LiteRadio 2 Radio Transmitter",
+		"BETAFPV",
+		"Ground equipment",
+		"https://betafpv.com/products/literadio-2-radio-transmitter"
+	],
+	[
+		"VR01 FPV Goggles",
+		"BETAFPV",
+		"Ground equipment",
+		"https://betafpv.com/products/betafpv-vr01-fpv-goggles"
+	],
+	[
+		"Gemfan 3016 3-Blade Propellers (1.5mm Shaft)",
+		"BETAFPV",
+		"Propeller",
+		"https://betafpv.com/products/gemfan-3016-3-blade-propellers-1-5mm-shaft"
+	],
+	[
+		"Canopy for Micro Camera",
+		"BETAFPV",
+		"Mechanical",
+		"https://betafpv.com/products/canopy-for-micro-camera"
+	],
+	[
+		"Gemfan 31mm 4-blade Micro Whoop Propellers",
+		"BETAFPV",
+		"Propeller",
+		"https://betafpv.com/products/31mm-4-blade-micro-whoop-propellers-1-0mm-shaft-1"
+	],
+	[
+		"Canopy for Nano HD Camera",
+		"BETAFPV",
+		"Mechanical",
+		"https://betafpv.com/products/canopy-for-nano-hd-camera"
+	],
+	[
+		"BETAFPV Nano HD Camera",
+		"BETAFPV",
+		"Camera",
+		"https://betafpv.com/products/betafpv-nano-hd-camera"
+	],
+	[
+		"TWIG ET5 5\" Toothpick Frame",
+		"BETAFPV",
+		"Airframe",
+		"https://betafpv.com/products/twig-et5-toothpick-frame"
+	],
+	[
+		"1506 3000KV Brushless Motors",
+		"BETAFPV",
+		"Motor",
+		"https://betafpv.com/products/1506-3000kv-brushless-motors"
+	],
+	[
+		"C02 FPV Micro Camera",
+		"BETAFPV",
+		"Camera",
+		"https://betafpv.com/products/c02-fpv-micro-camera"
+	],
+	[
+		"2S Whoop Cable Pigtail (BT2.0)",
+		"BETAFPV",
+		"Harness",
+		"https://betafpv.com/products/2s-whoop-cable-pigtail-bt-2-0"
+	],
+	[
+		"Gemfan 5125 3-Blade Propellers 5mm/1.5mm Shaft",
+		"BETAFPV",
+		"Propeller",
+		"https://betafpv.com/products/gemfan-5125-3-blade-propellers-5mm-1-5mm-shaft"
+	],
+	[
+		"Case for Naked Camera",
+		"BETAFPV",
+		"Mechanical",
+		"https://betafpv.com/products/case-for-naked-camera"
+	],
+	[
+		"Customized Naked Camera",
+		"BETAFPV",
+		"Camera",
+		"https://betafpv.com/products/betafpv-customized-naked-camera"
+	],
+	[
+		"Beta95X Whoop Quad for Naked Camera",
+		"BETAFPV",
+		"Kit",
+		"https://betafpv.com/products/beta95x-whoop-quadcopter-for-naked-camera"
+	],
+	[
+		"Beta85X Whoop Quad for Naked Camera",
+		"BETAFPV",
+		"Kit",
+		"https://betafpv.com/products/beta85x-whoop-quadcopter-for-naked-camera"
+	],
+	[
+		"850mAh 3S/4S 75C Lipo Battery (2PCS)",
+		"BETAFPV",
+		"Battery",
+		"https://betafpv.com/products/850mah-4s-75c-lipo-battery-2pcs"
+	],
+	[
+		"550mAh 6S 75C Lipo Battery (2PCS)",
+		"BETAFPV",
+		"Battery",
+		"https://betafpv.com/products/550mah-6s-75c-lipo-battery-2pcs"
+	],
+	[
+		"48mm 4-blade Micro Whoop Propellers (1.0mm shaft)",
+		"BETAFPV",
+		"Propeller",
+		"https://betafpv.com/products/48mm-4-blade-micro-whoop-propellers-1-0mm-shaft"
+	],
+	[
+		"M02 25-350mW 5.8G VTX",
+		"BETAFPV",
+		"Video transmitter",
+		"https://betafpv.com/products/m02-aio-5-8g-vtxpin-connected"
+	],
+	[
+		"1805 Brushless Motors",
+		"BETAFPV",
+		"Motor",
+		"https://betafpv.com/products/1805-brushless-motors"
+	],
+	[
+		"1606 Brushless Motors",
+		"BETAFPV",
+		"Motor",
+		"https://betafpv.com/products/1606-brushless-motors"
+	],
+	[
+		"X-Knight Carbon Fiber 5'' Frame V2 Kit",
+		"BETAFPV",
+		"Airframe",
+		"https://betafpv.com/products/x-knight-carbon-fiber-5-frame-v2-kit"
+	],
+	[
+		"Gemfan 4032 3-Blade Propellers 5mm Shaft",
+		"BETAFPV",
+		"Propeller",
+		"https://betafpv.com/products/gemfan-4032-3-blade-propellers-5mm-shaft"
+	],
+	[
+		"Case V2 for Naked Camera",
+		"BETAFPV",
+		"Mechanical",
+		"https://betafpv.com/products/case-v2-for-naked-camera"
+	],
+	[
+		"2004 Brushless Motors",
+		"BETAFPV",
+		"Motor",
+		"https://betafpv.com/products/2004-brushless-motors"
+	],
+	[
+		"X-Knight 3'' Toothpick Quad (HD Digital VTX)",
+		"BETAFPV",
+		"Kit",
+		"https://betafpv.com/products/x-knight-3-toothpick-quad-hd-digital-vtx"
+	],
+	[
+		"Connector Cable Set for Digital VTX",
+		"BETAFPV",
+		"Harness",
+		"https://betafpv.com/products/connector-cable-set-for-digital-vtx"
+	],
+	[
+		"Gemfan D63 3-Blade Propellers 1.5mm Shaft",
+		"BETAFPV",
+		"Propeller",
+		"https://betafpv.com/products/gemfan-d63-3-blade-propellers-1-5mm-shaft"
+	],
+	[
+		"BEC Board for Naked Camera",
+		"BETAFPV",
+		"Power module",
+		"https://betafpv.com/products/bec-board-for-naked-camera"
+	],
+	[
+		"0802SE Brushless Motors",
+		"BETAFPV",
+		"Motor",
+		"https://betafpv.com/products/0802se-22000kv-brushless-motors"
+	],
+	[
+		"Beta75X V2 Micro Brushless Whoop Frame",
+		"BETAFPV",
+		"Airframe",
+		"https://betafpv.com/products/beta75x-v2-whoop-frame"
+	],
+	[
+		"Meteor75 Micro Brushless Whoop Frame",
+		"BETAFPV",
+		"Airframe",
+		"https://betafpv.com/products/meteor75-micro-brushless-whoop-frame"
+	],
+	[
+		"Gemfan 2020 4-Blade Propellers 1.5mm Shaft",
+		"BETAFPV",
+		"Propeller",
+		"https://betafpv.com/products/gemfan-2020-4-blade-propellers-1-5mm-shaft"
+	],
+	[
+		"X-Knight Canopy",
+		"BETAFPV",
+		"Mechanical",
+		"https://betafpv.com/products/hd-digital-vtx-canopy"
+	],
+	[
+		"1000mAh 4S 75C Lipo Battery (2PCS)",
+		"BETAFPV",
+		"Battery",
+		"https://betafpv.com/products/1000mah-4s-75c-lipo-battery-2pcs"
+	],
+	[
+		"A02 25-800mW 5.8G VTX",
+		"BETAFPV",
+		"Video transmitter",
+		"https://betafpv.com/products/a02-25-800mw-5-8g-vtx"
+	],
+	[
+		"F722 35A AIO Brushless Flight Controller",
+		"BETAFPV",
+		"Flight controller",
+		"https://betafpv.com/products/toothpick-f722-2-6s-aio-brushless-flight-controller-35ablheli_s"
+	],
+	[
+		"F4 1S AIO Brushless Flight Controller",
+		"BETAFPV",
+		"Flight controller",
+		"https://betafpv.com/products/f4-1s-aio-brushless-flight-controller"
+	],
+	[
+		"SPI Frsky Receiver",
+		"BETAFPV",
+		"Receiver",
+		"https://betafpv.com/products/spi-frsky-receiver"
+	],
+	[
+		"HQ 5025 3-Blade Propellers 1.5mm Shaft",
+		"BETAFPV",
+		"Propeller",
+		"https://betafpv.com/products/hq-5025-3-blade-propellers-1-5mm-shaft"
+	],
+	[
+		"VR02 FPV Goggles",
+		"BETAFPV",
+		"Ground equipment",
+		"https://betafpv.com/products/vr02-fpv-goggles"
+	],
+	[
+		"SMO 4K Camera",
+		"BETAFPV",
+		"Camera",
+		"https://betafpv.com/products/smo-4k-camera"
+	],
+	[
+		"Beta95X V3 Frame Kit",
+		"BETAFPV",
+		"Airframe",
+		"https://betafpv.com/products/beta95x-v3-frame-kit"
+	],
+	[
+		"Gemfan D63 5-Blade Propellers 1.5mm Shaft",
+		"BETAFPV",
+		"Propeller",
+		"https://betafpv.com/products/gemfan-d63-5-blade-propellers-1-5mm-shaft"
+	],
+	[
+		"SMO 4K Camera Adapter Cable",
+		"BETAFPV",
+		"Harness",
+		"https://betafpv.com/products/smo-4k-camera-adapter-cable"
+	],
+	[
+		"SMO 4K Camera Cable Pigtail",
+		"BETAFPV",
+		"Harness",
+		"https://betafpv.com/products/smo-4k-camera-cable-pigtail"
+	],
+	[
+		"Toothpick F405 2-4S AIO Brushless Flight Controller 20A (BLHELI_32) V4",
+		"BETAFPV",
+		"Flight controller",
+		"https://betafpv.com/products/toothpick-f405-2-4s-aio-brushless-flight-controller-20a-blheli_32-v4"
+	],
+	[
+		"LiteRadio 2 SE Radio Transmitter",
+		"BETAFPV",
+		"Ground equipment",
+		"https://betafpv.com/products/literadio-2-se-radio-transmitter"
+	],
+	[
+		"Lite 1-2S Brushless Flight Controller (Silverware Firmware)",
+		"BETAFPV",
+		"Flight controller",
+		"https://betafpv.com/products/lite-1-2s-brushless-flight-controller-silverware-firmware-2"
+	],
+	[
+		"600mAh 2S Lipo Battery (2PCS)",
+		"BETAFPV",
+		"Battery",
+		"https://betafpv.com/products/600mah-2s-lipo-battery-2pcs"
+	],
+	[
+		"Caddx Ratel 19mm Micro Starlight 1200TVL HDR Low-Light FPV Camera",
+		"BETAFPV",
+		"Camera",
+		"https://betafpv.com/products/caddx-ratel-camera"
+	],
+	[
+		"Caddx Baby Ratel 14mm Nano 1200TVL 1.8mm FPV Camera",
+		"BETAFPV",
+		"Camera",
+		"https://betafpv.com/products/caddx-baby-ratel-camera"
+	],
+	[
+		"Caddx Baby Turtle Camera",
+		"BETAFPV",
+		"Camera",
+		"https://betafpv.com/products/caddx-baby-turtle-camera"
+	],
+	[
+		"BT2.0 Battery Charger and Voltage Tester V2",
+		"BETAFPV",
+		"Ground equipment",
+		"https://betafpv.com/products/bt2-0-battery-charger-and-voltage-tester-v2"
+	],
+	[
+		"1404 4500KV Brushless Motors",
+		"BETAFPV",
+		"Motor",
+		"https://betafpv.com/products/1404-4500kv-brushless-motors"
+	],
+	[
+		"750mAh 4S 95C Lipo Battery (2PCS)",
+		"BETAFPV",
+		"Battery",
+		"https://betafpv.com/products/750mah-4s-95c-lipo-battery-2pcs"
+	],
+	[
+		"Pavo30 Frame Kit",
+		"BETAFPV",
+		"Airframe",
+		"https://betafpv.com/products/pavo30-frame-kit"
+	],
+	[
+		"1505 3400KV Brushless Motors",
+		"BETAFPV",
+		"Motor",
+		"https://betafpv.com/products/1505-3400kv-brushless-motors"
+	],
+	[
+		"Gemfan D76 5-Blade Propellers 5mm/1.5mm Shaft",
+		"BETAFPV",
+		"Propeller",
+		"https://betafpv.com/products/gemfan-d76-5-blade-propellers-5mm-1-5mm-shaft"
+	],
+	[
+		"HQ75 5-Blade Propellers 1.5mm Shaft",
+		"BETAFPV",
+		"Propeller",
+		"https://betafpv.com/products/hq75-5-blade-propellers-1-5mm-shaft"
+	],
+	[
+		"F4 1S 12A AIO Brushless Flight Controller",
+		"BETAFPV",
+		"Flight controller",
+		"https://betafpv.com/products/f4-1s-12a-flight-controller-v2-0"
+	],
+	[
+		"6 Ports 1S Battery Charger & Adapter",
+		"BETAFPV",
+		"Harness",
+		"https://betafpv.com/products/bt2-0-ph2-0-1s-lipo-charger-adapter"
+	],
+	[
+		"BETAFPV Lite Brushed Flight Controller V2",
+		"BETAFPV",
+		"Flight controller",
+		"https://betafpv.com/products/betafpv-lite-brushed-flight-controller-v2"
+	],
+	[
+		"HQ 3520 3-Blade Propellers (1.5mm Shaft)",
+		"BETAFPV",
+		"Propeller",
+		"https://betafpv.com/products/hq-3520-3-blade-propellers-1-5mm-shaft"
+	],
+	[
+		"Gemfan 3520 3-Blade Propellers (1.5-5mm Shaft)",
+		"BETAFPV",
+		"Propeller",
+		"https://betafpv.com/products/gemfan-3520-3-blade-propellers-1-5mm-shaft"
+	],
+	[
+		"ELRS Nano Receiver",
+		"BETAFPV",
+		"Receiver",
+		"https://betafpv.com/products/elrs-nano-receiver"
+	],
+	[
+		"ELRS Nano TX Module",
+		"BETAFPV",
+		"Telemetry",
+		"https://betafpv.com/products/elrs-nano-tx-module"
+	],
+	[
+		"BETAFPV Dipole T Antenna",
+		"BETAFPV",
+		"Antenna",
+		"https://betafpv.com/products/betafpv-t-antenna-for-receiver"
+	],
+	[
+		"BETAFPV Moxon Antenna",
+		"BETAFPV",
+		"Antenna",
+		"https://betafpv.com/products/betafpv-moxon-antenna"
+	],
+	[
+		"HX115 LR Frame Kit",
+		"BETAFPV",
+		"Airframe",
+		"https://betafpv.com/products/hx115-lr-frame-kit"
+	],
+	[
+		"Micro-Nano Module Adapter",
+		"BETAFPV",
+		"Harness",
+		"https://betafpv.com/products/micro-nano-module-adapter"
+	],
+	[
+		"X-Knight 35 Frame Kit",
+		"BETAFPV",
+		"Airframe",
+		"https://betafpv.com/products/x-knight-35-frame-kit"
+	],
+	[
+		"2204 Brushless Motors",
+		"BETAFPV",
+		"Motor",
+		"https://betafpv.com/products/2204-brushless-motors"
+	],
+	[
+		"F4 1S 5A AIO Brushless Flight Controller (ELRS 2.4G)",
+		"BETAFPV",
+		"Flight controller",
+		"https://betafpv.com/products/f4-1s-5a-aio-brushless-flight-controller"
+	],
+	[
+		"LiteRadio 2 SE Radio Transmitter Main Board",
+		"BETAFPV",
+		"Ground equipment",
+		"https://betafpv.com/products/literadio-2-se-radio-transmitter-main-board"
+	],
+	[
+		"M03 5.8G VTX",
+		"BETAFPV",
+		"Video transmitter",
+		"https://betafpv.com/products/m03-25-350mw-5-8g-vtx"
+	],
+	[
+		"SMO 360 Camera",
+		"BETAFPV",
+		"Camera",
+		"https://betafpv.com/products/smo-360-camera"
+	],
+	[
+		"Pavo360 Frame Kit",
+		"BETAFPV",
+		"Airframe",
+		"https://betafpv.com/products/pavo360-frame-kit"
+	],
+	[
+		"ELRS Micro TX Module",
+		"BETAFPV",
+		"Telemetry",
+		"https://betafpv.com/products/elrs-micro-tx-module"
+	],
+	[
+		"ELRS Lite Receiver",
+		"BETAFPV",
+		"Receiver",
+		"https://betafpv.com/products/elrs-lite-receiver"
+	],
+	[
+		"Pavo30 Pro Frame Kit",
+		"BETAFPV",
+		"Airframe",
+		"https://betafpv.com/products/pavo30-pro-frame-kit"
+	],
+	[
+		"Meteor65 Pro Brushless Whoop Frame",
+		"BETAFPV",
+		"Airframe",
+		"https://betafpv.com/products/meteor65-pro-brushless-whoop-frame"
+	],
+	[
+		"Gemfan 35mm 3-Blade Propellers (1.0mm Shaft 4PCS)",
+		"BETAFPV",
+		"Propeller",
+		"https://betafpv.com/products/gemfan-35mm-3-blade-propellers-1-0mm-shaft-4pcs"
+	],
+	[
+		"Gemfan 40mm 2-Blade Propellers (1.0mm Shaft 4PCS)",
+		"BETAFPV",
+		"Propeller",
+		"https://betafpv.com/products/gemfan-40mm-2-blade-propellers-1-0mm-shaft-4pcs"
+	],
+	[
+		"ELRS Micro TX Module Case and Cooling Fan",
+		"BETAFPV",
+		"Mechanical",
+		"https://betafpv.com/products/elrs-micro-tx-module-case-and-cooling-fan"
+	],
+	[
+		"LiteRadio Transmitter Nano Gimbal",
+		"BETAFPV",
+		"Mechanical",
+		"https://betafpv.com/products/literadio-transmitter-nano-gimbal-for-literadio-3-and-2-se"
+	],
+	[
+		"ELRS Micro Receiver",
+		"BETAFPV",
+		"Receiver",
+		"https://betafpv.com/products/elrs-micro-receiver"
+	],
+	[
+		"LiteRadio 3 Radio Transmitter",
+		"BETAFPV",
+		"Ground equipment",
+		"https://betafpv.com/products/literadio-3-radio-transmitter"
+	],
+	[
+		"LiteRadio 3 Pro Radio Transmitter",
+		"BETAFPV",
+		"Ground equipment",
+		"https://betafpv.com/products/literadio-3-pro-radio-transmitter"
+	],
+	[
+		"VR03 FPV Goggles",
+		"BETAFPV",
+		"Ground equipment",
+		"https://betafpv.com/products/vr03-fpv-goggles"
+	],
+	[
+		"HQ 65mm 2-Blade 1.5mm Shaft Propellers",
+		"BETAFPV",
+		"Propeller",
+		"https://betafpv.com/products/65mm-2-blade-1-5mm-shaft-propellers"
+	],
+	[
+		"Cetus Pro Brushless Whoop Frame",
+		"BETAFPV",
+		"Airframe",
+		"https://betafpv.com/products/cetus-pro-brushless-whoop-frame"
+	],
+	[
+		"A03 400mW 5.8G VTX",
+		"BETAFPV",
+		"Video transmitter",
+		"https://betafpv.com/products/a03-400mw-5-8g-vtx"
+	],
+	[
+		"Pavo25 Frame Kit",
+		"BETAFPV",
+		"Airframe",
+		"https://betafpv.com/products/pavo25-frame-kit"
+	],
+	[
+		"CNC Vista Adapter",
+		"BETAFPV",
+		"Harness",
+		"https://betafpv.com/products/cnc-vista-adapter"
+	],
+	[
+		"Gemfan Hurricane 51433 3-Blade Propellers (5.0mm Shaft 4PCS)",
+		"BETAFPV",
+		"Propeller",
+		"https://betafpv.com/products/gemfan-hurricane-51433-3-blade-propellers-5-0mm-shaft-4pcs"
+	],
+	[
+		"Gemfan 51466 MCK V2 3-Blade Propellers (5.0mm Shaft 4PCS)",
+		"BETAFPV",
+		"Propeller",
+		"https://betafpv.com/products/gemfan-51466-mck-v2-3-blade-propellers-5-0mm-shaft-4pcs"
+	],
+	[
+		"Snow 2306 Brushless Motors",
+		"BETAFPV",
+		"Motor",
+		"https://betafpv.com/products/snow-2306-brushless-motors"
+	],
+	[
+		"F4 Brushed Flight Controller",
+		"BETAFPV",
+		"Flight controller",
+		"https://betafpv.com/products/f4-brushed-flight-controller"
+	],
+	[
+		"Pavo25 Walksnail Whoop Kit",
+		"BETAFPV",
+		"Kit",
+		"https://betafpv.com/products/pavo25-walksnail-whoop-kit"
+	],
+	[
+		"LiteRadio 1 Radio Transmitter",
+		"BETAFPV",
+		"Ground equipment",
+		"https://betafpv.com/products/literadio-1-radio-transmitter"
+	],
+	[
+		"Canopy for Micro Camera 2022",
+		"BETAFPV",
+		"Mechanical",
+		"https://betafpv.com/products/canopy-for-micro-camera-2022"
+	],
+	[
+		"BETAFPV Loop Antenna",
+		"BETAFPV",
+		"Antenna",
+		"https://betafpv.com/products/betafpv-loop-antenna"
+	],
+	[
+		"F411 4S 20A Toothpick Brushless Flight Controller V5 BLHeli_S (BMI270)",
+		"BETAFPV",
+		"Flight controller",
+		"https://betafpv.com/products/f411-4s-20a-toothpick-brushless-flight-controller-v5-blheli_s-bmi270"
+	],
+	[
+		"Micro Canopy for HD Camera",
+		"BETAFPV",
+		"Mechanical",
+		"https://betafpv.com/products/micro-canopy-for-hd-camera"
+	],
+	[
+		"F4 1S 12A AIO Brushless Flight Controller 2022",
+		"BETAFPV",
+		"Flight controller",
+		"https://betafpv.com/products/f4-1s-12a-flight-controller"
+	],
+	[
+		"F405 4S 20A Toothpick Brushless Flight Controller V5 BLHeli_S (ICM42688)",
+		"BETAFPV",
+		"Flight controller",
+		"https://betafpv.com/products/f405-4s-20a-toothpick-brushless-flight-controller-v5-blheli_s-icm42688"
+	],
+	[
+		"F4 1S 5A AIO Brushless Flight Controller",
+		"BETAFPV",
+		"Flight controller",
+		"https://betafpv.com/products/f4-1s-5a-aio-brushless-flight-controller-elrs-2-4g"
+	],
+	[
+		"Cetus X Brushless Whoop Frame",
+		"BETAFPV",
+		"Airframe",
+		"https://betafpv.com/products/cetus-x-brushless-whoop-frame"
+	],
+	[
+		"C03 FPV Camera",
+		"BETAFPV",
+		"Camera",
+		"https://betafpv.com/products/c03-fpv-micro-camera"
+	],
+	[
+		"SuperD ELRS Diversity Receiver",
+		"BETAFPV",
+		"Receiver",
+		"https://betafpv.com/products/superd-elrs-2-4g-diversity-receiver"
+	],
+	[
+		"Cetus Lite Camera and VTX Module",
+		"BETAFPV",
+		"Telemetry",
+		"https://betafpv.com/products/cetus-lite-camera-and-vtx-module"
+	],
+	[
+		"450mAh 2S 45C Lipo Battery (2PCS)",
+		"BETAFPV",
+		"Battery",
+		"https://betafpv.com/products/450mah-2s-45c-lipo-battery-2pcs"
+	],
+	[
+		"Gemfan 2015 2-Blade Propellers 4PCS (1.5mm Shaft)",
+		"BETAFPV",
+		"Propeller",
+		"https://betafpv.com/products/gemfan-2015-2-blade-propellers-4pcs-1-5mm-shaft"
+	],
+	[
+		"Meteor85 Brushless Whoop Frame",
+		"BETAFPV",
+		"Airframe",
+		"https://betafpv.com/products/meteor85-brushless-whoop-frame"
+	],
+	[
+		"Meteor75 Pro Brushless Whoop Frame",
+		"BETAFPV",
+		"Airframe",
+		"https://betafpv.com/products/meteor75-pro-brushless-whoop-frame"
+	],
+	[
+		"Gemfan 45mm 2-Blade & 3-Blade Propellers (1.5mm Shaft 4PCS)",
+		"BETAFPV",
+		"Propeller",
+		"https://betafpv.com/products/gemfan-45mm-2-blade-3-blade-propellers-1-5mm-shaft-4pcs"
+	],
+	[
+		"Meteor/Air Series Motor Fixing Screws Pack",
+		"BETAFPV",
+		"Motor",
+		"https://betafpv.com/products/meteor-series-motor-fixing-screws-pack-40pcs"
+	],
+	[
+		"Micro Canopy Lite",
+		"BETAFPV",
+		"Mechanical",
+		"https://betafpv.com/products/micro-canopy-lite"
+	],
+	[
+		"BT2.0 550mAh 1S Battery (4PCS)",
+		"BETAFPV",
+		"Battery",
+		"https://betafpv.com/products/bt2-0-550mah-1s-battery-4pcs"
+	],
+	[
+		"SuperP 14CH Diversity Receiver",
+		"BETAFPV",
+		"Receiver",
+		"https://betafpv.com/products/superp-14ch-diversity-receiver"
+	],
+	[
+		"HQ 31mm 3-Blade Propellers (0.8mm Shaft 4PCS)",
+		"BETAFPV",
+		"Propeller",
+		"https://betafpv.com/products/hq-31mm-3-blade-propellers-0-8mm-shaft-4pcs"
+	],
+	[
+		"F4 1S 12A AIO Brushless Flight Controller V3",
+		"BETAFPV",
+		"Flight controller",
+		"https://betafpv.com/products/f4-1s-12a-aio-brushless-flight-controller-v3-0"
+	],
+	[
+		"Pavo Pico Brushless Whoop Frame",
+		"BETAFPV",
+		"Airframe",
+		"https://betafpv.com/products/pavo-pico-brushless-whoop-frame"
+	],
+	[
+		"BETAFPV ND Filter for DJI O3 Camera",
+		"BETAFPV",
+		"Camera",
+		"https://betafpv.com/products/nd-filter-for-dji-o3-camera"
+	],
+	[
+		"0702 Brushless Motors",
+		"BETAFPV",
+		"Motor",
+		"https://betafpv.com/products/0702-brushless-motors"
+	],
+	[
+		"Gemfan 1210 2-blade Propellers (1.0mm Shaft)",
+		"BETAFPV",
+		"Propeller",
+		"https://betafpv.com/products/gemfam-1210-2-blade-propellers1-0mm-shaft"
+	],
+	[
+		"Gemfan 1208 3-blade Propellers(1.0mm Shaft)",
+		"BETAFPV",
+		"Propeller",
+		"https://betafpv.com/products/gemfam-1208-3-blade-propellers1-0mm-shaft"
+	],
+	[
+		"BT3.0 Connectors",
+		"BETAFPV",
+		"Harness",
+		"https://betafpv.com/products/bt3-0-connectors"
+	],
+	[
+		"2S Battery Charger and Voltage Tester",
+		"BETAFPV",
+		"Ground equipment",
+		"https://betafpv.com/products/2s-battery-charger-and-voltage-tester"
+	],
+	[
+		"BT3.0 450mAh 2S Battery (2PCS)",
+		"BETAFPV",
+		"Battery",
+		"https://betafpv.com/products/bt3-0-450mah-2s-battery-2pcs"
+	],
+	[
+		"F4 2-3S 20A AIO FC V1",
+		"BETAFPV",
+		"Flight controller",
+		"https://betafpv.com/products/f4-2-3s-20a-aio-fc-v1"
+	],
+	[
+		"Air65 Brushless Whoop Frame",
+		"BETAFPV",
+		"Airframe",
+		"https://betafpv.com/products/air65-brushless-whoop-frame"
+	],
+	[
+		"Air Canopy",
+		"BETAFPV",
+		"Mechanical",
+		"https://betafpv.com/products/air-canopy"
+	],
+	[
+		"SuperG Nano Transmitter",
+		"BETAFPV",
+		"Ground equipment",
+		"https://betafpv.com/products/superg-nano-transmitter"
+	],
+	[
+		"Pavo Series COB LED Strip",
+		"BETAFPV",
+		"Lighting",
+		"https://betafpv.com/products/pavo-series-cob-led-strip"
+	],
+	[
+		"Pavo20 Brushless Whoop Frame",
+		"BETAFPV",
+		"Airframe",
+		"https://betafpv.com/products/pavo20-brushless-whoop-frame"
+	],
+	[
+		"Pavo25 V2 Brushless Whoop Frame",
+		"BETAFPV",
+		"Airframe",
+		"https://betafpv.com/products/pavo25-v2-brushless-whoop-frame"
+	],
+	[
+		"1505 4600KV Brushless Motor",
+		"BETAFPV",
+		"Motor",
+		"https://betafpv.com/products/1505-4600kv-brushless-motor"
+	],
+	[
+		"LAVA 4S 850mAh LiPo Battery",
+		"BETAFPV",
+		"Battery",
+		"https://betafpv.com/products/lava-series-4s-850mah-lipo-battery"
+	],
+	[
+		"Pavo Series Battery Strap (2PCS)",
+		"BETAFPV",
+		"Mechanical",
+		"https://betafpv.com/products/pavo-series-battery-strap2pcs"
+	],
+	[
+		"LAVA 1S 300mAh 75C Battery (5PCS)",
+		"BETAFPV",
+		"Battery",
+		"https://betafpv.com/products/lava-1s-300mah-75c-battery-5pcs"
+	],
+	[
+		"LAVA 1S 450mAh 75C Battery (4PCS)",
+		"BETAFPV",
+		"Battery",
+		"https://betafpv.com/products/lava-1s-450mah-75c-battery-4pcs"
+	],
+	[
+		"LAVA 1S 550mAh 75C Battery (4PCS)",
+		"BETAFPV",
+		"Battery",
+		"https://betafpv.com/products/lava-1s-550mah-75c-battery-4pcs"
+	],
+	[
+		"LAVA 2S/3S/4S 450mAh 75C Battery (2PCS)",
+		"BETAFPV",
+		"Battery",
+		"https://betafpv.com/products/lava-2s-3s-4s-450mah-75c-battery-2pcs"
+	],
+	[
+		"LAVA 2S/3S/4S 550mAh 75C Battery (2PCS)",
+		"BETAFPV",
+		"Battery",
+		"https://betafpv.com/products/lava-2s-3s-4s-550mah-75c-battery-2pcs"
+	],
+	[
+		"GemFan D90S 3-Blade Propellers (1.5mm Shaft)",
+		"BETAFPV",
+		"Propeller",
+		"https://betafpv.com/products/gemfan-d90s-3-blade-propellers1-5mm-shaft"
+	],
+	[
+		"LAVA 6S 1100mAh LiPo Battery",
+		"BETAFPV",
+		"Battery",
+		"https://betafpv.com/products/lava-6s-1100mah-lipo-battery"
+	],
+	[
+		"LAVA Series 2006 Brushless Motors",
+		"BETAFPV",
+		"Motor",
+		"https://betafpv.com/products/lava-series-2006-brushless-motors"
+	],
+	[
+		"Pavo35 Brushless Whoop Frame",
+		"BETAFPV",
+		"Airframe",
+		"https://betafpv.com/products/pavo35-brushless-whoop-frame"
+	],
+	[
+		"Air75 Brushless Whoop Frame",
+		"BETAFPV",
+		"Airframe",
+		"https://betafpv.com/products/air75-brushless-whoop-frame"
+	],
+	[
+		"BT2.0 Whoop Cable Pigtail",
+		"BETAFPV",
+		"Harness",
+		"https://betafpv.com/products/bt2-0-1s-whoop-cable-pigtail"
+	],
+	[
+		"Beta-45mm 3-Blade Propellers (1.5mm Shaft 4PCS)",
+		"BETAFPV",
+		"Propeller",
+		"https://betafpv.com/products/beta-45mm-3-blades-propellers-1-5mm-shaft-4pcs"
+	],
+	[
+		"BT2.0 Female-Male Adapter Cable",
+		"BETAFPV",
+		"Harness",
+		"https://betafpv.com/products/bt2-0-female-male-adapter-cable"
+	],
+	[
+		"LAVA Series 1506 4200KV Brushless Motors",
+		"BETAFPV",
+		"Motor",
+		"https://betafpv.com/products/lava-series-1506-brushless-motors"
+	],
+	[
+		"Gemfan 2023 3-blade Propellers (1.5mm Shaft 4PCS)",
+		"BETAFPV",
+		"Propeller",
+		"https://betafpv.com/products/gemfan-2023-3-blade-propellers1-5mm-shaft-4pcs"
+	],
+	[
+		"BT3.0 550mAh 2S Battery (2PCS)",
+		"BETAFPV",
+		"Battery",
+		"https://betafpv.com/products/bt3-0-550mah-2s-battery-2pcs"
+	],
+	[
+		"C04 Camera and VTX Module",
+		"BETAFPV",
+		"Telemetry",
+		"https://betafpv.com/products/c04-camera-and-vtx-module"
+	],
+	[
+		"Gemfan 1219S 3-Blade Propellers (1.0mm Shaft)",
+		"BETAFPV",
+		"Propeller",
+		"https://betafpv.com/products/gemfan-1219s-3-blade-propellers-1-0mm-shaft"
+	],
+	[
+		"HQ 31mm Ultralight 3-Blade Propellers (1.0mm Shaft)",
+		"BETAFPV",
+		"Propeller",
+		"https://betafpv.com/products/hq-31mm-ultralight-3-blade-propellers-1-0mm-shaft"
+	],
+	[
+		"LAVA 1S 260mAh 80C Battery (5PCS)",
+		"BETAFPV",
+		"Battery",
+		"https://betafpv.com/products/lava-1s-260mah-80c-battery-5pcs"
+	],
+	[
+		"Air 1S Brushless Flight Controller",
+		"BETAFPV",
+		"Flight controller",
+		"https://betafpv.com/products/air-brushless-flight-controller"
+	],
+	[
+		"LAVA Series 1104 Brushless Motors",
+		"BETAFPV",
+		"Motor",
+		"https://betafpv.com/products/lava-series-1104-brushless-motors"
+	],
+	[
+		"Gemfan 2218 3-Blade Propellers (1.5mm Shaft)",
+		"BETAFPV",
+		"Propeller",
+		"https://betafpv.com/products/gemfan-2218-3-blade-propellers-1-5mm-shaft"
+	],
+	[
+		"Matrix 1S Brushless Flight Controller (5IN1)",
+		"BETAFPV",
+		"Flight controller",
+		"https://betafpv.com/products/matrix-1s-brushless-flight-controller"
+	],
+	[
+		"Matrix 1S Brushless Flight Controller (3IN1/4IN1)",
+		"BETAFPV",
+		"Flight controller",
+		"https://betafpv.com/products/matrix-1s-brushless-flight-controller-hd"
+	],
+	[
+		"0702 II Brushless Motors",
+		"BETAFPV",
+		"Motor",
+		"https://betafpv.com/products/0702-ii-brushless-motors"
+	],
+	[
+		"Canopy for O4 Air Unit",
+		"BETAFPV",
+		"Mechanical",
+		"https://betafpv.com/products/canopy-for-o4-air-unit"
+	],
+	[
+		"Pavo Femto Brushless Whoop Frame",
+		"BETAFPV",
+		"Airframe",
+		"https://betafpv.com/products/pavo-femto-brushless-whoop-frame"
+	],
+	[
+		"Shock-absorbing Components for O4 Air Unit",
+		"BETAFPV",
+		"Camera",
+		"https://betafpv.com/products/shock-absorbing-components-for-o4-air-unit"
+	],
+	[
+		"Gemfan 1611 3-Blade Propellers (1.5mm Shaft)",
+		"BETAFPV",
+		"Propeller",
+		"https://betafpv.com/products/gemfan-1611-3-blade-propellers-1-5mm-shaft"
+	],
+	[
+		"LAVA Series 1102 Brushless Motors",
+		"BETAFPV",
+		"Motor",
+		"https://betafpv.com/products/lava-series-1102-brushless-motors"
+	],
+	[
+		"Pavo20 Pro Brushless Whoop Frame",
+		"BETAFPV",
+		"Airframe",
+		"https://betafpv.com/products/pavo20-pro-brushless-whoop-frame"
+	],
+	[
+		"ND Filter for DJI O4 Pro Camera",
+		"BETAFPV",
+		"Camera",
+		"https://betafpv.com/products/nd-filter-for-dji-o4-pro-camera"
+	],
+	[
+		"LiteRadio 4 Radio Transmitter",
+		"BETAFPV",
+		"Ground equipment",
+		"https://betafpv.com/products/literadio-4-radio-transmitter"
+	],
+	[
+		"Matrix 1-2S Brushed Flight Controller",
+		"BETAFPV",
+		"Flight controller",
+		"https://betafpv.com/products/matrix-brushed-flight-controller"
+	],
+	[
+		"Matrix 1S Brushless Flight Controller (5IN1 II)",
+		"BETAFPV",
+		"Flight controller",
+		"https://betafpv.com/products/matrix-1s-5in1-ii-brushless-flight-controller"
+	],
+	[
+		"Air65 II Brushless Whoop Frame",
+		"BETAFPV",
+		"Airframe",
+		"https://betafpv.com/products/air65-ii-brushless-whoop-frame"
+	],
+	[
+		"Air75 II Brushless Whoop Frame",
+		"BETAFPV",
+		"Airframe",
+		"https://betafpv.com/products/air75-ii-brushless-whoop-frame"
+	],
+	[
+		"BETAFPV Drone Screw Pack",
+		"BETAFPV",
+		"Mechanical",
+		"https://betafpv.com/products/betafpv-drone-screw-pack"
+	],
+	[
+		"5.8G VTX Antenna Packet",
+		"BETAFPV",
+		"Antenna",
+		"https://betafpv.com/products/5-8g-vtx-antenna-packet"
+	],
+	[
+		"SuperX ELRS Gemini Xross Receiver",
+		"BETAFPV",
+		"Receiver",
+		"https://betafpv.com/products/superx-elrs-gemini-xross-receiver"
+	],
+	[
+		"Pavo Pico II Brushless Whoop Frame",
+		"BETAFPV",
+		"Airframe",
+		"https://betafpv.com/products/pavo-pico-ii-brushless-whoop-frame"
+	],
+	[
+		"Pavo20 Pro II Brushless Whoop Frame",
+		"BETAFPV",
+		"Airframe",
+		"https://betafpv.com/products/pavo20-pro-ii-brushless-whoop-frame"
+	],
+	[
+		"NightFire RGB LED Strip",
+		"BETAFPV",
+		"Lighting",
+		"https://betafpv.com/products/nightfire-rgb-led-strip"
+	],
+	[
+		"O4 Air Unit Bracket II",
+		"BETAFPV",
+		"Mechanical",
+		"https://betafpv.com/products/o4-air-unit-bracket-ii"
+	],
+	[
+		"Air II Canopy",
+		"BETAFPV",
+		"Mechanical",
+		"https://betafpv.com/products/air-ii-canopy"
+	],
+	[
+		"Air Camera",
+		"BETAFPV",
+		"Camera",
+		"https://betafpv.com/products/air-camera"
+	],
+	[
+		"VR04 FPV Goggles",
+		"BETAFPV",
+		"Ground equipment",
+		"https://betafpv.com/products/vr04-fpv-goggles"
+	],
+	[
+		"VR04 HD FPV Goggles",
+		"BETAFPV",
+		"Ground equipment",
+		"https://betafpv.com/products/vr04-hd-fpv-goggles"
+	],
+	[
+		"P1 Air Unit HD VTX",
+		"BETAFPV",
+		"Camera",
+		"https://betafpv.com/products/p1-air-unit-hd-vtx"
+	],
+	[
+		"Aquila20 Three-Way Charging Hub",
+		"BETAFPV",
+		"Charger",
+		"https://betafpv.com/products/aquila20-three-way-charging-hub"
+	],
+	[
+		"HexaCharger 1S Charger",
+		"BETAFPV",
+		"Charger",
+		"https://betafpv.com/products/hexacharger-1s-charger"
+	],
+	[
+		"Gemfan 1207 3-Blade Propellers (1.0mm Shaft)",
+		"BETAFPV",
+		"Propeller",
+		"https://betafpv.com/products/gemfan-1207-3-blade-propellers-1-0mm-shaft"
+	],
+	[
+		"Gemfan 1614 3-Blade Propellers (1.0mm Shaft)",
+		"BETAFPV",
+		"Propeller",
+		"https://betafpv.com/products/gemfan-1614-3-blade-propellers-1-0mm-shaft"
+	],
+	[
+		"0702 Brushless Motors (2026)",
+		"BETAFPV",
+		"Motor",
+		"https://betafpv.com/products/0702-brushless-motors-2026"
+	],
+	[
+		"0802 Brushless Motors (2026)",
+		"BETAFPV",
+		"Motor",
+		"https://betafpv.com/products/0802-brushless-motors-2026"
+	],
+	[
+		"Air65 Champion Brushless Whoop Frame",
+		"BETAFPV",
+		"Airframe",
+		"https://betafpv.com/products/air65-champion-brushless-whoop-frame"
+	],
+	[
+		"1103 Brushless Motors (For Aquila20)",
+		"BETAFPV",
+		"Motor",
+		"https://betafpv.com/products/1103-brushless-motors-aquila20"
+	],
+	[
+		"Aquila20 Brushless Whoop Frame",
+		"BETAFPV",
+		"Airframe",
+		"https://betafpv.com/products/aquila20-brushless-whoop-frame"
+	],
+	[
+		"Cube 2-4S 30A Brushless Flight Controller",
+		"BETAFPV",
+		"Flight controller",
+		"https://betafpv.com/products/cube-2-4s-brushless-flight-controller"
+	],
+	[
+		"Canopy II for O4 Air Unit",
+		"BETAFPV",
+		"Mechanical",
+		"https://betafpv.com/products/canopy-ii-for-o4-air-unit"
+	],
+	[
+		"1102 Brushless Motors (2026)",
+		"BETAFPV",
+		"Motor",
+		"https://betafpv.com/products/1102-brushless-motors-2026"
+	],
+	[
+		"Gemfan 1409 3-Blade Propellers (1.0mm Shaft)",
+		"BETAFPV",
+		"Propeller",
+		"https://betafpv.com/products/gemfan-1409-3-blade-propellers-1-0mm-shaft"
+	],
+	[
+		"Gemfan 1811 3-Blade Propellers (1.5mm Shaft)",
+		"BETAFPV",
+		"Propeller",
+		"https://betafpv.com/products/gemfan-1811-3-blade-propellers-1-5mm-shaft"
+	],
+	[
+		"Meteor75 Pro II Brushless Whoop Frame",
+		"BETAFPV",
+		"Airframe",
+		"https://betafpv.com/products/meteor75-pro-ii-brushless-whoop-frame"
+	],
+	[
+		"Meteor65 Pro II Brushless Whoop Frame",
+		"BETAFPV",
+		"Airframe",
+		"https://betafpv.com/products/meteor65-pro-ii-brushless-whoop-frame"
+	],
+	[
+		"C04 FPV Camera",
+		"BETAFPV",
+		"Camera",
+		"https://betafpv.com/products/c04-fpv-camera"
+	],
+	[
+		"Matrix 1S Brushless Flight Controller (AIO P1 HD VTX)",
+		"BETAFPV",
+		"Flight controller",
+		"https://betafpv.com/products/matrix-1s-brushless-flight-controller-aio-p1-hd-vtx"
+	],
+	[
+		"Gemfan D2.2 3-Blade Propellers (1.5mm Shaft)",
+		"BETAFPV",
+		"Propeller",
+		"https://betafpv.com/products/gemfan-d2-2-3-blade-propellers-1-5mm-shaft"
+	],
+	[
+		"NexRadio Gimbal",
+		"BETAFPV",
+		"Mechanical",
+		"https://betafpv.com/products/nexradio-gimbal"
+	],
+	["Monitor", "BETAFPV", "Sensor", "https://betafpv.com/products/monitor"],
+	[
+		"Air VTX",
+		"BETAFPV",
+		"Video transmitter",
+		"https://betafpv.com/products/air-vtx"
+	],
+	[
+		"Air HD Camera & Coaxial Cable",
+		"BETAFPV",
+		"Harness",
+		"https://betafpv.com/products/air-hd-camera-coaxial-cable"
+	],
+	[
+		"Mini HDMI Cable",
+		"BETAFPV",
+		"Harness",
+		"https://betafpv.com/products/mini-hdmi-cable"
+	],
+	[
+		"[BETA TEST] NexRadio 14 Radio Controller",
+		"BETAFPV",
+		"Ground equipment",
+		"https://betafpv.com/products/nexradio-14-radio-controller"
+	],
+	[
+		"TBS Crossfire Nano Receiver",
+		"BETAFPV",
+		"Receiver",
+		"https://betafpv.com/products/tbs-crossfire-nano-receiver"
+	],
+	[
+		"P Series PWM Receiver",
+		"BETAFPV",
+		"Receiver",
+		"https://betafpv.com/products/p-series-pwm-receiver"
+	],
+	[
+		"Cube 2-4S 20A Brushless Flight Controller",
+		"BETAFPV",
+		"Flight controller",
+		"https://betafpv.com/products/cube-2-4s-20a-brushless-flight-controller"
+	],
+	[
+		"BTF01 Optical Flow & Range Sensor",
+		"BETAFPV",
+		"Navigation",
+		"https://betafpv.com/products/btf01-optical-flow-range-sensor"
+	],
+	[
+		"HQ Juicy Prop J40 5.1X4X3-Poly Carbonate(2CW+2CCW)",
+		"FlyFishRC",
+		"Propeller",
+		"https://www.flyfish-rc.com/products/hq-juicy-prop-j40-5-1x4x3-poly-carbonate2cw-2ccw"
+	],
+	[
+		"HQProp T2.5X2X3V2S (2CW+2CCW)-Poly Carbonate",
+		"FlyFishRC",
+		"Propeller",
+		"https://www.flyfish-rc.com/products/hqprop-t2-5x2x3v2s-2cw-2ccw-poly-carbonate"
+	],
+	[
+		"HQProp T76MMX3 for Cinewhoop Grey (2CW+2CCW)-Poly Carbonate",
+		"FlyFishRC",
+		"Propeller",
+		"https://www.flyfish-rc.com/products/hqprop-t76mmx3-for-cinewhoop-grey-2cw-2ccw-poly-carbonate"
+	],
+	[
+		"HQProp T3.5X2.5X3 Grey（2CW+2CCW)-Poly Carbonate",
+		"FlyFishRC",
+		"Propeller",
+		"https://www.flyfish-rc.com/products/hqprop-t3-5x2-5x3-grey-2cw-2ccw-poly-carbonate"
+	],
+	[
+		"HQ Juicy Prop J37 (2CW+2CCW)-Poly Carbonate",
+		"FlyFishRC",
+		"Propeller",
+		"https://www.flyfish-rc.com/products/hq-juicy-prop-j37-2cw-2ccw-poly-carbonate"
+	],
+	[
+		"HQ Racing Prop R35 (2CW+2CCW)-Poly Carbonate",
+		"FlyFishRC",
+		"Propeller",
+		"https://www.flyfish-rc.com/products/hq-racing-prop-r35-2cw-2ccw-poly-carbonate"
+	],
+	[
+		"HQProp 6X2.5X3 Light Grey (2CW+2CCW)-Poly Carbonate",
+		"FlyFishRC",
+		"Propeller",
+		"https://www.flyfish-rc.com/products/hqprop-6x2-5x3-light-grey-2cw-2ccw-poly-carbonate"
+	],
+	[
+		"HQProp Duct-T90MMX3 for Cinewhoop Grey (2CW+2CCW)-Poly Carbonate",
+		"FlyFishRC",
+		"Propeller",
+		"https://www.flyfish-rc.com/products/hqprop-duct-t90mmx3-for-cinewhoop-grey-2cw-2ccw-poly-carbonate"
+	],
+	[
+		"HQProp 7.5X3.7X3 Light Grey (2CW+2CCW)-Poly Carbonate",
+		"FlyFishRC",
+		"Propeller",
+		"https://www.flyfish-rc.com/products/hqprop-7-5x3-7x3-light-grey-2cw-2ccw-poly-carbonate"
+	],
+	[
+		"HQProp J75 7X5X3 Light Grey (2CW+2CCW)-Poly Carbonate",
+		"FlyFishRC",
+		"Propeller",
+		"https://www.flyfish-rc.com/products/hqprop-j75-7x5x3-light-grey-2cw-2ccw-poly-carbonate"
+	],
+	[
+		"HQ MacroQuad Prop 9X5X3 Black-Glass Fiber Reinforced Nylon",
+		"FlyFishRC",
+		"Kit",
+		"https://www.flyfish-rc.com/products/hq-macroquad-prop-9x5x3-black-glass-fiber-reinforced-nylon"
+	],
+	[
+		"HQ MacroQuad Prop 10X4.5X3 Black-Glass Fiber Reinforced Nylon",
+		"FlyFishRC",
+		"Kit",
+		"https://www.flyfish-rc.com/products/hq-macroquad-prop-10x4-5x3-black-glass-fiber-reinforced-nylon"
+	],
+	[
+		"Flash 2207 FPV Motor-Black",
+		"FlyFishRC",
+		"Motor",
+		"https://www.flyfish-rc.com/products/flash-2207-motor-black"
+	],
+	[
+		"Flash 2207 FPV Motor",
+		"FlyFishRC",
+		"Motor",
+		"https://www.flyfish-rc.com/products/flash-2207-motor"
+	],
+	[
+		"Flash 2306 FPV Motor - Black",
+		"FlyFishRC",
+		"Motor",
+		"https://www.flyfish-rc.com/products/flash-2306-5-1750kv-motor-black"
+	],
+	[
+		"Flash 2306 FPV Motor",
+		"FlyFishRC",
+		"Motor",
+		"https://www.flyfish-rc.com/products/flash-2306-5-motor"
+	],
+	[
+		"HQProp Ethix S5 Light Grey Props (Set of 4)",
+		"FlyFishRC",
+		"Propeller",
+		"https://www.flyfish-rc.com/products/hqprop-ethix-s5-light-grey-props-set-of-4"
+	],
+	[
+		"HQProp Ethix S4 Lemon Lime Props (Set of 4)",
+		"FlyFishRC",
+		"Propeller",
+		"https://www.flyfish-rc.com/products/hqprop-ethix-s4-lemon-lime-props-set-of-4"
+	],
+	[
+		"Hex Screw Driver Aluminum Alloy Hollow Tools Kit",
+		"FlyFishRC",
+		"Mechanical",
+		"https://www.flyfish-rc.com/products/hex-screw-driver-tools-kit-set"
+	],
+	[
+		"Hex Screw Driver Titanium Wrench Tools Kit",
+		"FlyFishRC",
+		"Mechanical",
+		"https://www.flyfish-rc.com/products/hex-screw-driver-titanium-wrench-tools-kit"
+	],
+	[
+		"Ethix P3.5 Polycarbonate 5.1\" Propeller (Set of 4) - RAD Berry",
+		"FlyFishRC",
+		"Propeller",
+		"https://www.flyfish-rc.com/products/ethix-p3-5-polycarbonate-5-1-propeller-set-of-4-rad-berry"
+	],
+	[
+		"HQProp R38 HeadsUp Racing 5.1x3.8x3 Propeller (Set of 4 - Yellow)",
+		"FlyFishRC",
+		"Propeller",
+		"https://www.flyfish-rc.com/products/hqprop-r38-headsup-racing-5-1x3-8x3-propeller-set-of-4-yellow"
+	],
+	[
+		"OSPREY HD LHCP Patch Antenna",
+		"FlyFishRC",
+		"Antenna",
+		"https://www.flyfish-rc.com/products/osprey-hd-patch-visor-antenna"
+	],
+	[
+		"Osprey HD 5.8G LHCP Stubby Antennas",
+		"FlyFishRC",
+		"Antenna",
+		"https://www.flyfish-rc.com/products/osprey-hd-5-8g-lhcp-stubby-antennas"
+	],
+	[
+		"Flash 2806.5 FPV Long Range Motor",
+		"FlyFishRC",
+		"Motor",
+		"https://www.flyfish-rc.com/products/flash-2806-5-fpv-long-range-motor"
+	],
+	[
+		"Flash 1404 4500KV FPV Motor",
+		"FlyFishRC",
+		"Motor",
+		"https://www.flyfish-rc.com/products/flash-1404-4500kv-fpv-motor"
+	],
+	[
+		"Osprey 5.8Ghz 60mm RP-SMA Antenna - LHCP",
+		"FlyFishRC",
+		"Antenna",
+		"https://www.flyfish-rc.com/products/osprey-5-8ghz-60mm-rp-sma-antenna-lhcp"
+	],
+	[
+		"Osprey 5.8Ghz 60mm SMA Antenna - RHCP",
+		"FlyFishRC",
+		"Antenna",
+		"https://www.flyfish-rc.com/products/osprey-5-8ghz-60mm-sma-antenna-rhcp"
+	],
+	[
+		"Osprey 5.8Ghz 150mm RP-SMA Antenna - LHCP",
+		"FlyFishRC",
+		"Antenna",
+		"https://www.flyfish-rc.com/products/osprey-5-8ghz-150mm-rp-sma-antenna-lhcp"
+	],
+	[
+		"Osprey 5.8Ghz 150mm SMA Antenna - RHCP",
+		"FlyFishRC",
+		"Antenna",
+		"https://www.flyfish-rc.com/products/osprey-5-8ghz-150mm-sma-antenna-rhcp"
+	],
+	[
+		"Osprey 5.8Ghz 90mm ipex/UFL FPV Antenna - LHCP",
+		"FlyFishRC",
+		"Antenna",
+		"https://www.flyfish-rc.com/products/osprey-5-8ghz-90mm-ipex-antenna-lhcp"
+	],
+	[
+		"FlyFishRC 20mm Lipo Battery Strap - 5Pcs",
+		"FlyFishRC",
+		"Mechanical",
+		"https://www.flyfish-rc.com/products/flyfishrc-lipo-battery-strap"
+	],
+	[
+		"Flash 2207 Replacement Motor Bell - Black",
+		"FlyFishRC",
+		"Propulsion hardware",
+		"https://www.flyfish-rc.com/products/flash-2207-motor-bell-black"
+	],
+	[
+		"Flash 2207 Replacement Motor Bell",
+		"FlyFishRC",
+		"Propulsion hardware",
+		"https://www.flyfish-rc.com/products/flash-2207-motor-bell"
+	],
+	[
+		"Flash 2306 Replacement Motor Bell - Black",
+		"FlyFishRC",
+		"Propulsion hardware",
+		"https://www.flyfish-rc.com/products/flash-2306-motor-replacement-bell-black"
+	],
+	[
+		"Flash 2306 Replacement Motor Bell",
+		"FlyFishRC",
+		"Propulsion hardware",
+		"https://www.flyfish-rc.com/products/flash-2306-motor-replacement-bell"
+	],
+	[
+		"M5 Anodized Aluminum Flange Nylon Lock Nut - 20Pcs",
+		"FlyFishRC",
+		"Mechanical",
+		"https://www.flyfish-rc.com/products/m5-anodized-aluminum-flange-nylon-lock-nut-10pcs"
+	],
+	[
+		"Osprey 5.8Ghz 140mm ipex/UFL FPV Antenna - LHCP",
+		"FlyFishRC",
+		"Antenna",
+		"https://www.flyfish-rc.com/products/osprey-5-8ghz-140mm-ipex-ufl-fpv-antenna-lhcp"
+	],
+	[
+		"Osprey 5.8Ghz 90mm MMCX Antenna - RHCP",
+		"FlyFishRC",
+		"Antenna",
+		"https://www.flyfish-rc.com/products/osprey-5-8ghz-90mm-mmcx-antenna-rhcp"
+	],
+	[
+		"DJI FPV Goggles V2",
+		"FlyFishRC",
+		"Ground equipment",
+		"https://www.flyfish-rc.com/products/dji-fpv-goggles-v2"
+	],
+	[
+		"RunCam Link Wasp Digital HD FPV Camera System",
+		"FlyFishRC",
+		"Camera",
+		"https://www.flyfish-rc.com/products/runcam-link-wasp-digital-hd-fpv-camera-system"
+	],
+	[
+		"RUNCAM Air Unit Wasp Digital HD FPV Camera System",
+		"FlyFishRC",
+		"Camera",
+		"https://www.flyfish-rc.com/products/runcam-air-unit-wasp-digital-hd-fpv-camera-system"
+	],
+	[
+		"M2 Button Head Screws Pack (20pcs)",
+		"FlyFishRC",
+		"Mechanical",
+		"https://www.flyfish-rc.com/products/m2-button-head-screws-pack-20pcs"
+	],
+	[
+		"M2.5 Button Head Screws Pack (20pcs)",
+		"FlyFishRC",
+		"Mechanical",
+		"https://www.flyfish-rc.com/products/m2-5-button-head-screws-pack-20pcs"
+	],
+	[
+		"M3 Button Head Screws Pack (20pcs)",
+		"FlyFishRC",
+		"Mechanical",
+		"https://www.flyfish-rc.com/products/m3-button-head-screws-pack-20pcs"
+	],
+	[
+		"72 Teeth Mini Ratchet Socket Prop Tool",
+		"FlyFishRC",
+		"Harness",
+		"https://www.flyfish-rc.com/products/72-teeth-ratchet-socket-prop-tool"
+	],
+	[
+		"Walksnail Avatar Digital HD FPV Goggles",
+		"FlyFishRC",
+		"Ground equipment",
+		"https://www.flyfish-rc.com/products/walksnail-avatar-digital-hd-fpv-goggles"
+	],
+	[
+		"Walksnail Avatar Digital HD VTX Micro Camera kit",
+		"FlyFishRC",
+		"Camera",
+		"https://www.flyfish-rc.com/products/walksnail-avatar-digital-hd-vtx-micro-camera-kit"
+	],
+	[
+		"Walksnail Avatar Digital HD VTX Nano Camera kit",
+		"FlyFishRC",
+		"Camera",
+		"https://www.flyfish-rc.com/products/walksnail-avatar-digital-hd-vtx-micro-camera-kit-%E7%9A%84%E5%89%AF%E6%9C%AC"
+	],
+	[
+		"Walksnail Avatar Digital HD Mini 1S VTX Nano Camera kit",
+		"FlyFishRC",
+		"Camera",
+		"https://www.flyfish-rc.com/products/walksnail-avatar-digital-hd-mini-1s-vtx-nano-camera-kit"
+	],
+	[
+		"Osprey 5.8Ghz 130mm SMA Antenna - LHCP",
+		"FlyFishRC",
+		"Antenna",
+		"https://www.flyfish-rc.com/products/osprey-5-8ghz-130mm-sma-antenna-lhcp"
+	],
+	[
+		"7-in-1 FPV Hex screwdriver Kit",
+		"FlyFishRC",
+		"Mechanical",
+		"https://www.flyfish-rc.com/products/flyfishrc-7-in-1-fpv-hex-screwdriver-kit"
+	],
+	[
+		"Volador VX5 FPV Freestyle T700 Frame Kit",
+		"FlyFishRC",
+		"Airframe",
+		"https://www.flyfish-rc.com/products/volador-vx5-fpv-freestyle-t700-frame-kit"
+	],
+	[
+		"Volador VD5 Deadcat FPV LR T700 Frame Kit",
+		"FlyFishRC",
+		"Airframe",
+		"https://www.flyfish-rc.com/products/volador-vd5-deadcat-fpv-lr-t700-frame-kit"
+	],
+	[
+		"Volador VD6 Deadcat FPV LR T700 Frame Kit",
+		"FlyFishRC",
+		"Airframe",
+		"https://www.flyfish-rc.com/products/volador-vd6-deadcat-fpv-lr-t700-frame-kit"
+	],
+	[
+		"Volador VX6 FPV Freestyle T700 Frame Kit",
+		"FlyFishRC",
+		"Airframe",
+		"https://www.flyfish-rc.com/products/volador-vx6-fpv-freestyle-t700-frame-kit"
+	],
+	[
+		"Volador Gopro 9/10/11 TPU Adjustable Mount",
+		"FlyFishRC",
+		"Mechanical",
+		"https://www.flyfish-rc.com/products/volador-gopro-9-10-11-tpu-adjustable-mount"
+	],
+	[
+		"HQProp Ethix K2 Bubble Gum 6x4x2 Propeller (set of 4)",
+		"FlyFishRC",
+		"Propeller",
+		"https://www.flyfish-rc.com/products/hqprop-ethix-k2-bubble-gum-6x4x2-propeller"
+	],
+	[
+		"HQProp D6X4.5X3 Grey for Cinewhoop (2CW+2CCW)-Poly Carbonate",
+		"FlyFishRC",
+		"Propeller",
+		"https://www.flyfish-rc.com/products/hqprop-d6x4-5x3-grey-for-cinewhoop-2cw-2ccw-poly-carbonate"
+	],
+	[
+		"HQ Durable Prop T3X2X3 (2CW+2CCW)-Poly Carbonate",
+		"FlyFishRC",
+		"Propeller",
+		"https://www.flyfish-rc.com/products/hq-durable-prop-t3x2x3-2cw-2ccw-poly-carbonate"
+	],
+	[
+		"HQProp DT2.9X2.5X4 for DJI Avata (2CW+2CCW)-Poly Carbonate",
+		"FlyFishRC",
+		"Propeller",
+		"https://www.flyfish-rc.com/products/hqprop-dt2-9x2-5x4-for-dji-avata-2cw-2ccw-poly-carbonate"
+	],
+	[
+		"DJI O3 Air Unit",
+		"FlyFishRC",
+		"Camera",
+		"https://www.flyfish-rc.com/products/dji-o3-air-unit"
+	],
+	[
+		"DJI Goggles 2",
+		"FlyFishRC",
+		"Ground equipment",
+		"https://www.flyfish-rc.com/products/dji-goggles-2"
+	],
+	[
+		"Volador VX5 Frame Replacement Arm - 2 of Pack",
+		"FlyFishRC",
+		"Mechanical",
+		"https://www.flyfish-rc.com/products/volador-vx5-frame-replacement-arm-2-of-pack"
+	],
+	[
+		"Volador VX6 Frame Replacement Arm - 2 of Pack",
+		"FlyFishRC",
+		"Mechanical",
+		"https://www.flyfish-rc.com/products/volador-vx6-frame-replacement-arm-2-of-pack"
+	],
+	[
+		"Volador VD5 Frame Replacement Arm - 2 of Pack",
+		"FlyFishRC",
+		"Mechanical",
+		"https://www.flyfish-rc.com/products/volador-vd5-frame-replacement-front-arm-2-of-pack"
+	],
+	[
+		"Volador VD6 Frame Replacement Arm - 2 of Pack",
+		"FlyFishRC",
+		"Mechanical",
+		"https://www.flyfish-rc.com/products/volador-vd6-frame-replacement-arm-2-of-pack"
+	],
+	[
+		"Volador DJI Action 2 TPU Adjustable Mount",
+		"FlyFishRC",
+		"Mechanical",
+		"https://www.flyfish-rc.com/products/volador-dji-action-2-tpu-adjustable-mount"
+	],
+	[
+		"Volador DJI Action 2 TPU 25° Mount",
+		"FlyFishRC",
+		"Mechanical",
+		"https://www.flyfish-rc.com/products/volador-dji-action-2-tpu-25-mount"
+	],
+	[
+		"DJI O3 Coaxial Camera Cable",
+		"FlyFishRC",
+		"Harness",
+		"https://www.flyfish-rc.com/products/dji-o3-coaxial-camera-cable-20cm"
+	],
+	[
+		"Volador Frame TPU Parts Set",
+		"FlyFishRC",
+		"Mechanical",
+		"https://www.flyfish-rc.com/products/volador-frame-tpu-parts-set"
+	],
+	[
+		"Flash 2406 FPV Motor",
+		"FlyFishRC",
+		"Motor",
+		"https://www.flyfish-rc.com/products/flash-2406-fpv-motor"
+	],
+	[
+		"Flash 2506 FPV Motor",
+		"FlyFishRC",
+		"Motor",
+		"https://www.flyfish-rc.com/products/flash-2506-fpv-motor"
+	],
+	[
+		"Eye Pad Silicone Protective Cover For DJI Avata Goggles 2",
+		"FlyFishRC",
+		"Ground equipment",
+		"https://www.flyfish-rc.com/products/eye-pad-silicone-protective-cover-for-dji-avata-goggles-2"
+	],
+	[
+		"FlyFishRC M10QMC-5883L GPS Module",
+		"FlyFishRC",
+		"Navigation",
+		"https://www.flyfish-rc.com/products/flyfishrc-m10qmc-5883l-gps-module"
+	],
+	[
+		"Volador II VX5 O3 FPV Freestyle T700 Frame Kit",
+		"FlyFishRC",
+		"Airframe",
+		"https://www.flyfish-rc.com/products/volador-ii-vx5-o3-fpv-freestyle-t700-frame-kit"
+	],
+	[
+		"Volador II VD5 O3 Deadcat FPV T700 Frame Kit",
+		"FlyFishRC",
+		"Airframe",
+		"https://www.flyfish-rc.com/products/volador%E2%85%B1vd5-o3-deadcat-fpv-t700-frame-kit"
+	],
+	[
+		"Volador II VX6 O3 FPV Freestyle T700 Frame Kit",
+		"FlyFishRC",
+		"Airframe",
+		"https://www.flyfish-rc.com/products/volador-ii-vx6-o3-fpv-freestyle-t700-frame-kit"
+	],
+	[
+		"Volador II VD6 O3 Deadcat FPV T700 Frame Kit",
+		"FlyFishRC",
+		"Airframe",
+		"https://www.flyfish-rc.com/products/volador%E2%85%B1vd6-o3-deadcat-fpv-t700-frame-kit"
+	],
+	[
+		"Volador II 5-6inch Frame TPU Part Set",
+		"FlyFishRC",
+		"Mechanical",
+		"https://www.flyfish-rc.com/products/volador-ii-5-6inch-frame-tpu-part-set"
+	],
+	[
+		"FlyFishRC Motor Wire Protection Tube 10mm -20Pcs",
+		"FlyFishRC",
+		"Harness",
+		"https://www.flyfish-rc.com/products/flyfishrc-motor-wire-protection-tube-10mm-20pcs"
+	],
+	[
+		"M3 Aluminum Alloy Colorful Countersunk Washer - 20PCS",
+		"FlyFishRC",
+		"Mechanical",
+		"https://www.flyfish-rc.com/products/m3-aluminum-alloy-colorful-countersunk-washer"
+	],
+	[
+		"Volador II VD5 Frame Replacement Arm - 2 of Pack",
+		"FlyFishRC",
+		"Mechanical",
+		"https://www.flyfish-rc.com/products/volador-ii-vd5-frame-replacement-arm-2-of-pack"
+	],
+	[
+		"Volador II VD6 Frame Replacement Arm - 2 of Pack",
+		"FlyFishRC",
+		"Mechanical",
+		"https://www.flyfish-rc.com/products/volador-ii-vd6-frame-replacement-arm-2-of-pack"
+	],
+	[
+		"Volador II VX5 Frame Replacement Arm - 2 of Pack",
+		"FlyFishRC",
+		"Mechanical",
+		"https://www.flyfish-rc.com/products/volador-ii-vx5-frame-replacement-arm-2-of-pack"
+	],
+	[
+		"CNC Aluminum Camera Side Plate For Volador V2 5-6inch O3 frame",
+		"FlyFishRC",
+		"Mechanical",
+		"https://www.flyfish-rc.com/products/cnc-aluminum-camera-side-plate"
+	],
+	[
+		"Volador II VX6 Frame Replacement Arm - 2 of Pack",
+		"FlyFishRC",
+		"Mechanical",
+		"https://www.flyfish-rc.com/products/volador-ii-vx6-frame-replacement-arm-2-of-pack"
+	],
+	[
+		"FlyFishRC Dual-Band 5.8Ghz/2.4Ghz UFL Antenna For DJI O3",
+		"FlyFishRC",
+		"Antenna",
+		"https://www.flyfish-rc.com/products/flyfishrc-5-8ghz-2-4ghz-dual-band-ufl-antenna-for-dji-o3"
+	],
+	[
+		"Osprey 5.8Ghz 40mm ipex/UFL RHCP Stubby Antenna",
+		"FlyFishRC",
+		"Antenna",
+		"https://www.flyfish-rc.com/products/osprey-5-8ghz-40mm-ipex-ufl-rhcp-stubby-antenna"
+	],
+	[
+		"Osprey 5.8Ghz 40mm ipex/UFL LHCP Stubby Antenna",
+		"FlyFishRC",
+		"Antenna",
+		"https://www.flyfish-rc.com/products/osprey-5-8ghz-40mm-ipex-ufl-lhcp-stubby-antenna"
+	],
+	[
+		"Volador II 5-6 inch O3 Stubby Antenna Mount",
+		"FlyFishRC",
+		"Mechanical",
+		"https://www.flyfish-rc.com/products/volador-ii-5-6-inch-o3-stubby-antenna-mount"
+	],
+	[
+		"Volador II 5-6inch Osprey Stubby Antenna Mount",
+		"FlyFishRC",
+		"Mechanical",
+		"https://www.flyfish-rc.com/products/volador-ii-5-6inch-osprey-stubby-antenna-mount"
+	],
+	[
+		"Volador VX3/VX3.5 Stubby Antenna Mount",
+		"FlyFishRC",
+		"Mechanical",
+		"https://www.flyfish-rc.com/products/volador-vx3-vx3-5-stubby-antenna-mount"
+	],
+	[
+		"DJI Goggles Integra",
+		"FlyFishRC",
+		"Ground equipment",
+		"https://www.flyfish-rc.com/products/dji-goggles-integra"
+	],
+	[
+		"Volador VX3 VX3.5 O3 Freestyle Frame Kit",
+		"FlyFishRC",
+		"Airframe",
+		"https://www.flyfish-rc.com/products/volador-vx3-3inch-vx3-5-3-5inch-o3-freestyle-frame-kit"
+	],
+	[
+		"Spare Arms For Volador VX3/VX3.5 Frame - 2 of Pack",
+		"FlyFishRC",
+		"Airframe",
+		"https://www.flyfish-rc.com/products/spare-arms-for-volador-vx3-vx3-5-frame-2-of-pack"
+	],
+	[
+		"Replacement Motor Bell For Flash 2506",
+		"FlyFishRC",
+		"Propulsion hardware",
+		"https://www.flyfish-rc.com/products/replacement-motor-bell-for-flash-2506"
+	],
+	[
+		"Replacement Motor Bell For Flash 2406",
+		"FlyFishRC",
+		"Propulsion hardware",
+		"https://www.flyfish-rc.com/products/replacement-motor-bell-for-flash-2406"
+	],
+	[
+		"Flash 1303.5 5500kv FPV Motor",
+		"FlyFishRC",
+		"Motor",
+		"https://www.flyfish-rc.com/products/flash-1303-5-5500kv-fpv-motor"
+	],
+	[
+		"Flash 2806.5 FPV Long Range Motor -Black",
+		"FlyFishRC",
+		"Motor",
+		"https://www.flyfish-rc.com/products/flash-2806-5-fpv-long-range-motor-1"
+	],
+	[
+		"FlyFishRC M10 Mini GPS Module",
+		"FlyFishRC",
+		"Navigation",
+		"https://www.flyfish-rc.com/products/flyfishrc-m10-mini-gps-module"
+	],
+	[
+		"Flash 1804 2450KV 3500KV Freestyle Motor",
+		"FlyFishRC",
+		"Motor",
+		"https://www.flyfish-rc.com/products/flash-1804-2450kv-3500kv-freestyle-motor"
+	],
+	[
+		"Flash 2004 1800KV 2900KV FPV Motor",
+		"FlyFishRC",
+		"Motor",
+		"https://www.flyfish-rc.com/products/flash-2004-1800kv-2900kv-fpv-motor"
+	],
+	[
+		"Flash 2812 900KV Cinelifter Motor",
+		"FlyFishRC",
+		"Motor",
+		"https://www.flyfish-rc.com/products/flash-2812-900kv-cinelifter-motor"
+	],
+	[
+		"Sword 2207 6S FPV Motor",
+		"FlyFishRC",
+		"Motor",
+		"https://www.flyfish-rc.com/products/sword-2207-6s-fpv-motor"
+	],
+	[
+		"Osprey FLIP G2 Dual band Antenna For DJI Goggles 2",
+		"FlyFishRC",
+		"Ground equipment",
+		"https://www.flyfish-rc.com/products/osprey-flip-g2-dual-band-antenna-for-dji-goggles-2"
+	],
+	[
+		"Osprey 5.8Ghz 140mm ipex/UFL FPV Antenna - RHCP",
+		"FlyFishRC",
+		"Antenna",
+		"https://www.flyfish-rc.com/products/osprey-5-8ghz-140mm-ipex-ufl-fpv-antenna-rhcp"
+	],
+	[
+		"FIFTY5 O3 Freestyle FPV Frame Kit",
+		"FlyFishRC",
+		"Airframe",
+		"https://www.flyfish-rc.com/products/fifty-5-freestyle-fpv-frame-kit"
+	],
+	[
+		"Tony 5 Sub250 FPV Freestyle Frame",
+		"FlyFishRC",
+		"Airframe",
+		"https://www.flyfish-rc.com/products/tony-5-sub250-fpv-freestyle-frame"
+	],
+	[
+		"Atlas 4 LR FPV Frame",
+		"FlyFishRC",
+		"Airframe",
+		"https://www.flyfish-rc.com/products/atlas-4-lr-fpv-frame"
+	],
+	[
+		"HQProp T4X2.5 Grey (2CW+2CCW)-Poly Carbonate",
+		"FlyFishRC",
+		"Propeller",
+		"https://www.flyfish-rc.com/products/hqprop-t4x2-5grey-2cw-2ccw-poly-carbonate"
+	],
+	[
+		"HQ MacroQuad Prop 8X4.5X3R(CW) Black-Glass Fiber Reinforced Nylon",
+		"FlyFishRC",
+		"Kit",
+		"https://www.flyfish-rc.com/products/hq-macroquad-prop-8x4-5x3rcw-black-glass-fiber-reinforced-nylon"
+	],
+	[
+		"HQ MacroQuad Prop 8X4.5X3(CCW) Black-Glass Fiber Reinforced Nylon",
+		"FlyFishRC",
+		"Kit",
+		"https://www.flyfish-rc.com/products/hq-macroquad-prop-8x4-5x3ccw-black-glass-fiber-reinforced-nylon"
+	],
+	[
+		"HQProp 4X3X3V2 (2CW+2CCW)-Poly Carbonate",
+		"FlyFishRC",
+		"Propeller",
+		"https://www.flyfish-rc.com/products/hqprop-4x3x3v2-2cw-2ccw-poly-carbonate"
+	],
+	[
+		"HQProp T4X2X3 Grey (2CW+2CCW)-Poly Carbonate",
+		"FlyFishRC",
+		"Propeller",
+		"https://www.flyfish-rc.com/products/hqprop-t4x2x3-grey-2cw-2ccw-poly-carbonate"
+	],
+	[
+		"HQProp T3.5X2X3 Grey (2CW+2CCW)-Poly Carbonate",
+		"FlyFishRC",
+		"Propeller",
+		"https://www.flyfish-rc.com/products/hqprop-t3-5x2x3grey-2cw-2ccw-poly-carbonate"
+	],
+	[
+		"HQ Durable Prop T3X1.5X3 Grey (2CW+2CCW)-Poly Carbonate",
+		"FlyFishRC",
+		"Propeller",
+		"https://www.flyfish-rc.com/products/hq-durable-prop-t3x1-5x3-grey-2cw-2ccw-poly-carbonate"
+	],
+	[
+		"HQProp 5135 (R35) (2CW+2CCW)-Poly Carbonate",
+		"FlyFishRC",
+		"Propeller",
+		"https://www.flyfish-rc.com/products/hqprop-5135-r35-2cw-2ccw-poly-carbonate"
+	],
+	[
+		"HQProp T5X3 Grey (2CW+2CCW)-Poly Carbonate",
+		"FlyFishRC",
+		"Propeller",
+		"https://www.flyfish-rc.com/products/hqprop-t5x3-grey-2cw-2ccw-poly-carbonate"
+	],
+	[
+		"HQProp 5.5X3.5X3 V2 Grey (2CW+2CCW)-Poly Carbonate",
+		"FlyFishRC",
+		"Propeller",
+		"https://www.flyfish-rc.com/products/hqprop-5-5x3-5x3-v2-grey-2cw-2ccw-poly-carbonate"
+	],
+	[
+		"HQProp 5136 (R36) (2CW+2CCW)-Poly Carbonate",
+		"FlyFishRC",
+		"Propeller",
+		"https://www.flyfish-rc.com/products/hqprop-5136-r36-2cw-2ccw-poly-carbonate"
+	],
+	[
+		"HQ MacroQuad Prop 8X4X3R(CW) Black-Glass Fiber Nylon",
+		"FlyFishRC",
+		"Kit",
+		"https://www.flyfish-rc.com/products/hq-macroquad-prop-8x4x3rcw-black-glass-fiber-nylon"
+	],
+	[
+		"HQ MacroQuad Prop 8X4X3(CCW) Black-Glass Fiber Nylon",
+		"FlyFishRC",
+		"Kit",
+		"https://www.flyfish-rc.com/products/hq-macroquad-prop-8x4x3ccw-black-glass-fiber-nylon"
+	],
+	[
+		"HQProp DT76MMX3 V2 for Cinewhoop Grey (2CW+2CCW)-Poly Carbonate",
+		"FlyFishRC",
+		"Propeller",
+		"https://www.flyfish-rc.com/products/hqprop-dt76mmx3-v2-for-cinewhoop-grey-2cw-2ccw-poly-carbonate"
+	],
+	[
+		"FlyFishRC 15mm 20mm Lipo Battery Strap - 5PCS",
+		"FlyFishRC",
+		"Mechanical",
+		"https://www.flyfish-rc.com/products/flyfishrc-15mm-20mm-lipo-battery-strap-5pcs"
+	],
+	[
+		"DJI O4 Air Unit",
+		"FlyFishRC",
+		"Camera",
+		"https://www.flyfish-rc.com/products/dji-o4-air-unit"
+	],
+	[
+		"DJI O4 Air Unit Pro",
+		"FlyFishRC",
+		"Camera",
+		"https://www.flyfish-rc.com/products/dji-o4-air-unit-pro"
+	],
+	[
+		"Volador VX3 VX3.5 O4 Pro Freestyle Frame Kit",
+		"FlyFishRC",
+		"Airframe",
+		"https://www.flyfish-rc.com/products/volador-vx3-vx3-5-o4-pro-freestyle-frame-kit"
+	],
+	[
+		"Volador II VX5 O4 Pro FPV Freestyle T700 Frame Kit",
+		"FlyFishRC",
+		"Airframe",
+		"https://www.flyfish-rc.com/products/volador-ii-vx5-o4-pro-fpv-freestyle-t700-frame-kit"
+	],
+	[
+		"Volador II VD5 O4 Pro Deadcat FPV T700 Frame Kit",
+		"FlyFishRC",
+		"Airframe",
+		"https://www.flyfish-rc.com/products/volador-ii-vd5-o4-pro-deadcat-fpv-t700-frame-kit"
+	],
+	[
+		"Volador II VX6 O4 Pro FPV Freestyle T700 Frame Kit",
+		"FlyFishRC",
+		"Airframe",
+		"https://www.flyfish-rc.com/products/volador-ii-vx6-o4-pro-fpv-freestyle-t700-frame-kit"
+	],
+	[
+		"Volador II VD6 O4 Pro Deadcat FPV T700 Frame Kit",
+		"FlyFishRC",
+		"Airframe",
+		"https://www.flyfish-rc.com/products/volador-ii-vd6-o4-pro-deadcat-fpv-t700-frame-kit"
+	],
+	[
+		"FIFTY5 O4 Pro Freestyle FPV Frame Kit",
+		"FlyFishRC",
+		"Airframe",
+		"https://www.flyfish-rc.com/products/fifty5-o4-pro-freestyle-fpv-frame-kit"
+	],
+	[
+		"Volador II 5-6inch Frame O4 Pro TPU Part Set",
+		"FlyFishRC",
+		"Mechanical",
+		"https://www.flyfish-rc.com/products/volador-ii-5-6inch-frame-o4-pro-tpu-part-set"
+	],
+	[
+		"Volador VX3/VX3.5 Frame O4 Pro TPU Part Set",
+		"FlyFishRC",
+		"Mechanical",
+		"https://www.flyfish-rc.com/products/volador-vx3-vx3-5-frame-o4-pro-tpu-part-set"
+	],
+	[
+		"CNC Aluminum Camera Side Plate For Volador V2 5-6inch O4 Pro Frame",
+		"FlyFishRC",
+		"Mechanical",
+		"https://www.flyfish-rc.com/products/cnc-aluminum-camera-side-plate-for-volador-v2-5-6inch-o4-pro-frame"
+	],
+	[
+		"CNC Camera Plate For Volador VX3/VX3.5 O4 Pro Frame",
+		"FlyFishRC",
+		"Mechanical",
+		"https://www.flyfish-rc.com/products/cnc-aluminum-camera-side-plate-for-volador-vx3-vx3-5-o4-pro-frame"
+	],
+	[
+		"DJI O4 Pro Coaxial Camera Cable",
+		"FlyFishRC",
+		"Harness",
+		"https://www.flyfish-rc.com/products/dji-o4-pro-coaxial-camera-cable"
+	],
+	[
+		"Atlas 4 O4 Pro LR FPV Frame",
+		"FlyFishRC",
+		"Airframe",
+		"https://www.flyfish-rc.com/products/atlas-4-o4-pro-lr-fpv-frame"
+	],
+	[
+		"Tony 5 O4 Pro Sub250 FPV Freestyle Frame",
+		"FlyFishRC",
+		"Airframe",
+		"https://www.flyfish-rc.com/products/tony-5-o4-pro-sub250-fpv-freestyle-frame"
+	],
+	[
+		"Volador VD4 O4 Pro Deadcat FPV T700 Frame Kit",
+		"FlyFishRC",
+		"Airframe",
+		"https://www.flyfish-rc.com/products/volador-vd4-o4-pro-deadcat-fpv-t700-frame-kit"
+	],
+	[
+		"FlyFishRC M10-IST8310 GPS Module",
+		"FlyFishRC",
+		"Navigation",
+		"https://www.flyfish-rc.com/products/flyfishrc-m10-ist8310-gps-module"
+	],
+	[
+		"Hunter 5 FPV Racing T700 Frame Kit",
+		"FlyFishRC",
+		"Airframe",
+		"https://www.flyfish-rc.com/products/hunter-5-fpv-racing-t700-frame-kit"
+	],
+	[
+		"RadioMaster Sbus Wireless Trainer Modules",
+		"RadioMaster",
+		"Receiver",
+		"https://radiomasterrc.com/products/radiomaster-sbus-wireless-trainer-modules"
+	],
+	[
+		"ERS-GPS – Precision GPS Sensor for compatible ExpressLRS PWM receivers",
+		"RadioMaster",
+		"Receiver",
+		"https://radiomasterrc.com/products/ers-gps-precision-gps-sensor-for-compatible-expresslrs-pwm-receivers"
+	],
+	[
+		"RadioMaster Ultra Battery Strap (2pcs)",
+		"RadioMaster",
+		"Mechanical",
+		"https://radiomasterrc.com/products/radiomaster-ultra-battery-strap"
+	],
+	[
+		"GX01 CNC Aluminum 3D Digital Hall Sensor Gimbal for GX12",
+		"RadioMaster",
+		"Radio spares",
+		"https://radiomasterrc.com/products/gx01-digital-gimbal-replacement-for-gx12"
+	],
+	[
+		"GX12 Radio Antenna",
+		"RadioMaster",
+		"Antenna",
+		"https://radiomasterrc.com/products/gx12-radio-antenna"
+	],
+	[
+		"GX12 Radio Module Bay Pins",
+		"RadioMaster",
+		"Telemetry",
+		"https://radiomasterrc.com/products/gx12-radio-module-bay-pins"
+	],
+	[
+		"IPEX1 2.4GHz / Sub-G 900MHz Dual-Band T Antenna",
+		"RadioMaster",
+		"Antenna",
+		"https://radiomasterrc.com/products/ipex1-2-4ghz-sub-g-900mhz-dual-band-t-antenna"
+	],
+	[
+		"XR1 Nano Multi-Frequency ExpressLRS Receiver",
+		"RadioMaster",
+		"Receiver",
+		"https://radiomasterrc.com/products/xr1-nano-multi-frequency-expresslrs-receiver"
+	],
+	[
+		"XR2 Nano 2.4GHz ExpressLRS Receiver",
+		"RadioMaster",
+		"Receiver",
+		"https://radiomasterrc.com/products/xr2-nano-2-4ghz-expresslrs-receiver"
+	],
+	[
+		"XR3 Nano Multi-Frequency Antenna Diversity ExpressLRS Receiver",
+		"RadioMaster",
+		"Antenna",
+		"https://radiomasterrc.com/products/xr3-nano-multi-frequency-antenna-diversity-expresslrs-receiver"
+	],
+	[
+		"XR4 Gemini Xrossband Dual-Band ExpressLRS Receiver",
+		"RadioMaster",
+		"Receiver",
+		"https://radiomasterrc.com/products/xr4-gemini-xrossband-dual-band-expresslrs-receiver"
+	],
+	[
+		"GX12 Dual-Band Gemini-X Radio Controller (M2)",
+		"RadioMaster",
+		"Ground equipment",
+		"https://radiomasterrc.com/products/gx12-dual-band-gemini-x-radio-controller"
+	],
+	[
+		"Dual Band 2.4GHz / SUB-G 900MHz Antenna",
+		"RadioMaster",
+		"Antenna",
+		"https://radiomasterrc.com/products/dual-band-2-4ghz-sub-g-900mhz-antenna"
+	],
+	[
+		"DBR4 Dual Band Xross Gemini ExpressLRS Receiver",
+		"RadioMaster",
+		"Receiver",
+		"https://radiomasterrc.com/products/dbr4-dual-band-xross-gemini-expresslrs-receiver"
+	],
+	[
+		"TX16S & TX16S MKII Gimbal and Switch Protector",
+		"RadioMaster",
+		"Radio spares",
+		"https://radiomasterrc.com/products/tx16s-mkii-protective-gimbal-cover"
+	],
+	[
+		"RP4TD-M ExpressLRS 2.4GHz Mini True Diversity Receiver",
+		"RadioMaster",
+		"Receiver",
+		"https://radiomasterrc.com/products/rp4td-m-expresslrs-2-4ghz-mini-true-diversity-receiver"
+	],
+	[
+		"AG01 NANO CNC Hall Gimbals for Pocket Radio",
+		"RadioMaster",
+		"Radio spares",
+		"https://radiomasterrc.com/products/ag01-nano-cnc-hall-gimbals-for-pocket-radio"
+	],
+	[
+		"Pocket Crush Radio Controller (M2)",
+		"RadioMaster",
+		"Ground equipment",
+		"https://radiomasterrc.com/products/pocket-crush-radio-controller"
+	],
+	[
+		"Boxer Crush Radio Controller (M2)",
+		"RadioMaster",
+		"Ground equipment",
+		"https://radiomasterrc.com/products/boxer-crush-radio-controller"
+	],
+	[
+		"RP3-H ExpressLRS 2.4GHz Nano Receiver",
+		"RadioMaster",
+		"Receiver",
+		"https://radiomasterrc.com/products/rp3-h-expresslrs-2-4ghz-nano-receiver"
+	],
+	[
+		"GR-01 ExpressLRS 2.4GHz Receiver for DJI RS Camera Gimbals",
+		"RadioMaster",
+		"Receiver",
+		"https://radiomasterrc.com/products/gr-01-expresslrs-2-4ghz-receiver-for-dji-rs-camera-gimbals"
+	],
+	[
+		"90 Degree Rotating Antenna for MT12 Surface Radio",
+		"RadioMaster",
+		"Antenna",
+		"https://radiomasterrc.com/products/90-degree-rotating-antenna-for-mt12-surface-radio"
+	],
+	[
+		"Pocket Gimbal Sticks",
+		"RadioMaster",
+		"Radio spares",
+		"https://radiomasterrc.com/products/pocket-gimbal-sticks"
+	],
+	[
+		"MT12 Surface Radio USB-C Charging Module",
+		"RadioMaster",
+		"Charger",
+		"https://radiomasterrc.com/products/mt12-usb-c-charging-module"
+	],
+	[
+		"Expansion Modules for MT12 Surface Radio",
+		"RadioMaster",
+		"Interface",
+		"https://radiomasterrc.com/products/expansion-modules-for-mt12-surface-radio"
+	],
+	[
+		"Nano Module Adapter for MT12 Surface Radio",
+		"RadioMaster",
+		"Harness",
+		"https://radiomasterrc.com/products/nano-module-adapter-for-mt12-surface-radio"
+	],
+	[
+		"UFL 915/868MHz T & Y Antenna for BR Series Receivers",
+		"RadioMaster",
+		"Antenna",
+		"https://radiomasterrc.com/products/ufl-915mhz-t-y-antenna-for-br-series-receivers"
+	],
+	[
+		"Bandit 915/868MHz T Antenna",
+		"RadioMaster",
+		"Antenna",
+		"https://radiomasterrc.com/products/bandit-t-antenna"
+	],
+	[
+		"Bandit 915/868MHz Moxon Antenna",
+		"RadioMaster",
+		"Antenna",
+		"https://radiomasterrc.com/products/bandit-moxon-antenna"
+	],
+	[
+		"Bandit BR3 ExpressLRS 915MHz Receiver",
+		"RadioMaster",
+		"Receiver",
+		"https://radiomasterrc.com/products/bandit-br3-expresslrs-receiver"
+	],
+	[
+		"Bandit BR1 ExpressLRS 915MHz Receiver",
+		"RadioMaster",
+		"Receiver",
+		"https://radiomasterrc.com/products/bandit-br1-expresslrs-receiver"
+	],
+	[
+		"RP4TD ExpressLRS 2.4GHz True Diversity Receiver",
+		"RadioMaster",
+		"Receiver",
+		"https://radiomasterrc.com/products/rp4td-expresslrs-2-4ghz-diversity-receiver"
+	],
+	[
+		"ER5C-i 2.4GHz ELRS PWM Receiver",
+		"RadioMaster",
+		"Receiver",
+		"https://radiomasterrc.com/products/er5c-i-2-4ghz-elrs-pwm-receiver"
+	],
+	[
+		"ER5C V2 2.4GHz ELRS PWM Receiver",
+		"RadioMaster",
+		"Receiver",
+		"https://radiomasterrc.com/products/er5c-v2-2-4ghz-elrs-pwm-receiver"
+	],
+	[
+		"ER5A V2 2.4GHz ELRS PWM Receiver",
+		"RadioMaster",
+		"Receiver",
+		"https://radiomasterrc.com/products/er5a-v2-2-4ghz-elrs-pwm-receiver"
+	],
+	[
+		"R85C Receiver",
+		"RadioMaster",
+		"Receiver",
+		"https://radiomasterrc.com/products/r85c-receiver"
+	],
+	[
+		"ER3C-i 2.4GHz ELRS PWM Receiver",
+		"RadioMaster",
+		"Receiver",
+		"https://radiomasterrc.com/products/er3c-i-2-4ghz-elrs-pwm-receiver"
+	],
+	[
+		"MT12 Surface Radio Controller",
+		"RadioMaster",
+		"Ground equipment",
+		"https://radiomasterrc.com/products/mt12-surface-radio-controller"
+	],
+	[
+		"Sticky360 SLIM Gimbal Stick Ends for AG01 & AG01-V",
+		"RadioMaster",
+		"Radio spares",
+		"https://radiomasterrc.com/products/sticky-360-slim-gimbal-stick-ends"
+	],
+	[
+		"AG01-V CNC Metal Gimbal Set",
+		"RadioMaster",
+		"Radio spares",
+		"https://radiomasterrc.com/products/ag01-v-cnc-metal-gimbals"
+	],
+	[
+		"Boxer Max Radio Controller (M2)",
+		"RadioMaster",
+		"Ground equipment",
+		"https://radiomasterrc.com/products/boxer-max-radio-controller-m2"
+	],
+	[
+		"Pocket Gimbal Stick Extender set",
+		"RadioMaster",
+		"Radio spares",
+		"https://radiomasterrc.com/products/pocket-gimbal-stick-extender-set"
+	],
+	[
+		"X5 Replacement Gimbals for Pocket and AX12",
+		"RadioMaster",
+		"Radio spares",
+		"https://radiomasterrc.com/products/x5-replacement-gimbals-for-pocket"
+	],
+	[
+		"Pocket Replacement Antenna Assembly",
+		"RadioMaster",
+		"Antenna",
+		"https://radiomasterrc.com/products/pocket-replacement-antenna-assembly"
+	],
+	[
+		"Gimbal CNC Spacers for Boxer & TX16S MKII",
+		"RadioMaster",
+		"Radio spares",
+		"https://radiomasterrc.com/products/boxer-tx16s-gimbal-cnc-spacers"
+	],
+	[
+		"Pocket Radio Controller (M2)",
+		"RadioMaster",
+		"Ground equipment",
+		"https://radiomasterrc.com/products/pocket-radio-controller-m2"
+	],
+	[
+		"ER8G & ER8GV 2.4GHz ELRS PWM Receiver",
+		"RadioMaster",
+		"Receiver",
+		"https://radiomasterrc.com/products/er8g-er8gv-2-4ghz-elrs-pwm-receiver"
+	],
+	[
+		"ER6G & ER6GV 2.4GHz ELRS PWM Receiver",
+		"RadioMaster",
+		"Receiver",
+		"https://radiomasterrc.com/products/er6g-er6gv-2-4ghz-elrs-pwm-receiver"
+	],
+	[
+		"ER8 2.4GHz ELRS PWM Receiver",
+		"RadioMaster",
+		"Receiver",
+		"https://radiomasterrc.com/products/er8-2-4ghz-elrs-pwm-receiver"
+	],
+	[
+		"ER6 2.4GHz ELRS PWM Receiver",
+		"RadioMaster",
+		"Receiver",
+		"https://radiomasterrc.com/products/er6-2-4ghz-elrs-pwm-receiver"
+	],
+	[
+		"ER4 2.4GHz ELRS PWM Receiver",
+		"RadioMaster",
+		"Receiver",
+		"https://radiomasterrc.com/products/er4-2-4ghz-elrs-pwm-receiver"
+	],
+	[
+		"AG01 MINI CNC Hall Gimbals Set New Colors",
+		"RadioMaster",
+		"Radio spares",
+		"https://radiomasterrc.com/products/ag01-mini-cnc-hall-gimbal-sets-new-colors"
+	],
+	[
+		"AG01 CNC Hall Gimbal (HOLLOW SHAFT Version）",
+		"RadioMaster",
+		"Radio spares",
+		"https://radiomasterrc.com/products/ag01-cnc-hall-gimbal-hollowshaft-set"
+	],
+	[
+		"Boxer Antenna Plug",
+		"RadioMaster",
+		"Harness",
+		"https://radiomasterrc.com/products/boxer-antenna-plug"
+	],
+	[
+		"Boxer Replacement T Antenna",
+		"RadioMaster",
+		"Antenna",
+		"https://radiomasterrc.com/products/boxer-replacement-t-antenna"
+	],
+	[
+		"Boxer SMA Antenna Extension Cable Assembly",
+		"RadioMaster",
+		"Harness",
+		"https://radiomasterrc.com/products/boxer-sma-antenna-extension-cable-assembly"
+	],
+	[
+		"TX16S Mark II Radio Controller Silver & Gold (ELRS, M2)",
+		"RadioMaster",
+		"Ground equipment",
+		"https://radiomasterrc.com/products/tx16s-mark-ii-max-radio-controller-silver-gold-m2"
+	],
+	[
+		"2S 7.4V 6200mAh Lipo Battery",
+		"RadioMaster",
+		"Battery",
+		"https://radiomasterrc.com/products/2s-7-4v-6200mah-lipo-battery"
+	],
+	[
+		"Boxer Radio Controller (M2)",
+		"RadioMaster",
+		"Ground equipment",
+		"https://radiomasterrc.com/products/boxer-radio-controller-m2"
+	],
+	[
+		"Zorro Module Pin Spacers",
+		"RadioMaster",
+		"Mechanical",
+		"https://radiomasterrc.com/products/zorro-module-pin-spacers"
+	],
+	[
+		"Screw Set for AG01 & AG01 MINI Gimbals",
+		"RadioMaster",
+		"Radio spares",
+		"https://radiomasterrc.com/products/screw-set-for-ag01-ag01-mini-gimbals"
+	],
+	[
+		"Ranger Nano 2.4GHZ ELRS Module",
+		"RadioMaster",
+		"Sensor",
+		"https://radiomasterrc.com/products/ranger-nano-2-4ghz-elrs-module"
+	],
+	[
+		"Ranger Micro 2.4GHZ ELRS Module",
+		"RadioMaster",
+		"Sensor",
+		"https://radiomasterrc.com/products/ranger-micro-2-4ghz-elrs-module"
+	],
+	[
+		"RP3 V2 ExpressLRS 2.4ghz Nano Receiver",
+		"RadioMaster",
+		"Receiver",
+		"https://radiomasterrc.com/products/rp3-expresslrs-2-4ghz-nano-receiver"
+	],
+	[
+		"Ranger 2.4GHz ELRS Module",
+		"RadioMaster",
+		"Sensor",
+		"https://radiomasterrc.com/products/ranger-2-4ghz-elrs-module"
+	],
+	[
+		"2.4GHz Moxon Directional Antenna",
+		"RadioMaster",
+		"Antenna",
+		"https://radiomasterrc.com/products/2-4ghz-moxon-directional-antenna"
+	],
+	[
+		"2.4GHz T Antenna",
+		"RadioMaster",
+		"Antenna",
+		"https://radiomasterrc.com/products/2-4ghz-t-antenna"
+	],
+	[
+		"TX16S MKII ELRS Module",
+		"RadioMaster",
+		"Ground equipment",
+		"https://radiomasterrc.com/products/tx16s-mkii-elrs-module"
+	],
+	[
+		"TX12 MKII Antenna RPSMA",
+		"RadioMaster",
+		"Antenna",
+		"https://radiomasterrc.com/products/tx12-mkii-antenna-rpsma"
+	],
+	[
+		"TX12 MKII Hall Gimbal",
+		"RadioMaster",
+		"Radio spares",
+		"https://radiomasterrc.com/products/tx12-mkii-hall-gimbal"
+	],
+	[
+		"ER5C 2.4GHz 5Ch ELRS PWM Receiver",
+		"RadioMaster",
+		"Receiver",
+		"https://radiomasterrc.com/products/er5c-elrs-pwm-receiver"
+	],
+	[
+		"ER5A 2.4GHz 5Ch ELRS PWM Receiver",
+		"RadioMaster",
+		"Receiver",
+		"https://radiomasterrc.com/products/er5a-elrs-pwm-receiver"
+	],
+	[
+		"AG01 CNC Hall Gimbal Sets New Colors",
+		"RadioMaster",
+		"Radio spares",
+		"https://radiomasterrc.com/products/ag01-cnc-hall-gimbal-sets-new-colors"
+	],
+	[
+		"UFL 2.4Ghz T Antenna 65mm/95mm for ELRS Receivers",
+		"RadioMaster",
+		"Antenna",
+		"https://radiomasterrc.com/products/ufl-2-4ghz-t-antenna-65mm-95mm-for-elrs-receivers"
+	],
+	[
+		"RP2 V2 ExpressLRS 2.4ghz Nano Receiver",
+		"RadioMaster",
+		"Receiver",
+		"https://radiomasterrc.com/products/rp2-expresslrs-2-4ghz-nano-receiver"
+	],
+	[
+		"RP1 V2 ExpressLRS 2.4ghz Nano Receiver",
+		"RadioMaster",
+		"Receiver",
+		"https://radiomasterrc.com/products/rp1-expresslrs-2-4ghz-nano-receiver"
+	],
+	[
+		"TX12 Mark II Radio Controller (M2)",
+		"RadioMaster",
+		"Ground equipment",
+		"https://radiomasterrc.com/products/tx12-mark-ii-radio-controller"
+	],
+	[
+		"Zorro External Antenna Upgrade Kit",
+		"RadioMaster",
+		"Antenna",
+		"https://radiomasterrc.com/products/zorro-external-antenna-upgrade-kit"
+	],
+	[
+		"RF Module Plastic Mounts for TX16S MKII",
+		"RadioMaster",
+		"Mechanical",
+		"https://radiomasterrc.com/products/rf-module-plastic-mounts-for-tx16s-mark-ii"
+	],
+	[
+		"Zorro Antenna Socket Cover",
+		"RadioMaster",
+		"Mechanical",
+		"https://radiomasterrc.com/products/zorro-antenna-socket-cover"
+	],
+	[
+		"Zorro CNC Gimbal Rings",
+		"RadioMaster",
+		"Radio spares",
+		"https://radiomasterrc.com/products/zorro-cnc-gimbal-rings"
+	],
+	[
+		"Zorro Replacement Antenna",
+		"RadioMaster",
+		"Antenna",
+		"https://radiomasterrc.com/products/zorro-replacement-antenna"
+	],
+	[
+		"Zorro Hall Gimbal",
+		"RadioMaster",
+		"Radio spares",
+		"https://radiomasterrc.com/products/zorro-hall-gimbal"
+	],
+	[
+		"Zorro Antenna Mount",
+		"RadioMaster",
+		"Mechanical",
+		"https://radiomasterrc.com/products/zorro-antenna-mount"
+	],
+	[
+		"ELRS Module for Zorro & TX12 Mark II & Pocket",
+		"RadioMaster",
+		"Ground equipment",
+		"https://radiomasterrc.com/products/elrs-module-for-zorro-and-tx12-mark-ii"
+	],
+	[
+		"Sticky360 Mini Gimbal Stick Ends for Zorro & TX12",
+		"RadioMaster",
+		"Radio spares",
+		"https://radiomasterrc.com/products/sticky360-mini-gimbal-stick-ends-for-zorro-tx12"
+	],
+	[
+		"Sticky360 Gimbal Stick Ends for TX16S",
+		"RadioMaster",
+		"Radio spares",
+		"https://radiomasterrc.com/products/sticky360-gimbal-stick-ends-for-tx16s"
+	],
+	[
+		"AG01 MINI CNC Hall Gimbals for TX12 & Zorro",
+		"RadioMaster",
+		"Radio spares",
+		"https://radiomasterrc.com/products/ag01-mini-cnc-hall-gimbals-for-tx12-zorro"
+	],
+	[
+		"TX16S Mark II Max Radio Controller (Joshua Bardwell Edition / ELRS / M2)",
+		"RadioMaster",
+		"Ground equipment",
+		"https://radiomasterrc.com/products/tx16s-mark-ii-max-radio-controller-joshua-bardwell-edition-elrs-m2"
+	],
+	[
+		"TX16S Mark II Max Radio Controller (M2)",
+		"RadioMaster",
+		"Ground equipment",
+		"https://radiomasterrc.com/products/tx16s-mark-ii-max-radio-controller"
+	],
+	[
+		"TX16S Mark II Radio Controller (Mode 2)",
+		"RadioMaster",
+		"Ground equipment",
+		"https://radiomasterrc.com/products/tx16s-mark-ii-radio-controller"
+	],
+	[
+		"TX8 Radio Controller",
+		"RadioMaster",
+		"Ground equipment",
+		"https://radiomasterrc.com/products/tx8-radio-controller-1"
+	],
+	[
+		"T8 Radio Controller",
+		"RadioMaster",
+		"Ground equipment",
+		"https://radiomasterrc.com/products/t8-radio-controller"
+	],
+	[
+		"Replacement Hall V1 Gimbal for TX16S",
+		"RadioMaster",
+		"Radio spares",
+		"https://radiomasterrc.com/products/replacement-hall-v1-gimbal-for-tx16s"
+	],
+	[
+		"TX16S MAX Radio Controller(V1) Hall Gimbal Edition",
+		"RadioMaster",
+		"Radio spares",
+		"https://radiomasterrc.com/products/tx16s-max-radio-controller-v1-hall-gimbal-edition"
+	],
+	[
+		"TX16S (V1) Hall Gimbal Edition-Silver-Mode 2",
+		"RadioMaster",
+		"Radio spares",
+		"https://radiomasterrc.com/products/tx16s-v1-hall-gimbal-edition-silver-mode2"
+	],
+	[
+		"TX16S Hall Radio Controller with TBS MicroTX (V1) Hall Gimbal Edition-Mode 2",
+		"RadioMaster",
+		"Radio spares",
+		"https://radiomasterrc.com/products/tx16s-hall-radio-controller-with-tbs-microtx-v1-hall-gimbal-edition"
+	],
+	[
+		"TX16S (V1) Hall Gimbal Edition-Mode 2",
+		"RadioMaster",
+		"Radio spares",
+		"https://radiomasterrc.com/products/tx16s-v1-hall-gimbal-edition-20-off"
+	],
+	[
+		"T8 Pro Hall Gimbal",
+		"RadioMaster",
+		"Radio spares",
+		"https://radiomasterrc.com/products/t8pro-hall-gimbal"
+	],
+	[
+		"T8 Pro Gimbal Facia",
+		"RadioMaster",
+		"Radio spares",
+		"https://radiomasterrc.com/products/t8pro-gimbal-facia"
+	],
+	[
+		"T8 Pro External Antenna Upgrade Set",
+		"RadioMaster",
+		"Antenna",
+		"https://radiomasterrc.com/products/t8pro-external-antenna-upgrade-set"
+	],
+	[
+		"T8 Pro Antenna cover",
+		"RadioMaster",
+		"Mechanical",
+		"https://radiomasterrc.com/products/t8pro-antenna-cover"
+	],
+	[
+		"900mah 3.7v Li-ion 18350 Battery for Zorro Radio Controller (2pcs)",
+		"RadioMaster",
+		"Battery",
+		"https://radiomasterrc.com/products/900mah-3-7v-li-ion-18350-cells-for-zorro-radio-controller-2pcs"
+	],
+	[
+		"Gimbal Ends for TX12 and TX12 MKII",
+		"RadioMaster",
+		"Radio spares",
+		"https://radiomasterrc.com/products/tx12-gimbal-ends"
+	],
+	[
+		"TX16S MKII Removable Antenna Set V2",
+		"RadioMaster",
+		"Antenna",
+		"https://radiomasterrc.com/products/tx16s-replacement-antenna-set"
+	],
+	[
+		"TX16S Replacement Antenna Mount",
+		"RadioMaster",
+		"Mechanical",
+		"https://radiomasterrc.com/products/tx16s-replacement-antenna-mount"
+	],
+	[
+		"Gimbal Stick Ends for TX16S MKII and TX16S",
+		"RadioMaster",
+		"Radio spares",
+		"https://radiomasterrc.com/products/tx16s-gimbal-stick-ends"
+	],
+	[
+		"TX16S Gimbal Lever, Spring and Tension Bar Set",
+		"RadioMaster",
+		"Radio spares",
+		"https://radiomasterrc.com/products/tx16s-gimbal-lever-spring-and-tension-bar-set"
+	],
+	[
+		"Replacement 2x18650 Battery Tray for TX8 / TX12 / TX16",
+		"RadioMaster",
+		"Battery",
+		"https://radiomasterrc.com/products/replacement-2x18650-battery-tray-for-tx8-tx12-tx16"
+	],
+	[
+		"TX12 Replacement Potentiometer Gimbal",
+		"RadioMaster",
+		"Radio spares",
+		"https://radiomasterrc.com/products/tx12-replacement-potentiometer-gimbal"
+	],
+	[
+		"LED Gimbal Light Mod Set for TX16S & Boxer",
+		"RadioMaster",
+		"Radio spares",
+		"https://radiomasterrc.com/products/tx16s-led-gimbal-light-mod-set"
+	],
+	[
+		"Replacement HALL V4 Gimbal for TX16S and Boxer",
+		"RadioMaster",
+		"Radio spares",
+		"https://radiomasterrc.com/products/replacement-hall-v4-gimbal-for-tx16s-and-boxer"
+	],
+	[
+		"R81 Receiver Replacement Antenna (4pcs)",
+		"RadioMaster",
+		"Antenna",
+		"https://radiomasterrc.com/products/r81-receiver-replacement-antenna-4pcs"
+	],
+	[
+		"R168 Receiver Replacement Antenna (4pcs)",
+		"RadioMaster",
+		"Antenna",
+		"https://radiomasterrc.com/products/r168-receiver-replacement-antenna-4pcs"
+	],
+	[
+		"21700 5000mAh Battery for TX16S and TX12 MKII",
+		"RadioMaster",
+		"Battery",
+		"https://radiomasterrc.com/products/21700-5000mah-battery-for-tx16s-mkii"
+	],
+	[
+		"Lubricant Set for Gimbal",
+		"RadioMaster",
+		"Radio spares",
+		"https://radiomasterrc.com/products/lubricant-set-for-gimbal"
+	],
+	[
+		"TX16S Hall Radio Controller with TBS MicroTX",
+		"RadioMaster",
+		"Ground equipment",
+		"https://radiomasterrc.com/products/tx16s-hall-radio-controller-with-tbs-microtx"
+	],
+	[
+		"T8 Pro Radio Controller",
+		"RadioMaster",
+		"Ground equipment",
+		"https://radiomasterrc.com/products/t8-pro-radio-controller"
+	],
+	[
+		"TX16S Mark II MAX Radio Controller (Customized Version)",
+		"RadioMaster",
+		"Ground equipment",
+		"https://radiomasterrc.com/products/tx16s-max-radio-controller-customized-version"
+	],
+	[
+		"TX16S MAX Radio Controller",
+		"RadioMaster",
+		"Ground equipment",
+		"https://radiomasterrc.com/products/tx16s-max-radio-controller"
+	],
+	[
+		"T8 Lite Radio Controller",
+		"RadioMaster",
+		"Ground equipment",
+		"https://radiomasterrc.com/products/tx8-lite-radio-controller"
+	],
+	[
+		"R88 V2 Receiver",
+		"RadioMaster",
+		"Receiver",
+		"https://radiomasterrc.com/products/r88-receiver"
+	],
+	[
+		"R86C V2 Receiver",
+		"RadioMaster",
+		"Receiver",
+		"https://radiomasterrc.com/products/r86c-receiver"
+	],
+	[
+		"R84 V2 Receiver",
+		"RadioMaster",
+		"Receiver",
+		"https://radiomasterrc.com/products/r84-receiver"
+	],
+	[
+		"R81 V2 Receiver",
+		"RadioMaster",
+		"Receiver",
+		"https://radiomasterrc.com/products/r81-receiver"
+	],
+	[
+		"TX16S Hall Radio Controller",
+		"RadioMaster",
+		"Ground equipment",
+		"https://radiomasterrc.com/products/tx16s-hall-radio-controller"
+	],
+	[
+		"R86 V2 Receiver",
+		"RadioMaster",
+		"Receiver",
+		"https://radiomasterrc.com/products/r86-receiver"
+	],
+	[
+		"TX16S Hall Radio Controller (Special Color Edition)",
+		"RadioMaster",
+		"Ground equipment",
+		"https://radiomasterrc.com/products/tx16s-hall-radio-controller-special-color-edition"
+	],
+	[
+		"AG01 CNC Hall Gimbals for TX16S & Boxer",
+		"RadioMaster",
+		"Radio spares",
+		"https://radiomasterrc.com/products/ag01-cnc-hall-gimbals-for-tx16s"
+	],
+	[
+		"NEXUS-XR Flight Controller Integrated 2.4GHz ExpressLRS Receiver",
+		"RadioMaster",
+		"Receiver",
+		"https://radiomasterrc.com/products/nexus-xr-flight-controller"
+	],
+	[
+		"TX15 Radio Controller (ELRS / M2)",
+		"RadioMaster",
+		"Ground equipment",
+		"https://radiomasterrc.com/products/tx15-radio-controller-elrs-m2"
+	],
+	[
+		"TX15 Max Radio Controller (ELRS / M2)",
+		"RadioMaster",
+		"Ground equipment",
+		"https://radiomasterrc.com/products/tx15-max-radio-controller-elrs-m2"
+	],
+	[
+		"AG02 CNC Hall Gimbals for GX15 & TX15 & TX16S & Boxer Radio",
+		"RadioMaster",
+		"Radio spares",
+		"https://radiomasterrc.com/products/ag02-cnc-hall-gimbals-for-tx15-tx16s-boxer-radio"
+	],
+	[
+		"LED Gimbal Rings for TX15 Series Radio",
+		"RadioMaster",
+		"Radio spares",
+		"https://radiomasterrc.com/products/led-gimbal-rings-for-tx15-series-radio"
+	],
+	[
+		"GX12 Crush Radio Controller (ELRS / M2)",
+		"RadioMaster",
+		"Ground equipment",
+		"https://radiomasterrc.com/products/gx12-crush-radio-controller-elrs-mode-2"
+	],
+	[
+		"TX15 Radio Antenna",
+		"RadioMaster",
+		"Antenna",
+		"https://radiomasterrc.com/products/tx15-radio-antenna"
+	],
+	[
+		"TX15 Radio Antenna Case Only",
+		"RadioMaster",
+		"Mechanical",
+		"https://radiomasterrc.com/products/tx15-radio-antenna-case-only"
+	],
+	[
+		"SMA Antenna Adapter for TX15 & TX15 MAX",
+		"RadioMaster",
+		"Harness",
+		"https://radiomasterrc.com/products/tx15-radio-sma-antenna-adapter"
+	],
+	[
+		"Replacement HALL V5 Gimbal for TX15 & TX15 MAX",
+		"RadioMaster",
+		"Radio spares",
+		"https://radiomasterrc.com/products/replacement-hall-v5-gimbal-for-tx15-tx15-max"
+	],
+	[
+		"T8L Radio Controller (M2)",
+		"RadioMaster",
+		"Ground equipment",
+		"https://radiomasterrc.com/products/t8l-radio-controller"
+	],
+	[
+		"X5 Replacement Gimbals for T8L Radio",
+		"RadioMaster",
+		"Radio spares",
+		"https://radiomasterrc.com/products/x5-0-replacement-gimbals-for-t8l-radio"
+	],
+	[
+		"TX16S MK3 Radio Controller (ELRS / M2)",
+		"RadioMaster",
+		"Ground equipment",
+		"https://radiomasterrc.com/products/tx16s-mk3-radio-controller"
+	],
+	[
+		"TX16S MK3 MAX Radio Controller (ELRS / M2)",
+		"RadioMaster",
+		"Ground equipment",
+		"https://radiomasterrc.com/products/tx16s-mk3-max-radio-controller-elrs-m2"
+	],
+	[
+		"ERS-CU01 - Real-Time Current Sensor for compatible ExpressLRS PWM Receivers",
+		"RadioMaster",
+		"Receiver",
+		"https://radiomasterrc.com/products/ers-cu01-real-time-current-sensor-for-compatible-expresslrs-pwm-receivers"
+	],
+	[
+		"ERS-RB01 - Brushless Tachometer for Compatible ExpressLRS PWM Receivers",
+		"RadioMaster",
+		"Receiver",
+		"https://radiomasterrc.com/products/ers-rb01-brushless-tachometer-for-compatible-expresslrs-pwm-receivers"
+	],
+	[
+		"ERS-RC01 - CDI Gas Engine Tachometer for Compatible ExpressLRS PWM Receivers",
+		"RadioMaster",
+		"Receiver",
+		"https://radiomasterrc.com/products/ers-rc01-cdi-gas-engine-tachometer-for-compatible-expresslrs-pwm-receivers"
+	],
+	[
+		"AG02 Hollow Shaft M5 CNC Hall Gimbal (For custom sticks)",
+		"RadioMaster",
+		"Radio spares",
+		"https://radiomasterrc.com/products/ag02-m5-cnc-hall-gimbal-for-custom-sticks"
+	],
+	[
+		"AX12 Android Radio Controller",
+		"RadioMaster",
+		"Ground equipment",
+		"https://radiomasterrc.com/products/ax12-android-radio-controller"
+	],
+	[
+		"TX16S MK3 Motherboard & Core Module",
+		"RadioMaster",
+		"Interface",
+		"https://radiomasterrc.com/products/tx16s-mk3-motherboard-core-module"
+	],
+	[
+		"TX16S MK3 Internal ELRS module",
+		"RadioMaster",
+		"Ground equipment",
+		"https://radiomasterrc.com/products/tx16s-mk3-internal-elrs-module"
+	],
+	[
+		"TX16S MK3 Antenna",
+		"RadioMaster",
+		"Antenna",
+		"https://radiomasterrc.com/products/tx16s-mk3-antenna"
+	],
+	[
+		"V6 Hall Effect Gimbal",
+		"RadioMaster",
+		"Radio spares",
+		"https://radiomasterrc.com/products/tx16s-mk3-v6-gimbal"
+	],
+	[
+		"AG02 LED Gimbal Light Rings",
+		"RadioMaster",
+		"Radio spares",
+		"https://radiomasterrc.com/products/tx16s-mk3-led-gimbal-light-rings"
+	],
+	[
+		"AX12 External Module Connector Board",
+		"RadioMaster",
+		"Harness",
+		"https://radiomasterrc.com/products/ax12-external-module-connector-board"
+	],
+	[
+		"AX12 Antenna Assembly",
+		"RadioMaster",
+		"Antenna",
+		"https://radiomasterrc.com/products/ax12-anetenna-assembly"
+	],
+	[
+		"AX12 Wifi Antenna",
+		"RadioMaster",
+		"Antenna",
+		"https://radiomasterrc.com/products/ax12-wifi-antenna"
+	],
+	[
+		"AX12 Gimbal Finish Ring",
+		"RadioMaster",
+		"Radio spares",
+		"https://radiomasterrc.com/products/ax12-gimbal-finish-ring"
+	],
+	[
+		"AX12 Gimbal Dust Cover",
+		"RadioMaster",
+		"Radio spares",
+		"https://radiomasterrc.com/products/ax12-gimbal-dust-cover"
+	],
+	[
+		"Shorty360 Gimbal Stick Ends Thomas Bitmatta Edition",
+		"RadioMaster",
+		"Radio spares",
+		"https://radiomasterrc.com/products/shorty360-gimbal-stick-ends-thomas-bitmatta-edition"
+	],
+	[
+		"TX16S MK3 Custom Radio Controller",
+		"RadioMaster",
+		"Ground equipment",
+		"https://radiomasterrc.com/products/tx16s-mk3-custom-radio-controller"
+	],
+	[
+		"GX15 Radio Controller",
+		"RadioMaster",
+		"Ground equipment",
+		"https://radiomasterrc.com/products/gx15-radio-controller"
+	],
+	[
+		"GX15 MAX Radio Controller",
+		"RadioMaster",
+		"Ground equipment",
+		"https://radiomasterrc.com/products/gx15max-radio-controller"
+	],
+	[
+		"GX15 Motherboard & Core Module",
+		"RadioMaster",
+		"Interface",
+		"https://radiomasterrc.com/products/gx15-motherboard-core-module"
+	],
+	[
+		"GX15 Module Board",
+		"RadioMaster",
+		"Interface",
+		"https://radiomasterrc.com/products/gx15-module-board"
+	],
+	[
+		"GX15 2.4G Antenna Kit",
+		"RadioMaster",
+		"Antenna",
+		"https://radiomasterrc.com/products/gx15-2-4g-antenna-kit"
+	],
+	[
+		"GX15 Antenna Plug",
+		"RadioMaster",
+		"Harness",
+		"https://radiomasterrc.com/products/gx15-antenna-plug"
+	],
+	[
+		"ER12 PWM - Dual-Band GEMINI and GEMINI-X Receiver",
+		"RadioMaster",
+		"Receiver",
+		"https://radiomasterrc.com/products/er12-pwm-dual-band-gemini-and-gemini-x-receiver"
+	],
+	[
+		"ER16 PWM - Dual-Band GEMINI and GEMINI-X Receiver",
+		"RadioMaster",
+		"Receiver",
+		"https://radiomasterrc.com/products/er16-pwm-dual-band-gemini-and-gemini-x-receiver"
+	],
+	[
+		"ER3 PRO PWM - Dual-Band GEMINI and GEMINI-X Receiver",
+		"RadioMaster",
+		"Receiver",
+		"https://radiomasterrc.com/products/er3-pro-pwm-dual-band-gemini-and-gemini-x-receiver"
+	],
+	[
+		"[Pre-order] GX10 Radio Controller",
+		"RadioMaster",
+		"Ground equipment",
+		"https://radiomasterrc.com/products/gx10-radio-controller"
+	],
+	[
+		"[Pre-order] GX10 Max Radio Controller",
+		"RadioMaster",
+		"Ground equipment",
+		"https://radiomasterrc.com/products/gx10-max-radio-controller"
+	],
+	[
+		"X4 V2 Hall Sensor Gimbals",
+		"RadioMaster",
+		"Radio spares",
+		"https://radiomasterrc.com/products/x4-v2-hall-sensor-gimbals"
+	],
+	[
+		"GX10 Antenna",
+		"RadioMaster",
+		"Antenna",
+		"https://radiomasterrc.com/products/gx10-antenna"
+	],
+	[
+		"GX10 Gimbal Protective Cover",
+		"RadioMaster",
+		"Radio spares",
+		"https://radiomasterrc.com/products/gx10-gimbal-protective-cover"
+	],
+	[
+		"AG01 Mini V2 CNC Hall Sensor Gimbals",
+		"RadioMaster",
+		"Radio spares",
+		"https://radiomasterrc.com/products/ag01-mini-v2-cnc-hall-gimbals-for-gx10"
+	],
+	[
+		"[Pre-order] MT8 Surface Radio Controller",
+		"RadioMaster",
+		"Ground equipment",
+		"https://radiomasterrc.com/products/mt8-surface-radio-controller"
+	],
+	[
+		"[Pre-order] ER4C 2.4GHz ExpressLRS Surface PWM Receiver",
+		"RadioMaster",
+		"Receiver",
+		"https://radiomasterrc.com/products/er4c-2-4ghz-expresslrs-surface-pwm-receiver"
+	],
+	[
+		"[Pre-order] ER10C 2.4GHz ExpressLRS Surface PWM Receiver",
+		"RadioMaster",
+		"Receiver",
+		"https://radiomasterrc.com/products/er10c-2-4ghz-expresslrs-surface-pwm-receiver"
+	]
+]

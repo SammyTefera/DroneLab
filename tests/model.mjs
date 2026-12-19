@@ -44,7 +44,7 @@ import { errors, readCSV, catalog } from "../src/model.ts";
 test("CSV validation and residuals", () => {
 	const data = readCSV("predicted_W,measured_W\n3,0\n1,5");
 	assert.deepEqual(errors(data), {
-		diff: [3, -4],
+		diff: [-3, 4],
 		mae: 3.5,
 		rmse: Math.sqrt(12.5),
 		max: 4,
@@ -63,4 +63,40 @@ test("manufacturer ratings cannot be altered on import", () => {
 	project.parse(p);
 	p.parts[p.parts.length - 1] = { ...catalog[0], max: 24 };
 	assert.throws(() => project.parse(p));
+});
+
+import {kits,suggest} from "../src/kits.ts";
+import {buildKit,stockKit} from "../src/model.ts";
+test("idea matching distinguishes uses and rejects unsupported requirements",()=>{
+ for(const [text,id] of [
+ ["Indoor FPV racing","Racing"],["FPV freestyle tricks","Freestyle"],
+ ["travel video footage","photo"],["python classroom drone","learn"],
+ ["computer vision","vision"],["obstacle avoidance","range"],
+ ["light painting","light"],["75mm FPV","Air75"]
+ ]) assert.equal(suggest(text)[0].id,id);
+ for(const text of ["","a drone","delivery camera drone","thermal survey"])assert.deepEqual(suggest(text),[]);
+});
+test("kit BOMs have unique IDs, published masses and round-trip briefs",()=>{
+ for(const kit of kits){
+  const p=buildKit(kit,"My idea");
+  const copy=project.parse(JSON.parse(JSON.stringify(p)));
+  assert.equal(copy.brief,"My idea");
+  assert.equal(stockKit(copy).id,kit.id);
+  assert.equal(copy.parts.filter(v=>v.kind==="Motor").length,4);
+  assert.equal(copy.parts.filter(v=>v.kind==="Propeller").length,4);
+  assert.equal(analyze(copy).mass,kit.total);
+  if(copy.parts.every(v=>v.mass!==null))assert.ok(Math.abs(copy.parts.reduce((sum,v)=>sum+v.mass,0)-kit.total)<1e-6);
+  const batt=copy.parts.find(v=>v.kind==="Battery");
+  assert.ok(batt.ah>0);
+  batt.ah=999;
+  assert.throws(()=>project.parse(copy));
+ }
+});
+test("stock mass is removed when a bundled component is removed",()=>{
+ const p=buildKit(suggest("photography")[0],"photos");
+ assert.equal(analyze(p).mass,135);
+ assert.equal(analyze(p).cg,null);
+ p.parts.pop();
+ assert.equal(stockKit(p),undefined);
+ assert.equal(analyze(p).mass,null);
 });

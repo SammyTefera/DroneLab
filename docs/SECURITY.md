@@ -1,0 +1,5 @@
+# Local security review
+
+See [reporting and trust boundaries](../SECURITY.md). Imported project data goes through strict schemas and graph reference checks. Archive writes use a fresh key and one transaction. Catalog preview rejects malformed batches. Treat provenance and electrical claims as untrusted even after parsing. Back up data before switching origins. Anyone with access to the browser profile may read designs.
+
+npm audit --audit-level=high reported zero vulnerabilities in the local run. No runtime package was added for the engineering features. Existing React, Three.js, Zod and Lenis use MIT, idb and Lucide use ISC according to the lockfile, Inter uses OFL 1.1. GSAP and its React adapter carry separate GSAP terms. Review redistribution rights for those dependencies and the supplied Osmo artwork before publishing. Playwright is used for browser automation outside the runtime. No secrets are needed. No independent penetration test or comprehensive secret scan has been performed.

@@ -1,0 +1,271 @@
+:is(#home .tube a, .app .tube a, #home .ideas button, #home textarea) {
+	font-family: Manrope, "Inter Variable", sans-serif;
+}
+#home {
+	position: relative;
+	isolation: isolate;
+	min-height: 100svh;
+	display: grid;
+	place-items: center;
+	padding: 140px 20px 100px;
+	background: #09090b;
+	color: #fafafa;
+	overflow: hidden;
+	font:
+		500 14px "Inter Variable",
+		sans-serif;
+}
+#home .landscape {
+	position: absolute;
+	inset: 38% 0 0;
+	mask-image: linear-gradient(transparent, #000);
+	opacity: 0.34;
+	filter: grayscale(1);
+	pointer-events: none;
+	z-index: -1;
+}
+.landscape img,
+.wordmark {
+	position: absolute;
+	inset: 0;
+	width: 100%;
+	height: 100%;
+	object-fit: cover;
+}
+.wordmark h1 {
+	font-size: 16vw;
+	letter-spacing: -0.06em;
+	text-align: center;
+	color: #0003;
+}
+#home a {
+	color: inherit;
+	text-decoration: none;
+}
+#home button,
+#home a,
+.brief label,
+.brand,
+.tube,
+.brief form div,
+.ideas {
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	gap: 9px;
+}
+#home button,
+#home a,
+.brief label {
+	border: 0;
+	background: none;
+	cursor: pointer;
+	color: #d4d4d8;
+	font-size: 13px;
+	padding: 10px 16px;
+	border-radius: 28px;
+}
+#home svg {
+	width: 17px;
+	height: 17px;
+}
+.brand,
+.tube,
+.credit {
+	position: absolute;
+	top: 32px;
+}
+.brand {
+	left: 4vw;
+	font-weight: 810;
+	letter-spacing: -0.04em;
+	font-size: 18px;
+	height: 48px;
+}
+#home .brand svg {
+	width: 30px;
+	height: 30px;
+}
+.tube {
+	background: #101012;
+	padding: 5px;
+	border: 1px solid #29292b;
+	border-radius: 40px;
+	gap: 1px;
+}
+#home button:hover,
+#home a:hover,
+.brief label:hover,
+#home button[aria-current] {
+	background: #222225;
+	color: white;
+}
+
+#home .tube > button {
+	position: relative;
+}
+.tube button[aria-current]:before,
+.app nav button.active:before {
+	content: "";
+	position: absolute;
+	top: -6px;
+	left: 25%;
+	right: 25%;
+	height: 3px;
+	border-radius: 4px;
+	background: currentColor;
+	box-shadow: 0 4px 14px currentColor;
+}
+#home .credit {
+	top: auto;
+	bottom: 12px;
+	right: 18px;
+	color: #aaa;
+	font-size: 11px;
+}
+.brief {
+	width: min(820px, 100%);
+}
+.brief h1 {
+	font-size: clamp(32px, 4vw, 52px);
+	line-height: 1.1;
+	letter-spacing: -0.057em;
+	text-align: center;
+	font-weight: 650;
+	margin: 0 0 32px;
+}
+.brief form {
+	padding: 15px;
+	border-radius: 20px;
+	border: 1px solid #303034;
+	background: #19191b;
+	box-shadow: 0 16px 48px #0003;
+}
+.brief form:focus-within {
+	border-color: #75757d;
+}
+.brief textarea {
+	resize: none;
+	display: block;
+	width: 100%;
+	height: 92px;
+	padding: 6px;
+	color: white;
+	background: none;
+	border: none;
+	outline: none;
+	font:
+		400 16px / 1.6 "Inter Variable",
+		sans-serif;
+}
+.brief textarea::placeholder {
+	color: #a1a1aa;
+}
+#home .brief label {
+	position: relative;
+	padding: 10px;
+}
+.brief input {
+	position: absolute;
+	inset: 0;
+	opacity: 0;
+	width: 100%;
+	cursor: pointer;
+}
+#home .brief label:focus-within {
+	outline: 2px solid;
+}
+.brief small {
+	margin-right: auto;
+	overflow-wrap: anywhere;
+	color: #ccc;
+}
+#home .brief :where(form) button {
+	border: 1px dashed #48484b;
+	border-radius: 9px;
+}
+#home .brief button[type="submit"] {
+	background: white;
+	color: black;
+	padding: 10px;
+	border: none;
+}
+#home .brief button:disabled {
+	opacity: 0.45;
+	cursor: default;
+}
+.ideas {
+	flex-wrap: wrap;
+	margin-top: 21px;
+}
+#home .brief .ideas button {
+	background: #141416;
+	border: 1px solid #2b2b2e;
+	font-size: 12px;
+}
+#home .brief .ideas button:hover {
+	background: #27272b;
+}
+@media (max-width: 760px) {
+	.brand {
+		top: 10px;
+		left: auto;
+	}
+	.tube {
+		top: 65px;
+	}
+	#home {
+		padding-inline: 14px;
+	}
+	.ideas {
+		gap: 5px;
+	}
+	#home .brief .ideas button {
+		padding: 9px;
+	}
+	.brief textarea {
+		height: 122px;
+	}
+}
+
+@font-face {
+	font-family: "Manrope";
+	src: url("@fontsource-variable/manrope/files/manrope-latin-wght-normal.woff2")
+		format("woff2");
+	font-weight: 200 800;
+	font-display: swap;
+}
+@font-face {
+	font-family: "Bodoni Moda";
+	src: url("@fontsource-variable/bodoni-moda/files/bodoni-moda-latin-standard-normal.woff2")
+		format("woff2");
+	font-weight: 400 900;
+	font-display: swap;
+}
+.app .hub h1 {
+	font-family: "Bodoni Moda", Georgia, serif;
+	font-weight: 600;
+	letter-spacing: -0.045em;
+}
+#home .brief .designHeadline {
+	font:
+		500 clamp(16px, calc(7vw - 3px), 52px) / 1.25 "IBM Plex Mono",
+		monospace;
+	letter-spacing: -0.052em;
+	min-height: 1.25em;
+	white-space: nowrap;
+}
+.designHeadline .typing::after {
+	content: "";
+	position: absolute;
+	width: 0.055em;
+	height: 0.96em;
+	margin: 0.15em 0 0 0.09em;
+	background: currentColor;
+	animation: brief-caret 0.76s steps(2, jump-none) infinite;
+}
+@keyframes brief-caret {
+	to {
+		opacity: 0;
+	}
+}

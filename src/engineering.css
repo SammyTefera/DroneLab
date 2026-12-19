@@ -1,0 +1,144 @@
+.fields {
+	display: grid;
+	grid-template-columns: repeat(auto-fit, minmax(min(155px, 100%), 1fr));
+	align-items: end;
+	gap: 10px;
+	margin: 12px 0;
+}
+.fields label {
+	display: grid;
+	gap: 6px;
+	color: var(--soft);
+	font-size: 12px;
+}
+.fields input,
+.fields select {
+	max-width: 100%;
+	color: var(--ink);
+}
+.hardware summary,
+.engineering summary {
+	cursor: pointer;
+	padding: 12px 0;
+}
+.app .editor {
+	overflow: auto;
+}
+.app .vault input[type="search"] {
+	position: static;
+	opacity: 1;
+	width: 50%;
+	cursor: text;
+}
+.engineering {
+	line-height: 1.55;
+	overflow-wrap: anywhere;
+}
+.engineering table {
+	border-collapse: collapse;
+	width: 100%;
+}
+.engineering td,
+.engineering th {
+	padding: 8px;
+	text-align: left;
+	border-bottom: 1px solid var(--line);
+}
+.engineering .row {
+	flex-wrap: wrap;
+}
+.engineering details {
+	margin: 10px 0;
+}
+.engineering p {
+	color: var(--soft);
+}
+.engineering .sheet {
+	overflow: auto;
+}
+.engineering meter {
+	width: 100%;
+}
+
+.printReport {
+	display: none;
+}
+.engineering td details,
+.engineering td summary {
+	padding: 0;
+	margin: 0;
+}
+.wiring .diagramExport {
+	position: absolute;
+	right: 8px;
+	bottom: 6px;
+	font-size: 11px;
+}
+.mapView #diagramPanel {
+	position: relative;
+}
+.mapView .mapKey {
+	padding-right: 60px;
+}
+@media print {
+	body:has(.printReport)
+		:is(
+			header,
+			nav,
+			aside,
+			.title,
+			.engineering > :not(.printReport),
+			article > :not(.engineering)
+		) {
+		display: none;
+	}
+	body:has(.printReport) :is(.app, main, article, .engineering, .printReport) {
+		display: block;
+		height: auto;
+		overflow: visible;
+		background: white;
+		color: black;
+		border: none;
+		padding: 0;
+	}
+	.printReport {
+		white-space: pre-wrap;
+		font: 11pt / 1.45 sans-serif;
+	}
+}
+
+.library .engineering summary {
+	cursor: pointer;
+	font-size: 12px;
+	color: var(--soft);
+}
+.app .library section > div > button {
+	display: inline-flex;
+	font-size: 11px;
+	color: var(--soft);
+	padding: 4px 6px;
+	margin-left: 5px;
+}
+.app .library section > div > button:hover {
+	color: var(--ink);
+}
+.app .library section > div > button[aria-pressed="true"] {
+	color: var(--ink);
+	background: var(--tint);
+}
+
+.app .editor .hardware input:not([type="checkbox"]) {
+	width: 100%;
+}
+.app .editor .hardware .fields {
+	grid-template-columns: 1fr;
+}
+.app .editor .hardware .fields > div {
+	display: grid;
+	grid-template-columns: 1fr 1fr;
+	gap: 5px;
+}
+
+#projects .hub > button {
+	margin-bottom: 10px;
+}
