@@ -1,6 +1,6 @@
-import { useState } from "react";
 import { saveModels } from "./catalogTools";
 import { type Part, type Project, part } from "./model";
+import { controllerPorts } from "./PinReference";
 import { protocol, terminal, validGraph } from "./schema";
 
 export type StudioProps = { p: Project; change: (p: Project) => void };
@@ -39,7 +39,10 @@ export function Instance({
 			);
 		change({ ...p, parts: p.parts.map((t) => (t === v ? result.data : t)) });
 	}
-	const [ports, edit] = useState(v.terminals ?? []);
+	const ports = v.terminals ?? [];
+	const presets = controllerPorts(v).filter(
+		(t) => !ports.some((x) => x.id === t.id),
+	);
 	return (
 		<div className="hardware">
 			{v.origin === "User" && (
@@ -117,7 +120,9 @@ export function Instance({
 											"ah",
 											"diameter",
 											"thrust",
-										].map((k) => [k, num(k) ?? null]),
+										]
+											.filter((k) => d.has(k))
+											.map((k) => [k, num(k) ?? null]),
 									)
 								: {}),
 						});
@@ -161,7 +166,7 @@ export function Instance({
 						Snap mm
 						<input type="number" min=".001" step="any" name="snap" />
 					</label>
-					<p>User measurements or assumptions</p>
+
 					{v.origin === "User" &&
 						Object.entries({
 							mass: "Mass g",
@@ -172,19 +177,22 @@ export function Instance({
 							ah: "Capacity Ah",
 							diameter: "Diameter mm",
 							thrust: "Static thrust gf",
-						}).map(([k, label]) => (
-							<label key={k}>
-								{label}
-								<input
-									name={k}
-									type="number"
-									step="any"
-									min="0"
-									defaultValue={v[k as "mass"] ?? ""}
-								/>
-							</label>
-						))}
+						})
+							.filter(([k]) => v[k as "mass"] != null)
+							.map(([k, label]) => (
+								<label key={k}>
+									{label}
+									<input
+										name={k}
+										type="number"
+										step="any"
+										min="0"
+										defaultValue={v[k as "mass"] ?? ""}
+									/>
+								</label>
+							))}
 					{Object.entries(dimensions)
+						.filter(([k]) => v.spec?.[k as "length"] != null)
 						.filter(
 							([k]) =>
 								!["cells", "cellFull", "cellMin"].includes(k) ||
@@ -223,6 +231,14 @@ export function Instance({
 			</details>
 			<details>
 				<summary>Ports ({ports.length})</summary>
+				{presets.length > 0 && ports.length + presets.length <= 32 && (
+					<button
+						type="button"
+						onClick={() => update({ ...v, terminals: [...ports, ...presets] })}
+					>
+						Add documented Pixhawk 6C interfaces
+					</button>
+				)}
 				{ports.map((t) => (
 					<p key={t.id}>
 						{t.id} · {t.type} · {t.direction} {t.connector} {t.pins?.join(", ")}
@@ -238,7 +254,7 @@ export function Instance({
 								)
 									return alert("Disconnect this port in Wire first.");
 								const next = ports.filter((a) => a !== t);
-								edit(next);
+
 								update({ ...v, terminals: next });
 							}}
 						>
@@ -270,7 +286,7 @@ export function Instance({
 							);
 						const next = [...ports, t.data];
 						update({ ...v, terminals: next });
-						edit(next);
+
 						e.currentTarget.reset();
 					}}
 				>

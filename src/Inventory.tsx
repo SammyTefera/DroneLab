@@ -6,7 +6,13 @@ import { inventory } from "./design";
 import { productFacts, products, roleOf } from "./directory";
 import { kits } from "./kits";
 import { fmt, type Part, source } from "./model";
+import { money } from "./report";
 export function vendor(v: Part) {
+	if (v.origin === "Reference") {
+		if (/^(iFlight|Nazgul)/.test(v.name)) return "iFlight";
+		if (/^(Tattu|RadioMaster|BETAFPV)/.test(v.name))
+			return v.name.split(" ")[0];
+	}
 	return v.origin === "Directory" ? products.get(v.name)?.maker : v.origin;
 }
 export function link(v: Part) {
@@ -183,8 +189,8 @@ export function Library({
 				</select>
 			</div>
 			<small>
-				{rows.length} results · Check product revisions and compatibility before
-				ordering.
+				{rows.length} results of {inventory.length + local.length} · Check
+				product revisions and compatibility before ordering.
 			</small>
 			{rows.slice(0, limit).map((v) => (
 				<section key={v.id}>
@@ -241,6 +247,8 @@ export function Inspector({ v }: { v: Part }) {
 	const spec = [
 		["Mass", v.mass, "g"],
 		["Nominal voltage", v.volts, "V"],
+		["Motor rating", v.spec?.kv ?? null, "KV"],
+		["Series cells", v.spec?.cells ?? null, "S"],
 		["Capacity", v.ah === null ? null : v.ah * 1000, "mAh"],
 		[v.kind === "Battery" ? "Current limit" : "Current", v.amps, "A"],
 		["Minimum input", v.min, "V"],
@@ -251,6 +259,10 @@ export function Inspector({ v }: { v: Part }) {
 	return (
 		<div className="inspector">
 			<h4>{v.name}</h4>
+			<small>
+				{vendor(v)} / {money(v.price, v.currency)} /{" "}
+				{v.spec?.revision ?? "Check hardware revision"}
+			</small>
 			{v.origin === "Holybro" &&
 				/^Pixhawk 6C (Plastic|Aluminum)$/.test(v.name) && (
 					<a
@@ -277,7 +289,7 @@ export function Inspector({ v }: { v: Part }) {
 								? "Unverified concept"
 								: "Partial reference, check revision"}
 			</small>
-			{v.spec?.source && <p>User source: {v.spec.source}</p>}
+			{v.spec?.source && <p>Source: {v.spec.source}</p>}
 			{v.terminals?.map((t) => (
 				<p key={t.id}>
 					{t.id} / {t.type} / {t.direction}
@@ -313,7 +325,7 @@ export function Inspector({ v }: { v: Part }) {
 					</>
 				)}
 				{spec
-					.filter(([, value]) => value !== null)
+					.filter(([, value]) => Number.isFinite(value))
 					.map(([key, value, unit]) => (
 						<div key={key}>
 							<dt>{key}</dt>
@@ -325,13 +337,6 @@ export function Inspector({ v }: { v: Part }) {
 					<dd>{[v.x, v.y, v.z].map(fmt).join(" / ")}</dd>
 				</div>
 			</dl>
-			{v.mass === null && (
-				<p>
-					{v.origin === "Reference"
-						? "Mass included in kit"
-						: "Individual mass excluded from totals"}
-				</p>
-			)}
 			{reference && (
 				<details open>
 					<summary>Published metrics</summary>

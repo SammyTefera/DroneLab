@@ -3,15 +3,26 @@ import { useEffect, useRef, useState } from "react";
 import * as T from "three";
 import { OrbitControls } from "three/examples/jsm/controls/OrbitControls.js";
 import { RoundedBoxGeometry } from "three/examples/jsm/geometries/RoundedBoxGeometry.js";
-
+import { STLLoader } from "three/examples/jsm/loaders/STLLoader.js";
 // Illustrative body only. The plan view remains the dimensional reference.
 import { gsap } from "./animation";
+import { phase, phases } from "./assemblyPlan";
+import { displayScale } from "./bay";
 import { roleOf, scheme } from "./directory";
 import { displayParts, type Part } from "./model";
+import { along, mounts } from "./mounts";
 import { Connection, type Edge } from "./Wiring";
-import { nameOf, paths } from "./wires";
+import { nameOf } from "./wires";
 
-function assembly(parts: Part[], platform: string) {
+function packScale(part: Part) {
+	return part.ah ? Math.min(1.4, Math.max(0.42, Math.cbrt(part.ah / 4))) : 1;
+}
+
+function assembly(
+	parts: Part[],
+	platform: string,
+	layout: ReturnType<typeof mounts>,
+) {
 	const shape = scheme(platform);
 	const wing = shape === "wing";
 	const body = new T.Group();
@@ -21,7 +32,9 @@ function assembly(parts: Part[], platform: string) {
 		paint = 0xe5e6dd,
 		trim = 0x68b9aa;
 	const motors = parts.filter((p) => p.kind === "Motor");
-	let slot = 0;
+	const { width: w, length: d, height: h } = layout.bay.bounds;
+	const top = 27 + h;
+	const staged = [...layout.bay.unplaced.keys()];
 	for (const part of parts) {
 		const group = new T.Group();
 		group.userData.id = part.id;
@@ -71,6 +84,28 @@ function assembly(parts: Part[], platform: string) {
 		const index = parts.filter((v) => roleOf(v) === role).indexOf(part);
 		function pcb(w: number, d: number) {
 			box(w, 2, d, 0, 0, 0, board);
+			for (const sign of [-1, 1]) {
+				for (const side of [-1, 1]) {
+					cylinder(
+						1.7,
+						1.3,
+						sign * (w / 2 - 3.2),
+						1,
+						side * (d / 2 - 3.2),
+						silver,
+					);
+					cylinder(
+						0.85,
+						1.5,
+						sign * (w / 2 - 3.2),
+						1,
+						side * (d / 2 - 3.2),
+						rubber,
+					);
+				}
+				for (let i = -2; i <= 2; i++)
+					box(0.7, 0.6, 1.8, i * 1.05, 5.4, sign * (d / 2 - 1.6), gold);
+			}
 			for (const side of [-1, 1]) {
 				for (let i = -2; i <= 2; i++)
 					cylinder(1.4, 1, side * (w / 2 - 2), 1, (i * d) / 6, gold);
@@ -81,6 +116,102 @@ function assembly(parts: Part[], platform: string) {
 		}
 		switch (part.kind) {
 			case "Frame":
+				// Continuous spars, retaining bands and insulating ESC seats.
+				for (const path of layout.arms.values()) {
+					for (let j = 1; j < path.length; j++) {
+						const a = path[j - 1],
+							b = path[j],
+							dx = b.x - a.x,
+							dy = b.y - a.y,
+							dh = b.h - a.h;
+						const span = Math.hypot(dx, dy, dh);
+						if (!span) continue;
+						const spar = box(
+							span,
+							20,
+							30,
+							(a.x + b.x) / 2,
+							(a.h + b.h) / 2 - 14,
+							-(a.y + b.y) / 2,
+							graphite,
+							4,
+						);
+						spar.quaternion.setFromUnitVectors(
+							new T.Vector3(1, 0, 0),
+							new T.Vector3(dx, dh, -dy).normalize(),
+						);
+					}
+					const tip = path[path.length - 1];
+					cylinder(25, 14, tip.x, tip.h - 14, -tip.y, graphite);
+					if (Math.hypot(tip.x, tip.y) > 135) {
+						for (const f of [0.46, 0.8]) {
+							const clip = along(path, f);
+							box(
+								7,
+								29,
+								33,
+								clip.x,
+								clip.h - 11,
+								-clip.y,
+								rubber,
+								2,
+							).rotation.y = clip.angle;
+							box(5, 2, 26, clip.x, clip.h + 3, -clip.y, trim, 1).rotation.y =
+								clip.angle;
+						}
+					}
+				}
+				for (const pad of layout.pads.values()) {
+					box(37, 5, 24, pad.x, pad.h - 1, -pad.y, rubber).rotation.y =
+						pad.angle;
+				}
+				// Mounting shelves and corner standoffs support the electronics stack.
+				if (layout.frame) {
+					const batteries = parts.filter(
+						(v) => v.kind === "Battery" && layout.bay.external.has(v.id),
+					);
+					for (const pos of layout.bay.outside.values())
+						box(20, 5, 24, pos.x, pos.h - 6, -pos.y, graphite);
+					const high = batteries.length
+						? top + (batteries.length - 1) * 60
+						: top;
+					batteries.forEach((v, i) => {
+						const scale = packScale(v);
+						const y = top + i * 60;
+						box(w + 8, 4, Math.max(d + 8, 156 * scale), 0, y, 0, graphite, 3);
+						for (const x of [-48, 48])
+							box(6, 6, 34, x * scale, y + 4, 0, rubber);
+
+						const edge = Math.max(94, 92 * scale);
+						// Retention bridges support the lead where it folds over the tray.
+						for (const height of [y, 23]) {
+							box(14, 6, edge - 72, 0, height, -(edge + 76) / 2, rubber);
+							box(10, 7, 7, 0, height, -edge, trim);
+						}
+					});
+					box(w + 8, 4, d + 8, 0, 23, 0, graphite);
+					for (const x of [-w / 2 - 2, w / 2 + 2])
+						for (const z of [-d / 2 - 2, d / 2 + 2]) {
+							cylinder(3, high, x, high / 2, z, silver);
+							cylinder(4, 3, x, high, z, rubber);
+						}
+					for (const x of [-14, 14]) box(9, 6, 14, x, 23, -86, rubber);
+					for (const slot of layout.bay.placed.values()) {
+						const rise = (h - slot.height) / 2 + slot.h;
+						if (rise > 0)
+							box(
+								slot.width * 0.74,
+								rise,
+								slot.length * 0.74,
+								slot.x,
+								25 + rise / 2,
+								-slot.y,
+								rubber,
+							);
+					}
+					if (parts.some((p) => p.kind === "Camera"))
+						box(46, 12, 56, 0, -5, -82, graphite);
+				}
 				if (wing) {
 					if (platform === "Flying wing" || platform === "Tailsitter") {
 						for (const side of [-1, 1]) {
@@ -164,21 +295,6 @@ function assembly(parts: Part[], platform: string) {
 							-m.y,
 						).material.side = T.DoubleSide;
 					}
-					const length = Math.hypot(m.x, m.y);
-					const angle = Math.atan2(m.y, m.x);
-					box(length, 20, 28, m.x / 2, 0, -m.y / 2, graphite, 6).rotation.y =
-						angle;
-					box(
-						length * 0.8,
-						3,
-						18,
-						m.x * 0.55,
-						10,
-						-m.y * 0.55,
-						silver,
-					).rotation.y = angle;
-					box(11, 23, 30, m.x * 0.77, 0, -m.y * 0.77, trim).rotation.y = angle;
-					cylinder(24, 14, m.x, 0, -m.y, graphite);
 					cylinder(9, 28, m.x, -20, -m.y, rubber);
 				}
 				if (platform === "FPV quad") {
@@ -186,7 +302,7 @@ function assembly(parts: Part[], platform: string) {
 					break;
 				}
 				box(112, 36, 160, 0, -4, 0, graphite, 14);
-				box(119, 18, 149, 0, 16, 0, paint, 9);
+				box(w, 6, d, 0, 17, 0, paint, 2);
 				for (const side of [-1, 1]) {
 					box(10, 12, 173, side * 65, -74, 0, graphite, 5);
 					for (const end of [-1, 1]) {
@@ -200,10 +316,9 @@ function assembly(parts: Part[], platform: string) {
 				break;
 			case "Battery":
 				group.position.y = index * 46;
-				if (part.ah)
-					group.scale.setScalar(
-						Math.min(1.4, Math.max(0.42, Math.cbrt(part.ah / 4))),
-					);
+				group.scale.setScalar(packScale(part));
+				if (layout.frame)
+					group.position.y = top + 2 + index * 60 - 20 * group.scale.y;
 				box(16, 10, 11, 0, 40, -79, 0xf4b733);
 				for (const x of [-4, 4])
 					cylinder(2, 6, x, 40, -86, gold).rotation.x = 1.57;
@@ -212,7 +327,7 @@ function assembly(parts: Part[], platform: string) {
 				for (let i = 0; i < 4; i++) box(6, 2, 3, i * 10 - 15, 59, 66, trim);
 				break;
 			case "Controller":
-				group.position.y = 68 + index * 22;
+				group.position.y = 34 + index * 22;
 				if (part.name.startsWith("Air Brushless FC 5IN1")) {
 					box(27, 1.6, 27, 0, 0, 0, rubber).rotation.y = Math.PI / 4;
 					for (const side of [-1, 1]) {
@@ -357,21 +472,14 @@ function assembly(parts: Part[], platform: string) {
 				break;
 			}
 			case "Load": {
-				const m = role === "ESC" ? motors[index] : null;
-				if (m) {
-					group.position.set(m.x * 0.65, 16 + m.z, -m.y * 0.65);
-					group.rotation.y = Math.atan2(m.y, m.x);
-				} else {
-					group.position.set(
-						((slot % 3) - 1) * 37,
-						29 + Math.floor(slot / 9) * 34,
-						Math.floor((slot % 9) / 3) * 46 - 46,
-					);
-					slot++;
-				}
+				const pad = layout.pads.get(part.id),
+					mount = pad ?? layout.deck.get(part.id);
+				if (mount)
+					group.position.set(mount.x, mount.h + (pad ? 2 : 0), -mount.y);
+				if (pad) group.rotation.y = pad.angle;
 				switch (role) {
 					case "ESC":
-						pcb(/4.in.1/i.test(part.name) ? 44 : 32, 19);
+						pcb(/4[ -]?in[ -]?1/i.test(part.name) ? 44 : 32, 19);
 						for (const x of [-8, 0, 8]) box(6, 3, 10, x, 5, 0, graphite);
 						break;
 					case "Navigation":
@@ -440,11 +548,37 @@ function assembly(parts: Part[], platform: string) {
 				}
 			}
 		}
+		const slot = layout.bay.placed.get(part.id);
+		if (slot) {
+			// Fit the generic mesh to the envelope used by the packer, never to leftover space.
+			group.position.set(0, 0, 0);
+			group.scale.setScalar(1);
+			const bounds = new T.Box3().setFromObject(group);
+			const center = bounds.getCenter(new T.Vector3()),
+				size = bounds.getSize(new T.Vector3());
+			group.scale.set(
+				slot.width / size.x,
+				slot.height / size.y,
+				slot.length / size.z,
+			);
+			group.position
+				.set(slot.x, 25 + h / 2 + slot.h, -slot.y)
+				.sub(center.multiply(group.scale));
+		} else if (layout.frame && layout.bay.unplaced.has(part.id)) {
+			group.userData.unplaced = true;
+			group.position.set(
+				((staged.indexOf(part.id) % 6) - 2.5) * 75,
+				120 + Math.floor(staged.indexOf(part.id) / 6) * 50,
+				130,
+			);
+		}
 	}
 	return body;
 }
 
 type Props = {
+	capture?: (image: string) => void;
+	cg?: number[] | null;
 	connections?: import("./model").Project["connections"];
 	preview?: boolean;
 	platform: string;
@@ -455,6 +589,24 @@ type Props = {
 	active: string;
 };
 export default function Orbit(props: Props) {
+	const [view, viewAs] = useState("Standard");
+	const [slice, cut] = useState(0);
+	const [step, setStep] = useState(0);
+	const [playing, play] = useState(false);
+	const [cad, setCad] = useState<{ id: string; geometry: T.BufferGeometry }>();
+	const [cadError, error] = useState("");
+	const [isolate, solo] = useState("");
+	const stage = view === "Sequence" ? step : 5;
+	useEffect(() => {
+		if (!playing || view !== "Sequence") return;
+		if (step >= 4) {
+			play(false);
+			return;
+		}
+		const timer = setTimeout(() => setStep((i) => Math.min(i + 1, 4)), 2000);
+		return () => clearTimeout(timer);
+	}, [step, playing, view]);
+	useEffect(() => () => cad?.geometry.dispose(), [cad]);
 	const [spread, explode] = useState(false),
 		[labels, label] = useState("Off"),
 		[wires, wire] = useState(true),
@@ -462,8 +614,16 @@ export default function Orbit(props: Props) {
 	const tags = useRef<HTMLDivElement>(null);
 	const animate = useRef((_open: boolean) => {});
 	const canvas = useRef<HTMLCanvasElement>(null);
-	const latest = useRef({ ...props, spread, wires });
-	latest.current = { ...props, spread, wires };
+	const latest = useRef({
+		...props,
+		spread,
+		wires,
+		view,
+		slice,
+		stage,
+		isolate,
+	});
+	latest.current = { ...props, spread, wires, view, slice, stage, isolate };
 	const refresh = useRef(() => {});
 	const { parts, zoom, active, platform } = props;
 	useEffect(() => {
@@ -482,12 +642,41 @@ export default function Orbit(props: Props) {
 		}
 		const scene = new T.Scene(),
 			camera = new T.OrthographicCamera(-1, 1, 1, -1, 1, 100000);
-		const body = assembly(displayParts(parts), platform);
+		const shown = displayParts(parts);
+		const mountsForBuild = mounts(
+			shown,
+			platform,
+			props.connections,
+			displayScale(parts, shown),
+		);
+		const body = assembly(shown, platform, mountsForBuild);
+		if (cad) {
+			const target = body.children.find((x) => x.userData.id === cad.id);
+			if (target) {
+				const local = target.worldToLocal(
+					new T.Box3().setFromObject(target).getCenter(new T.Vector3()),
+				);
+				target.traverse((child) => {
+					if (child instanceof T.Mesh) {
+						child.geometry.dispose();
+						child.material.dispose();
+					}
+				});
+				target.clear();
+				const replacement = new T.Mesh(
+					cad.geometry.clone(),
+					new T.MeshStandardMaterial({ color: 0xacb4bd, side: T.DoubleSide }),
+				);
+				replacement.position.copy(local);
+				replacement.scale.setScalar(displayScale(parts, shown));
+				target.add(replacement);
+			}
+		}
 		scene.add(body, new T.HemisphereLight(0xffffff, 0x9da9ba, 2));
 		const key = new T.DirectionalLight(0xfff6ea, 2.7);
 		key.position.set(-4, 7, -3);
 		scene.add(key);
-		if (props.preview && body.children[0]) {
+		if (props.preview && parts.length === 1 && body.children[0]) {
 			const g = body.children[0];
 			g.position.sub(new T.Box3().setFromObject(g).getCenter(new T.Vector3()));
 		}
@@ -534,18 +723,41 @@ export default function Orbit(props: Props) {
 					offset.y = dist * 0.5;
 					break;
 				case "Load":
-					offset.set(origin.x * 0.85, -dist * 0.1, origin.z * 0.85);
+					{
+						const loads = parts.filter((x) => x.kind === "Load");
+						const index = loads.indexOf(part);
+						const lane = index - (loads.length - 1) / 2;
+						offset.set(
+							lane * Math.min(56, (2 * dist) / loads.length) - origin.x,
+							dist * (index % 2 ? 0.06 : -0.19),
+							origin.z * 0.45,
+						);
+					}
 					break;
 			}
 			return { group, origin, base, offset };
 		});
 		const byId = new Map(entries.map((v) => [v.group.userData.id, v]));
+		const section = new T.Plane(new T.Vector3(-1, 0, 0), 0);
+		renderer.localClippingEnabled = true;
+		const cgMarker = new T.Mesh(
+			new T.SphereGeometry(radius * 0.03),
+			new T.MeshBasicMaterial({ color: 0xffb347, depthTest: false }),
+		);
+		cgMarker.renderOrder = 20;
+		scene.add(cgMarker);
 		const cover = new T.Group();
 		const frame = parts.find((v) => v.kind === "Frame");
 		if (frame && !props.preview && scheme(platform) === "rotor") {
 			cover.userData.id = frame.id;
 			const shell = new T.Mesh(
-				new RoundedBoxGeometry(120, 76, 181, 5, 25),
+				new RoundedBoxGeometry(
+					mountsForBuild.bay.bounds.width + 8,
+					mountsForBuild.bay.bounds.height + 6,
+					mountsForBuild.bay.bounds.length + 8,
+					3,
+					3,
+				),
 				new T.MeshStandardMaterial({
 					color: 0xbfc4cc,
 					roughness: 0.38,
@@ -559,75 +771,128 @@ export default function Orbit(props: Props) {
 						new RoundedBoxGeometry(22, 2, 4, 1, 1),
 						new T.MeshStandardMaterial({ color: 0x202124 }),
 					);
-					vent.position.set(side * 28, 38, 16 + j * 7);
+					vent.position.set(
+						side * 16,
+						(mountsForBuild.bay.bounds.height + 6) / 2,
+						-18 + j * 7,
+					);
 					cover.add(vent);
 				}
 			body.add(cover);
 		}
 		const harness = new T.Group();
 		body.add(harness);
-		const cables = paths({ parts, connections: props.connections }).links.map(
-			(edge) => {
+		for (const { edge, tracks, phase } of mountsForBuild.cables)
+			for (const path of tracks) {
 				const start = byId.get(edge.from.id),
 					end = byId.get(edge.to.id);
 				const bundle = new T.Group();
 				bundle.userData.edge = edge;
 				harness.add(bundle);
 				const material = new T.MeshStandardMaterial({
-					color: edge.signal ? 0x5fbdea : 0xf06b54,
+					color: phase ? 0xbd9976 : edge.signal ? 0x5fbdea : 0xf06b54,
 				});
 				const tube = new T.Mesh(new T.BufferGeometry(), material);
 				bundle.add(tube);
 				const plugs = [0, 1].map(() => {
 					const plug = new T.Mesh(
-						new T.SphereGeometry(3, 10, 8),
+						new RoundedBoxGeometry(
+							phase ? 3 : 6,
+							phase ? 3 : 4,
+							phase ? 4 : 7,
+							2,
+							0.8,
+						),
 						new T.MeshStandardMaterial({ color: 0xf5c660 }),
 					);
 					bundle.add(plug);
 					return plug;
 				});
-				return { tube, plugs, start, end, edge };
-			},
-		);
-		const progress = { value: latest.current.spread ? 1 : 0 };
-		function layout() {
-			const t = progress.value;
-			cover.position.y = 48 + t * (radius * 0.73 + 84);
-			cover.visible = t < 0.96;
-			for (const { group, origin, offset } of entries)
-				group.position.copy(origin).addScaledVector(offset, t);
-			for (const { tube, plugs, start, end, edge } of cables) {
 				if (!start || !end) continue;
-				const a = start.base.clone().addScaledVector(start.offset, t),
-					b = end.base.clone().addScaledVector(end.offset, t);
-				// Socket centers follow the forward-up 6C drawing. Other endpoints are schematic.
-				if (edge.label === "1S input") b.add(new T.Vector3(6, 1, 10));
-				if (edge.label === "POWER") b.add(new T.Vector3(13, 8, 0));
-				if (edge.label === "MAIN") a.add(new T.Vector3(-10, 8, 35));
-				if (edge.label === "GPS1") a.add(new T.Vector3(13, 8, 14));
-				if (edge.label === "TELEM1") a.add(new T.Vector3(13, 8, 21));
-				const lift = new T.Vector3(
-					edge.signal ? 12 : -12,
-					edge.signal ? 42 : 22,
-					0,
+				const points = path.map((p) => new T.Vector3(p.x, p.h, -p.y));
+				function terminal(entry: (typeof entries)[number], part: Part) {
+					if (mountsForBuild.branches.has(part.id)) return [];
+					if (mountsForBuild.bay.outside.has(part.id)) return [];
+					if (mountsForBuild.deck.has(part.id)) return [entry.base.clone()];
+					if (part.kind === "Battery") {
+						const battery = entry.group;
+						const scale = battery.scale.y;
+						const y = battery.position.y + 40 * scale;
+						const front = -Math.max(94, 92 * scale);
+						return [
+							new T.Vector3(0, y, -85 * scale),
+							new T.Vector3(0, y, front),
+							new T.Vector3(0, 14, front),
+							new T.Vector3(0, 14, -68),
+						];
+					}
+					if (part.kind === "Camera")
+						return [
+							entry.base.clone().add(new T.Vector3(0, 5, 17)),
+							new T.Vector3(0, 0, -68),
+						];
+					if (part.kind === "Controller") {
+						const pt = entry.base.clone();
+						pt.x += edge.signal ? 14 : -14;
+						return [
+							pt,
+							new T.Vector3(pt.x, pt.y, -88),
+							new T.Vector3(pt.x, 14, -88),
+						];
+					}
+					return [entry.base.clone()];
+				}
+				points.unshift(...terminal(start, edge.from));
+				points.push(...terminal(end, edge.to).reverse());
+				const clean = points.filter(
+					(p, i) => !i || p.distanceTo(points[i - 1]) > 0.1,
 				);
-				const curve = new T.CubicBezierCurve3(
-					a,
-					a.clone().add(lift),
-					b.clone().add(lift),
-					b,
-				);
+				if (clean.length < 2) {
+					bundle.visible = false;
+					continue;
+				}
+				// Round each corner locally, without bowing out into a propeller arc.
+				const curve = new T.CurvePath<T.Vector3>();
+				let prev = clean[0];
+				for (let i = 1; i < clean.length - 1; i++) {
+					const p = clean[i],
+						next = clean[i + 1];
+					const r = Math.min(
+						7,
+						prev.distanceTo(p) * 0.35,
+						next.distanceTo(p) * 0.35,
+					);
+					const before = p.clone().lerp(prev, r / prev.distanceTo(p));
+					const after = p.clone().lerp(next, r / next.distanceTo(p));
+					curve.add(new T.LineCurve3(prev, before));
+					curve.add(new T.QuadraticBezierCurve3(before, p, after));
+					prev = after;
+				}
+				const last = clean[clean.length - 1];
+				curve.add(new T.LineCurve3(prev, last));
 				tube.geometry.dispose();
 				tube.geometry = new T.TubeGeometry(
 					curve,
-					18,
-					edge.signal ? 1.5 : 2,
-					6,
+					Math.max(6, clean.length * 9),
+					phase ? 1.55 : edge.signal ? 1.4 : 2,
+					7,
 					false,
 				);
-				plugs[0].position.copy(a);
-				plugs[1].position.copy(b);
+				plugs[0].position.copy(clean[0]);
+				plugs[1].position.copy(last);
+				plugs[0].lookAt(clean[1]);
+				plugs[1].lookAt(clean[clean.length - 2]);
 			}
+		const progress = { value: latest.current.spread ? 1 : 0 };
+		function layout() {
+			const t = progress.value;
+			cover.position.y =
+				25 + mountsForBuild.bay.bounds.height / 2 + t * (radius * 0.73 + 84);
+			for (const { group, origin, offset } of entries) {
+				group.position.copy(origin).addScaledVector(offset, t);
+				if (group.userData.unplaced) group.visible = t > 0.25;
+			}
+			harness.position.y = frame ? -Math.max(120, radius * 0.42) * 0.52 * t : 0;
 			draw();
 		}
 		let over = "";
@@ -642,14 +907,51 @@ export default function Orbit(props: Props) {
 			camera.bottom = -h;
 			camera.zoom = latest.current.zoom / 100;
 			camera.updateProjectionMatrix();
+			const { view, slice, stage, isolate, cg } = latest.current;
+			const isolated = view === "Isolate" && byId.has(isolate);
+			section.constant = (radius * slice) / 100;
+			cgMarker.visible = view === "CG" && !!cg;
+			if (cg)
+				cgMarker.position
+					.set(cg[0], cg[2], -cg[1])
+					.multiplyScalar(displayScale(parts, shown));
+			for (const [i, { group }] of entries.entries()) {
+				group.visible = isolated
+					? group.userData.id === isolate
+					: phase(parts[i]) <= stage &&
+						(!group.userData.unplaced || progress.value > 0.25);
+			}
 			for (const group of body.children) {
 				const lit = group.userData.id === (over || latest.current.active);
+				group.traverse((child) => {
+					if (!(child instanceof T.Mesh)) return;
+					const ghost = view === "Transparent" && !lit;
+					const m = child.material;
+					if (m.userData.alpha === undefined) {
+						m.userData.alpha = m.opacity;
+						m.userData.blend = m.transparent;
+						m.userData.depth = m.depthWrite;
+					}
+					m.opacity = ghost ? 0.24 : m.userData.alpha;
+					m.transparent = ghost || m.userData.blend;
+					m.depthWrite = ghost ? false : m.userData.depth;
+					if ((m.clippingPlanes !== null) !== (view === "Section")) {
+						m.clippingPlanes = view === "Section" ? [section] : null;
+						m.needsUpdate = true;
+					}
+				});
 				for (const child of group.children) {
 					if (child instanceof T.Mesh)
 						child.material.emissive.setHex(lit ? 0x155546 : 0);
 				}
 			}
-			harness.visible = latest.current.wires;
+			harness.visible =
+				latest.current.wires && !!frame && !isolated && stage >= 3;
+			cover.visible =
+				!latest.current.wires &&
+				progress.value < 0.96 &&
+				!isolated &&
+				stage === 5;
 			renderer.render(scene, camera);
 			const width = el.clientWidth,
 				height = el.clientHeight;
@@ -657,6 +959,11 @@ export default function Orbit(props: Props) {
 				.flatMap(({ base, offset }, i) => {
 					const tag = tags.current?.children[i] as HTMLElement | undefined;
 					if (!tag || tag.hidden) return [];
+					if (!entries[i].group.visible) {
+						tag.style.visibility = "hidden";
+						return [];
+					}
+					tag.style.visibility = "";
 					const pt = base
 						.clone()
 						.addScaledVector(offset, progress.value)
@@ -772,15 +1079,18 @@ export default function Orbit(props: Props) {
 					obj.material.dispose();
 				}
 			});
+			cgMarker.geometry.dispose();
+			cgMarker.material.dispose();
 			renderer.dispose();
 		};
-	}, [parts, platform, props.preview, props.connections]);
+	}, [parts, platform, props.preview, props.connections, cad]);
 	useEffect(() => {
 		animate.current(spread);
 	}, [spread]);
 	useEffect(() => {
-		if (zoom || active || labels || wires) refresh.current();
-	}, [zoom, active, wires, labels]);
+		if (zoom || active || labels || wires || view || slice || stage || isolate)
+			refresh.current();
+	}, [zoom, active, wires, labels, view, slice, stage, isolate]);
 	return (
 		<>
 			<canvas
@@ -820,6 +1130,44 @@ export default function Orbit(props: Props) {
 						})}
 					</div>
 					<div className="rig">
+						{props.capture && (
+							<button
+								type="button"
+								title="Capture current view for report"
+								onClick={() => {
+									if (canvas.current) {
+										refresh.current();
+										canvas.current.toBlob(
+											(blob) =>
+												props.capture?.(blob ? URL.createObjectURL(blob) : ""),
+											"image/png",
+										);
+									}
+								}}
+							>
+								Capture
+							</button>
+						)}
+						<select
+							aria-label="Inspection view"
+							title="Choose an assembly inspection mode"
+							value={view}
+							onChange={(e) => {
+								viewAs(e.target.value);
+								solo(active);
+								play(false);
+								setStep(0);
+								if (e.target.value === "Sequence") explode(false);
+							}}
+						>
+							<option>Standard</option>
+							<option>Transparent</option>
+							<option>Section</option>
+							<option>Isolate</option>
+							<option>CG</option>
+							<option>Sequence</option>
+							<option>CAD</option>
+						</select>
 						<button
 							type="button"
 							title="Assembled"
@@ -851,6 +1199,7 @@ export default function Orbit(props: Props) {
 							<Tags />
 							<select
 								aria-label="Part labels"
+								title="Label components by function"
 								value={labels}
 								onChange={(e) => label(e.target.value)}
 							>
@@ -861,6 +1210,131 @@ export default function Orbit(props: Props) {
 							</select>
 						</label>
 					</div>
+					{view !== "Standard" && (
+						<div className="inspectTools">
+							{view === "Section" && (
+								<label>
+									Section X{" "}
+									<input
+										type="range"
+										min="-100"
+										max="100"
+										value={slice}
+										onChange={(e) => cut(Number(e.target.value))}
+									/>
+								</label>
+							)}
+							{view === "Transparent" && "Hover or select to highlight"}
+							{view === "Isolate" && (
+								<select
+									aria-label="Isolated component"
+									value={isolate}
+									onChange={(e) => solo(e.target.value)}
+								>
+									<option value="">Select component</option>
+									{parts.map((v) => (
+										<option key={v.id} value={v.id}>
+											{nameOf(v, parts)}
+										</option>
+									))}
+								</select>
+							)}
+							{view === "CG" &&
+								(props.cg
+									? "Gold marker - calculated CG, project coordinates"
+									: "CG needs all individual masses")}
+							{view === "Sequence" && (
+								<>
+									<button
+										type="button"
+										onClick={() => {
+											if (step >= 4) setStep(0);
+											play(!playing);
+										}}
+									>
+										{playing ? "Pause" : step === 4 ? "Restart" : "Play"}
+									</button>
+									<select
+										aria-label="Assembly stage"
+										value={step}
+										onChange={(e) => {
+											play(false);
+											setStep(Number(e.target.value));
+										}}
+									>
+										{phases.map(([name], i) => (
+											<option key={name} value={i}>
+												{i + 1}. {name}
+											</option>
+										))}
+									</select>
+									<small>{phases[step][1]}</small>
+								</>
+							)}
+							{view === "CAD" && (
+								<>
+									{active ? (
+										<label>
+											Preview binary STL in mm for{" "}
+											{parts.find((v) => v.id === active)?.name} (local view
+											only)
+											<input
+												type="file"
+												accept=".stl"
+												onChange={async (e) => {
+													const file = e.currentTarget.files?.[0];
+													e.currentTarget.value = "";
+													if (!file) return;
+													try {
+														if (file.size > 5000000 || file.size < 134)
+															throw Error();
+														const buf = await file.arrayBuffer();
+														if (
+															new DataView(buf).getUint32(80, true) * 50 +
+																84 !==
+															buf.byteLength
+														)
+															throw Error();
+														const geometry = new STLLoader().parse(buf);
+														geometry.computeBoundingSphere();
+														const size = geometry.boundingSphere?.radius;
+														if (!size || size > 5000) {
+															geometry.dispose();
+															throw Error();
+														}
+														geometry.center().rotateX(-Math.PI / 2);
+														setCad({ id: active, geometry });
+														error("");
+													} catch {
+														error(
+															"Choose a valid binary STL in millimeters, under 5 MB.",
+														);
+													}
+												}}
+											/>
+										</label>
+									) : (
+										"Select a component to preview a local manufacturer STL."
+									)}
+									{cad && (
+										<button type="button" onClick={() => setCad(undefined)}>
+											Clear CAD
+										</button>
+									)}
+									{cadError && <span role="alert">{cadError}</span>}
+								</>
+							)}
+							<button
+								type="button"
+								onClick={() => {
+									play(false);
+									viewAs("Standard");
+								}}
+							>
+								Done
+							</button>
+						</div>
+					)}
 					{edge && <Connection edge={edge} close={() => inspect(undefined)} />}
 				</>
 			)}

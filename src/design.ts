@@ -1,3 +1,5 @@
+import { envelope } from "./bay.ts";
+import { parseBrief } from "./brief.ts";
 import {
 	category,
 	placement,
@@ -6,8 +8,27 @@ import {
 	roleOf,
 	scheme,
 } from "./directory.ts";
+import { lightXL5, xl5 } from "./fpv.ts";
 import { catalog, make, type Part, project, referenceParts } from "./model.ts";
+import { along, sharedEsc, spar } from "./mounts.ts";
+import { recommend } from "./recommend.ts";
 
+// Only single variants with unambiguous dimensions or ratings in the local listing.
+const directorySpecs = new Map<string, Part["spec"]>([
+	[
+		"LAVA 4S 850mAh LiPo Battery",
+		{ cells: 4, length: 58, width: 30, height: 30 },
+	],
+	["1505 4600KV Brushless Motor", { kv: 4600, shaft: 1.5 }],
+	[
+		"RP1 V2 ExpressLRS 2.4ghz Nano Receiver",
+		{ length: 13, width: 11, height: 3 },
+	],
+	[
+		"Tekko32 F4 4in1 50A ESC(AM32)",
+		{ length: 48, width: 37, height: 6, mount: 30.5 },
+	],
+]);
 export const inventory = [
 	...catalog,
 	...referenceParts,
@@ -16,6 +37,9 @@ export const inventory = [
 			role: d.role,
 			origin: "Directory",
 			...ratings(d.name, d.role),
+			...(directorySpecs.has(d.name)
+				? { spec: directorySpecs.get(d.name) }
+				: {}),
 		}),
 	),
 ];
@@ -39,8 +63,9 @@ const types: [RegExp, string][] = [
 	[/hexa|six.?rotor|6.?motor/, "Hexacopter"],
 	[/tri.?copter/, "Tricopter"],
 	[/bicopter/, "Bicopter"],
-	[/cinewhoop|whoop/, "Cinewhoop"],
-	[/fpv|freestyle|rac(e|ing)/, "FPV quad"],
+	[/cinewhoop|whoop|pavo20/, "Cinewhoop"],
+	[/heavy.lift|cinelifter/, "Quadcopter"],
+	[/fpv|freestyle|rac(e|ing)|nazgul|cinelr/, "FPV quad"],
 ];
 export function infer(text: string) {
 	const q = text.toLowerCase();
@@ -57,11 +82,15 @@ const features: [RegExp, string, string][] = [
 	[/thermal|infrared|heat|night vision/, "Camera", "Thermal imaging module"],
 	[/multispectral|crop|agricultur|ndvi/, "Camera", "Multispectral camera"],
 	[
-		/camera|video|photo|cinema|film|record|footage|picture|inspection|survey|mapping|photogrammetr|follow me/,
+		/camera|video|photo|cinema|cinelifter|film|record|footage|picture|inspection|survey|mapping|photogrammetr|follow me/,
 		"Camera",
 		"Stabilized RGB camera",
 	],
-	[/gimbal|smooth|stabiliz|cinema/, "Actuator", "Three-axis camera gimbal"],
+	[
+		/gimbal|smooth|stabiliz|cinema|cinelifter/,
+		"Actuator",
+		"Three-axis camera gimbal",
+	],
 	[
 		/vision|object detection|\bai\b|image processing/,
 		"Compute",
@@ -95,7 +124,7 @@ const features: [RegExp, string, string][] = [
 	[/companion|raspberry|python|autonom|ros 2/, "Compute", "Companion computer"],
 	[/redundan|backup battery/, "Power module", "Isolated backup supply"],
 	[/loudspeaker|speaker|audio/, "Load", "Audio module"],
-	[/payload|cargo|delivery/, "Mechanical", "Cargo enclosure"],
+	[/cargo|delivery/, "Mechanical", "Cargo enclosure"],
 	[
 		/compass|magnetometer/,
 		"Sensor",
@@ -127,7 +156,10 @@ export function propose(text: string, type: string, n: number) {
 			),
 		normalized = ` ${norm(q.replace(/omit-\w+/g, ""))} `;
 	const lines: Line[] = [];
-	const fpv = /fpv|whoop|freestyle|racing/.test(q) || /FPV|whoop/.test(type);
+	const fpv =
+		scheme(type) === "rotor" &&
+		!/heavy.lift|cinelifter/.test(q) &&
+		(/fpv|whoop|freestyle|racing/.test(q) || /FPV|whoop/.test(type));
 	const wing = scheme(type) === "wing",
 		rover = type === "Ground rover",
 		sub = type === "Underwater ROV";
@@ -240,17 +272,24 @@ export function propose(text: string, type: string, n: number) {
 		);
 	if (
 		!sub &&
-		!fpv &&
+		(!fpv || /\bgps\b/.test(q)) &&
 		!/indoor|omit-gps|no gps|gps.denied|rtk|mapping|survey/.test(q)
 	)
 		need("Navigation", "M10 GPS");
 	if (fpv && !/omit-camera|omit-video/.test(q)) {
-		need("Camera", "BETAFPV C03");
-		need("Video transmitter", "Analog video transmitter");
+		const digital = /digital|dji|hdzero|walksnail/.test(q);
+		need("Camera", digital ? "Digital FPV camera" : "BETAFPV C03");
+		need(
+			"Video transmitter",
+			digital
+				? "Matched digital video transmitter"
+				: "Analog video transmitter",
+		);
 		need("Antenna", "Video antenna");
 	}
 	for (const [pattern, role, name] of features)
 		if (
+			!(fpv && !wing && /Stabilized RGB|Three-axis/.test(name)) &&
 			pattern.test(q.replace(/omit-\w+/g, "")) &&
 			!(role === "Camera" && /no camera|without (a )?camera/.test(q))
 		)
@@ -278,7 +317,8 @@ export function propose(text: string, type: string, n: number) {
 		} else if (
 			!size &&
 			(!battery || battery[1] === "1") &&
-			/indoor|whoop|air65|air75|65 ?mm|75 ?mm/.test(q)
+			/indoor|whoop|air65|air75|65 ?mm|75 ?mm/.test(q) &&
+			!/cinewhoop|pavo20/.test(q)
 		) {
 			const big = /air75|75 ?mm/.test(q),
 				race = /racing|race/.test(q);
@@ -359,27 +399,97 @@ export function propose(text: string, type: string, n: number) {
 		if (lines.some((l) => l.part.name === v.name)) continue;
 		if (existing) {
 			existing.part = v;
-			if (/4in1/i.test(v.name) && roleOf(v) === "ESC")
+			if (sharedEsc(v.name) && roleOf(v) === "ESC")
 				existing.count = Math.ceil(n / 4);
 		} else lines.push({ part: v, count: 1 });
 	}
-	for (const phrase of text
-		.replace(/\p{Cc}/gu, " ")
-		.split(/[,;+]|\band\b|\bwith\b/i)
-		.slice(1, 14)) {
-		const name = phrase
-			.trim()
-			.replace(/^(?:an? |the )/i, "")
-			.slice(0, 80);
-		if (
-			name.length > 2 &&
-			!features.some(([r]) => r.test(name.toLowerCase())) &&
-			!lines.some((l) => norm(l.part.name).includes(norm(name))) &&
-			!/^(?:no |without |under |over |\d+ |for )/i.test(name)
-		)
-			need("Load", name);
+	recommend(lines, text, type, n, explicit);
+	const chosen = lines.find((r) => r.part.kind === "Frame")?.part;
+	const constraint =
+		q.match(/\b(\d+(?:\.\d+)?)\s*a\s*(?:4.?in.?1\s*)?escs?\b/i) ??
+		q.match(/\bescs?\s*(?:rated|at|of|:)?\s*(\d+(?:\.\d+)?)\s*a\b/i);
+	const esc = lines.find((l) => roleOf(l.part) === "ESC");
+	if (
+		constraint &&
+		esc &&
+		!explicit.includes(esc.part) &&
+		Number(esc.part.name.match(/\b(\d+)\s*a\b/i)?.[1]) !== Number(constraint[1])
+	) {
+		const amps = Number(constraint[1]);
+		const match =
+			amps === 50 && n === 4 && fpv
+				? inventory.find((v) => v.name === "Tekko32 F4 4in1 50A ESC(AM32)")
+				: undefined;
+		esc.part =
+			match ?? make("Load", `${amps}A ESC`, { role: "ESC", origin: "Concept" });
+		esc.count = match ? 1 : n;
 	}
-	return lines;
+	if (
+		fpv &&
+		chosen?.name === "iFlight Nazgul ECO XL5 frame" &&
+		!explicit.length &&
+		!/thermal|infrared|night vision|multispectral|ndvi/.test(q) &&
+		(!capacity || [1200, 1400].includes(+capacity[1])) &&
+		(!constraint || Number(constraint[1]) === 55) &&
+		!/digital|dji|hdzero|walksnail|omit-camera|omit-video|dual batter/.test(q)
+	) {
+		const standard = (capacity?.[1] === "1200" ? lightXL5 : xl5).items.map(
+			(item) => ({
+				part: referenceParts.find((v) => v.name === item.name) as Part,
+				count: ["Motor", "Propeller"].includes(item.kind) ? 4 : 1,
+			}),
+		);
+		const additional = lines.filter(
+			({ part }) =>
+				![
+					"Airframe",
+					"Flight controller",
+					"Battery",
+					"ESC",
+					"Motor",
+					"Propeller",
+					"Distributor",
+					"Power module",
+					"Camera",
+					"Receiver",
+					"Video transmitter",
+					"Antenna",
+				].includes(roleOf(part)),
+		);
+		return [...standard, ...additional];
+	}
+
+	return resolveCatalog(lines, inventory);
+}
+export function resolveCatalog(lines: Line[], items: Part[]) {
+	return lines.map((r) => {
+		const target = r.part;
+		if (target.origin !== "Concept") return r;
+		const aliases: Record<string, string> = {
+			"BETAFPV 1505 4600 KV": "1505 4600KV Brushless Motor",
+			"4S 850 mAh LiPo LAVA": "LAVA 4S 850mAh LiPo Battery",
+			"iFlight Nazgul ECO XL5 frame": xl5.items[0].name,
+			"XING-E Pro 2207 1800 KV": "iFlight XING-E Pro 2207 1800 KV",
+			"Nazgul F5 propeller": "iFlight Nazgul F5 5.1 inch tri-blade",
+			"BLITZ E55 4in1 55A ESC": "iFlight BLITZ E55 4-in-1 55A ESC",
+			"6S 1400 mAh LiPo XT60": "Tattu R-Line V5 6S 1400 mAh XT60",
+			"Tekko32 F4 45A ESC": "Tekko32 F4 45A ESC (AM32)",
+		};
+		const name = Object.hasOwn(aliases, target.name)
+			? aliases[target.name]
+			: target.name;
+		const found = items.find(
+			(v) =>
+				v.origin !== "Synthetic" &&
+				v.origin !== "Concept" &&
+				roleOf(v) === roleOf(target) &&
+				norm(v.name) === norm(name) &&
+				(!target.spec?.cells || v.spec?.cells === target.spec.cells) &&
+				(!target.ah || v.ah === target.ah) &&
+				(!target.spec?.kv || v.spec?.kv === target.spec.kv),
+		);
+		return found ? { ...r, part: found } : r;
+	});
 }
 export function materialize(
 	lines: Line[],
@@ -388,11 +498,17 @@ export function materialize(
 	text: string,
 ) {
 	const parts: Part[] = [];
-	const wheelbase = lines.some((l) => l.part.name.startsWith("Air65 "))
-		? 65
-		: lines.some((l) => l.part.name.startsWith("Air75 "))
-			? 75
-			: undefined;
+	const wheelbase = lines.some((l) => l.part.name === xl5.items[0].name)
+		? xl5.span
+		: lines.some((l) => l.part.name === "Tarot 680 Pro frame")
+			? 680
+			: lines.some((l) => l.part.name === "Holybro X650 frame")
+				? 650
+				: lines.some((l) => l.part.name.startsWith("Air65 "))
+					? 65
+					: lines.some((l) => l.part.name.startsWith("Air75 "))
+						? 75
+						: undefined;
 	const radius = wheelbase
 		? wheelbase / 2
 		: Math.min(
@@ -412,10 +528,21 @@ export function materialize(
 				? placement(type, Math.max(1, n), i, radius)
 				: { x: 0, y: part.kind === "Camera" ? radius * 0.18 : 0, z: 0 };
 			if (roleOf(part) === "ESC") {
-				pos.x *= 0.65;
-				pos.y *= 0.65;
+				const pad = along(
+					spar(pos.x, pos.y, pos.z, scheme(type) === "wing"),
+					0.65,
+				);
+				pos.x = sharedEsc(part.name) ? 0 : pad.x;
+				pos.y = sharedEsc(part.name) ? 0 : pad.y;
 			}
-			parts.push({ ...part, ...pos, id: crypto.randomUUID(), from: null });
+			const box = envelope(part);
+			parts.push({
+				...part,
+				...(box ? { spec: { ...part.spec, ...box } } : {}),
+				...pos,
+				id: crypto.randomUUID(),
+				from: null,
+			});
 		}
 	}
 	const find = (role: string) => parts.filter((v) => roleOf(v) === role);
@@ -431,7 +558,10 @@ export function materialize(
 		if (v === fc)
 			v.from =
 				power?.id ??
-				(fc.name.startsWith("Air Brushless FC 5IN1") ? battery?.id : null);
+				(fc.name.startsWith("Air Brushless FC 5IN1") ||
+				fc.name === "iFlight BLITZ F7"
+					? battery?.id
+					: null);
 		if (role === "ESC") {
 			v.from = dist?.id ?? power?.id ?? battery?.id ?? null;
 			v.signal = fc?.id ?? null;
@@ -439,7 +569,7 @@ export function materialize(
 		if (role === "Motor") {
 			const index = find("Motor").indexOf(v);
 			const esc =
-				escs[0] && /4in1/i.test(escs[0].name)
+				escs[0] && sharedEsc(escs[0].name)
 					? escs[Math.floor(index / 4)]
 					: escs[index];
 			v.from =
@@ -466,6 +596,7 @@ export function materialize(
 		n,
 		airframe: type,
 		brief: text,
+		...parseBrief(text),
 		name:
 			text
 				.replace(/\p{Cc}/gu, " ")

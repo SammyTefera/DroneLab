@@ -40,6 +40,15 @@ export const connection = z.strictObject({
 	current: number.optional(),
 });
 export const instance = {
+	quotedAt: z.number().int().nonnegative().max(8640000000000000).optional(),
+	price: z
+		.number()
+		.nonnegative()
+		.max(1e7)
+		.multipleOf(0.01)
+		.nullable()
+		.optional(),
+	currency: z.enum(["USD", "EUR", "GBP"]).nullable().optional(),
 	alias: z.string().trim().max(80).optional(),
 	notes: text.optional(),
 	rotation: z.tuple([z.number(), z.number(), z.number()]).optional(),
@@ -53,6 +62,13 @@ export const instance = {
 		.optional(),
 	spec: z
 		.strictObject({
+			bay: z.strictObject({
+				width: positive.max(5000),
+				length: positive.max(5000),
+				height: positive.max(5000),
+				gap: number.max(500),
+				internalBattery: z.boolean().optional(),
+			}),
 			length: positive,
 			width: positive,
 			height: positive,
@@ -110,6 +126,43 @@ export const observation = z.strictObject({
 	measured: z.number().min(-1e10).max(1e10),
 });
 export const metadata = {
+	scenario: z
+		.strictObject({
+			payload: number.max(1e6),
+			aux: number,
+			wind: z.number().min(-200).max(200),
+			arm: positive.max(10000),
+			factor: positive.max(100),
+			motorLoss: number,
+			motorR: number,
+			escLoss: number,
+			escR: number,
+			packR: number,
+		})
+		.partial()
+		.optional(),
+	designNotes: z.array(text).max(20).optional(),
+	requirements: z
+		.array(
+			z.strictObject({
+				metric: z.enum([
+					"capacity",
+					"cells",
+					"voltage",
+					"kv",
+					"esc",
+					"energy",
+					"cost",
+					"duration",
+					"range",
+					"payload",
+				]),
+				op: z.enum(["gt", "gte", "lt", "lte", "eq"]),
+				value: number,
+			}),
+		)
+		.max(32)
+		.optional(),
 	dataset: dataset.optional(),
 	schemaVersion: z.literal(2).optional(),
 	description: text.optional(),

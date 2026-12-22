@@ -132,9 +132,8 @@
 	margin: 3px;
 }
 .create-kit {
-	position: sticky;
-	bottom: 0;
-	box-shadow: 0 14px 0 var(--bg);
+	flex: none;
+	margin-top: 12px;
 	width: 100%;
 }
 @media (max-width: 950px) {
@@ -165,4 +164,114 @@
 
 .kit a:hover {
 	text-decoration: underline;
+}
+
+.stack-line .selection-spec,
+.kit .selection-spec {
+	grid-column: 1 / -1;
+	color: var(--soft);
+	font-size: 12px;
+	line-height: 1.5;
+	overflow-wrap: anywhere;
+	padding-bottom: 5px;
+}
+.kit .selection-spec {
+	grid-column: 2 / -1;
+}
+.kit .line a {
+	grid-column: 2 / -1;
+}
+
+dialog.plan-modal[open] {
+	display: flex;
+	flex-direction: column;
+	overflow: hidden;
+	max-height: 92dvh;
+}
+.plan-modal .proposal {
+	overflow: auto;
+	overscroll-behavior: contain;
+	min-height: 0;
+	padding-inline: 3px 10px;
+}
+.plan-modal > form,
+.plan-modal > .row {
+	flex: none;
+}
+
+.plan-modal .suggestedPart {
+	display: grid;
+	gap: 5px;
+	padding: 13px 0;
+	border-bottom: 1px solid var(--line);
+}
+.plan-modal .suggestedPart strong {
+	font-size: 14px;
+	overflow-wrap: anywhere;
+}
+.suggestedPart :is(small, span) {
+	color: var(--soft);
+	font-size: 12px;
+	line-height: 1.45;
+}
+.buildLimits section {
+	border-top: 1px solid var(--line);
+	padding: 12px 0;
+}
+dialog .buildLimits section > button[type="button"] {
+	display: block;
+	white-space: normal;
+	text-align: left;
+	height: auto;
+	line-height: 1.5;
+}
+.buildLimits .row {
+	justify-content: space-between;
+}
+.buildLimits select {
+	max-width: 100%;
+}
+@media (max-width: 650px) {
+	.app .title:has(.limitsButton) .tag {
+		display: none;
+	}
+	.app .title .limitsButton {
+		padding-inline: 6px;
+	}
+}
+
+dialog .buildLimits section {
+	display: block;
+}
+.buildLimits section .row {
+	width: 100%;
+	align-items: center;
+	gap: 8px;
+}
+dialog .buildLimits section .row strong {
+	width: auto;
+	line-height: 1.4;
+}
+dialog .buildLimits section > button[type="button"] {
+	width: 100%;
+	margin-top: 6px;
+	background: var(--wash);
+	text-align: left;
+	overflow-wrap: anywhere;
+	padding: 10px;
+}
+
+.bayReview {
+	padding: 12px 0;
+	border-bottom: 1px solid var(--line);
+}
+.bayReview summary {
+	cursor: pointer;
+	font-weight: 600;
+}
+.bayReview ol {
+	font-size: 12px;
+	line-height: 1.65;
+	padding-left: 21px;
+	overflow-wrap: anywhere;
 }

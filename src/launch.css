@@ -1,0 +1,165 @@
+.drawingSheet > svg {
+	width: 100%;
+	height: auto;
+	display: block;
+	margin: 12px 0;
+	max-height: max(240px, calc(100dvh - 285px));
+	break-inside: avoid;
+}
+@media print {
+	.drawingSheet button {
+		display: none;
+	}
+}
+.plates .drawingSheet svg.projectSketch {
+	max-width: none;
+	width: 100%;
+	height: 100%;
+}
+.drawingSheet {
+	scroll-margin-top: 12px;
+}
+
+.drawingSheet .projectSketch {
+	max-height: none;
+}
+@media print {
+	.plates .drawingSheet svg {
+		height: auto;
+		max-height: none;
+	}
+}
+#home .launchIntro {
+	text-align: center;
+	line-height: 1.55;
+	margin: -12px auto 23px;
+	opacity: 0.82;
+	text-wrap: balance;
+}
+#home .launchButtons,
+.launchBar,
+.pocket {
+	display: flex;
+	gap: 10px;
+	align-items: center;
+	justify-content: center;
+	flex-wrap: wrap;
+}
+#home .launchButtons {
+	margin: 20px auto 0;
+}
+#home .launchButtons button,
+#home .launchDialog button {
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+	gap: 8px;
+	color: inherit;
+	background: color-mix(in srgb, currentColor 5%, transparent);
+	border: 1px solid color-mix(in srgb, currentColor 20%, transparent);
+	border-radius: 10px;
+	min-height: 40px;
+	padding: 8px 14px;
+	font: inherit;
+	font-size: 13px;
+	cursor: pointer;
+}
+#home .launchButtons button:hover,
+#home .launchButtons button[aria-pressed="true"],
+#home .launchDialog button:hover {
+	background: color-mix(in srgb, currentColor 15%, transparent);
+}
+#home .launchButtons svg {
+	width: 16px;
+	height: 16px;
+}
+#home .launchDialog {
+	color: inherit;
+	background: #141416;
+	width: min(760px, 94vw);
+	max-height: 90dvh;
+	margin: auto;
+	padding: 20px;
+	border: 1px solid #80808044;
+	border-radius: 16px;
+}
+#home.light .launchDialog {
+	background: #fafafa;
+}
+.launchDialog::backdrop {
+	background: #000a;
+}
+.launchBar {
+	justify-content: space-between;
+}
+.launchDialog p {
+	text-align: center;
+	font-size: 13px;
+	line-height: 1.5;
+}
+.launchCanvas {
+	height: clamp(160px, 38dvh, 380px);
+	display: grid;
+	place-items: center;
+}
+.launchCanvas canvas,
+.launchCanvas .projectSketch {
+	width: 100%;
+	height: 100%;
+	min-height: 0;
+	touch-action: none;
+	max-height: clamp(160px, 38dvh, 380px);
+}
+.launchDialog video {
+	width: 100%;
+	max-height: 60dvh;
+	margin-top: 14px;
+}
+#home .launchDialog .reviewSample {
+	width: 100%;
+	background: #eee;
+	color: #161618;
+}
+#home.light .launchDialog .reviewSample {
+	background: #17171a;
+	color: white;
+}
+.pocket {
+	flex-wrap: nowrap;
+	justify-content: start;
+	font-size: 13px;
+	line-height: 1.6;
+	overflow-wrap: anywhere;
+}
+.pocket .projectSketch {
+	width: 88px;
+	height: 88px;
+}
+.evidence {
+	margin: 12px 0;
+	line-height: 1.7;
+}
+.evidence a {
+	text-decoration: underline;
+	color: inherit;
+}
+@media (max-width: 640px) {
+	#home .launchButtons button {
+		padding: 7px 10px;
+		font-size: 12px;
+	}
+	#home .launchIntro {
+		font-size: 13px;
+	}
+	#home .launchDialog {
+		padding: 14px;
+	}
+}
+
+#studio nav button[aria-label][type="button"] {
+	min-width: 38px;
+}
+#studio nav button[aria-label][type="button"]:focus-visible {
+	outline: 2px solid currentColor;
+	outline-offset: 3px;
+}

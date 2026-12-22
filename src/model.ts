@@ -1,4 +1,5 @@
 import { z } from "zod";
+import { parseBrief } from "./brief.ts";
 import { directoryMatch, family, roleOf, scheme } from "./directory.ts";
 import { type Kit, kits } from "./kits.ts";
 import { instance, metadata, validGraph } from "./schema.ts";
@@ -49,6 +50,7 @@ export const part = z
 			"Concept",
 		]),
 	})
+	.refine((c) => c.price == null || !!c.currency, "Select a price currency")
 	.refine((c) => !c.min || !c.max || c.min <= c.max);
 export type Part = z.infer<typeof part>;
 export function make(
@@ -205,7 +207,14 @@ export function buildKit(kit: Kit, brief: string): Project {
 			);
 		}
 	}
-	return project.parse({ version: 1, name: kit.name, brief, n: 4, parts });
+	return project.parse({
+		version: 1,
+		name: kit.name,
+		brief,
+		...parseBrief(brief),
+		n: 4,
+		parts,
+	});
 }
 // Stock mass is valid only for the original multiset of components.
 const stock = kits.map((kit) => ({ kit, parts: buildKit(kit, "").parts }));
@@ -231,7 +240,7 @@ export function displayParts(parts: Part[]) {
 	const max = Math.max(
 		...parts.filter((c) => c.kind === "Motor").map((c) => Math.hypot(c.x, c.y)),
 	);
-	if (!max || max >= 100) return parts;
+	if (!(max > 0) || max >= 100) return parts;
 	const scale = 250 / max;
 	return parts.map((c) => ({
 		...c,
@@ -394,7 +403,7 @@ export function analyze(p: Project) {
 		issues.push(
 			ratio
 				? "Static thrust does not exceed weight"
-				: "Unknown static thrust ratio",
+				: "Missing static thrust or loaded mass",
 		);
 	const loads = a.filter(load);
 	if (kit && loads.every((c) => !c.from))

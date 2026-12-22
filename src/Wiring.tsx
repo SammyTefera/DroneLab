@@ -12,6 +12,7 @@ import { Budget } from "./Engineering";
 import { PortLinks } from "./Hardware";
 import { link } from "./Inventory";
 import { load, type Part, type Project, supplies } from "./model";
+import { PinReference } from "./PinReference";
 import { csv, download, table } from "./report";
 import { nameOf, paths } from "./wires";
 
@@ -838,6 +839,8 @@ export function Connection({ edge, close }: { edge: Edge; close: () => void }) {
 				</section>
 			))}
 			<p>{edge.detail}</p>
+			<PinReference v={edge.from} />
+			<PinReference v={edge.to} />
 			{edge.label === "Onboard ESC" && (
 				<>
 					<div className="socketMap">

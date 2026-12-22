@@ -1,11 +1,13 @@
+import { BriefTools } from "./BriefTools";
+import { Launch } from "./Launch";
 import "@fontsource/ibm-plex-mono/latin-500.css";
 import Lenis from "lenis";
 import {
 	ArrowUp,
 	Camera,
-	Drone,
 	Flag,
 	Folder,
+	LockKeyhole,
 	Map as MapIcon,
 	Paperclip,
 	Plane,
@@ -22,75 +24,97 @@ function DesignHeadline() {
 	useGSAP(() => {
 		if (!output.current) return;
 		const node = output.current;
-		const media = gsap.matchMedia();
-		media.add("(prefers-reduced-motion: no-preference)", () => {
-			const sequence = gsap.timeline();
-			node.textContent = "";
-			node.classList.add("typing");
-			let time = 0.24;
-			const spell = (
-				text: string,
-				start: number,
-				end: number,
-				delay: number,
-			) => {
-				const step = Math.sign(end - start);
-				for (let i = start; i !== end; i += step) {
-					const frame = text.slice(0, i + step);
-					sequence.call(
-						() => {
-							node.textContent = frame;
-						},
-						[],
-						time,
-					);
-					time += delay;
-				}
-			};
-			for (const phrase of ["Learn. Create. Build.", "DroneLab", question]) {
-				let length = 0;
-				for (const word of phrase === question ? [phrase] : phrase.split(" ")) {
-					const next = length + word.length + (length ? 1 : 0);
-					spell(phrase, length, next, phrase === question ? 0.055 : 0.085);
-					length = next;
-					time += 0.48;
-				}
-				if (phrase !== question) {
-					time += 0.22;
-					spell(phrase, length, 0, 0.032);
-					time += 0.24;
-				}
+		const reduced = window.matchMedia(
+			"(prefers-reduced-motion: reduce)",
+		).matches;
+		const sequence = gsap.timeline({ paused: true });
+		let inView = false;
+		const syncPlayback = () =>
+			sequence.paused(document.hidden || !document.hasFocus() || !inView);
+		const observer = new IntersectionObserver(
+			([entry]) => {
+				inView = entry.intersectionRatio >= 0.75;
+				syncPlayback();
+			},
+			{ threshold: 0.75 },
+		);
+		observer.observe(node.closest("h1") ?? node);
+		document.addEventListener("visibilitychange", syncPlayback);
+		window.addEventListener("focus", syncPlayback);
+		window.addEventListener("blur", syncPlayback);
+		node.textContent = "";
+		if (!reduced) node.classList.add("typing");
+		let time = 0.24;
+		const spell = (text: string, start: number, end: number, delay: number) => {
+			const step = Math.sign(end - start);
+			for (let i = start; i !== end; i += step) {
+				const frame = text.slice(0, i + step);
+				sequence.call(
+					() => {
+						node.textContent = frame;
+					},
+					[],
+					time,
+				);
+				time += delay;
 			}
-			sequence.call(() => node.classList.remove("typing"), [], time);
-			return () => {
-				node.textContent = question;
-				node.classList.remove("typing");
-			};
-		});
-		return () => media.revert();
+		};
+		for (const phrase of ["Learn. Create. Build.", "DroneLab"]) {
+			let length = 0;
+			for (const word of phrase.split(" ")) {
+				const next = length + word.length + (length ? 1 : 0);
+				spell(phrase, length, next, 0.047);
+				length = next;
+				time += 0.21;
+			}
+			time += phrase === "DroneLab" ? 0.35 : 0.6;
+			spell(phrase, length, 0, 0.018);
+			time += 0.24;
+		}
+		spell(question, 0, question.length, 0.036);
+		sequence.call(() => node.classList.remove("typing"), [], time + 0.48);
+		return () => {
+			observer.disconnect();
+			document.removeEventListener("visibilitychange", syncPlayback);
+			window.removeEventListener("focus", syncPlayback);
+			window.removeEventListener("blur", syncPlayback);
+			node.classList.remove("typing");
+		};
 	}, []);
 	return (
 		<h1 className="designHeadline" aria-label={question}>
-			<span aria-hidden="true" ref={output}>
-				{question}
-			</span>
+			<span aria-hidden="true" ref={output} />
 		</h1>
 	);
 }
 
 // Adapted from Osmo's four-layer parallax component.
 export function ParallaxComponent({
+	image,
+	attach,
 	submit,
 	dark,
 	themeToggle,
 	projects,
+	locked,
+	active,
 }: {
+	image: string;
+	attach: (s: string) => void;
 	dark: boolean;
 	themeToggle: React.ReactNode;
 	projects: () => void;
+	locked: boolean;
+	active: boolean;
 	submit: (idea: string) => void;
 }) {
-	const [idea, edit] = useState("");
+	const [idea, setDraft] = useState(
+		() => sessionStorage.getItem("dronelab.prompt") ?? "",
+	);
+	function edit(text: string) {
+		sessionStorage.setItem("dronelab.prompt", text);
+		setDraft(text);
+	}
 	const [message, notify] = useState("");
 	const input = useRef<HTMLTextAreaElement>(null);
 	const root = useRef<HTMLDivElement>(null);
@@ -171,12 +195,20 @@ export function ParallaxComponent({
 				/>
 			</div>
 			<div className="brand">
-				<Drone />
+				<span className="wingMark" aria-hidden="true" />
 				DRONELAB
 			</div>
-			<PageSwitch current="home" focus={() => input.current?.focus()} />
+			<PageSwitch
+				current="home"
+				locked={locked}
+				active={active}
+				focus={() => input.current?.focus()}
+			/>
 			<div className="brief">
 				<DesignHeadline />
+				<p className="launchIntro">
+					Turn a drone idea into a parts list, 3D assembly and wiring plan.
+				</p>
 				<form
 					onSubmit={(e) => {
 						e.preventDefault();
@@ -228,9 +260,20 @@ export function ParallaxComponent({
 							/>
 						</label>
 						<small role="status">{message}</small>
-						<button type="button" onClick={projects}>
-							<Folder />
+						<button
+							type="button"
+							onClick={projects}
+							disabled={locked}
+							aria-label="Projects"
+							aria-describedby={locked ? "prompt-lock" : undefined}
+						>
+							{locked ? <LockKeyhole /> : <Folder />}
 							Projects
+							{locked && (
+								<span className="lockBubble" role="tooltip" id="prompt-lock">
+									{lockHint}
+								</span>
+							)}
 						</button>
 						<button
 							aria-label="Find parts"
@@ -241,6 +284,15 @@ export function ParallaxComponent({
 						</button>
 					</div>
 				</form>
+				<BriefTools text={idea} edit={edit} image={image} attach={attach} />
+				<Launch submit={submit} />
+				{image && (
+					<img
+						className="briefPhoto"
+						src={image}
+						alt="Local reference preview"
+					/>
+				)}
 				<div className="ideas">
 					{(
 						[
@@ -286,12 +338,18 @@ export function ParallaxComponent({
 	);
 }
 
+const lockHint =
+	"Describe your drone and create a build to unlock Studio and Projects.";
 export function PageSwitch({
 	current,
 	focus,
+	locked = false,
+	active = true,
 }: {
 	current: string;
 	focus?: () => void;
+	locked?: boolean;
+	active?: boolean;
 }) {
 	return (
 		<div className="tube">
@@ -299,16 +357,37 @@ export function PageSwitch({
 				["home", "Design"],
 				["studio", "Open studio"],
 				["projects", "Projects"],
-			].map(([key, name]) => (
-				<a
-					key={key}
-					href={`#${key}`}
-					aria-current={key === current ? "page" : undefined}
-					onClick={key === "home" ? focus : undefined}
-				>
-					{name}
-				</a>
-			))}
+			].map(([key, name]) => {
+				const reason =
+					key === "home"
+						? undefined
+						: locked
+							? lockHint
+							: key === "studio" && !active
+								? "Open a saved project from Projects first."
+								: undefined;
+				return (
+					<a
+						key={key}
+						aria-disabled={reason ? true : undefined}
+						role={reason ? "link" : undefined}
+						tabIndex={reason ? 0 : undefined}
+						aria-label={reason ? name : undefined}
+						aria-describedby={reason ? `${key}-lock` : undefined}
+						href={reason ? undefined : `#${key}`}
+						aria-current={key === current ? "page" : undefined}
+						onClick={key === "home" ? focus : undefined}
+					>
+						{reason && <LockKeyhole size={12} aria-hidden="true" />}
+						{name}
+						{reason && (
+							<span className="lockBubble" role="tooltip" id={`${key}-lock`}>
+								{reason}
+							</span>
+						)}
+					</a>
+				);
+			})}
 		</div>
 	);
 }

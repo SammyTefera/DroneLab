@@ -38,10 +38,10 @@ export function Tools({ update }: { update: (models: Part[]) => void }) {
 	}
 	return (
 		<details className="engineering">
-			<summary>Local catalog · {models.length} models</summary>
+			<summary>Custom models · {models.length}</summary>
 			<p>
 				Import a custom JSON array or plain CSV with header
-				name,kind,mass_g,volts,amps. Empty ratings stay unknown.
+				name,kind,mass_g,volts,amps.
 			</p>
 			<label>
 				Preview local models
@@ -78,7 +78,8 @@ export function Tools({ update }: { update: (models: Part[]) => void }) {
 					))}
 					{batch.accepted.map((v) => (
 						<p key={v.id}>
-							{v.name} · {v.kind} · {v.mass ?? "Unknown"} g
+							{v.name} · {v.kind}
+							{v.mass != null && ` · ${v.mass} g`}
 						</p>
 					))}
 					{!batch.errors.length && (

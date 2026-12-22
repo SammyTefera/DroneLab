@@ -1,3 +1,40 @@
+import { costs } from "./limitRules.ts";
+export function visibleCheck(x: ReturnType<typeof validate>[number]) {
+	return (
+		x.severity !== "data-missing" ||
+		[
+			"Electrical.pinout",
+			"Electrical.can",
+			"Electrical.required",
+			"Electrical.source",
+			"Data.source",
+		].includes(x.rule)
+	);
+}
+export function integrationNotes(issues: string[]) {
+	return issues.filter((x) => !/incomplete|missing static thrust/i.test(x));
+}
+export function railLabel(r: ReturnType<typeof distribution>[number]) {
+	return [
+		r.source.name,
+		r.voltage != null && `${fmt(r.voltage)} V`,
+		(!r.unknown || r.known > 0) &&
+			fmt(r.known) + (r.unknown ? " A subtotal" : " A"),
+		r.watts != null && `${fmt(r.watts)} W`,
+	]
+		.filter(Boolean)
+		.join(" · ");
+}
+export function money(n: number | null | undefined, c?: string | null) {
+	return n == null || !c ? "" : `${c} ${n.toFixed(2)}`;
+}
+export function summary(p: Project) {
+	const { total, missing } = costs(p);
+	return missing === p.parts.length
+		? ""
+		: `${missing ? "Subtotal" : "Build cost"} USD ${total.toFixed(2)}`;
+}
+
 import { empirical } from "./bench.ts";
 import { distribution, validate } from "./checks.ts";
 import { family, roleOf } from "./directory.ts";
@@ -48,6 +85,8 @@ export function bom(p: Project) {
 			v.role,
 			v.origin,
 			v.mass,
+			v.price,
+			v.currency,
 			v.spec,
 			v.volts,
 			v.amps,
@@ -59,6 +98,11 @@ export function bom(p: Project) {
 	}
 	return Array.from(groups.values(), (group) => ({
 		v: group[0],
+		ids: group.map((x) => x.id),
+		cost:
+			group[0].price == null
+				? null
+				: (Math.round(group[0].price * 100) * group.length) / 100,
 		qty: group.length,
 		total: group[0].mass === null ? null : group[0].mass * group.length,
 	}));
@@ -86,8 +130,16 @@ export function difference(a: Project, b: Project) {
 	);
 	return [
 		`Added ${added.length}, removed ${removed.length}, changed ${changed.length}`,
-		`Mass g ${fmt(old.mass)} → ${fmt(current.mass)} · CG mm ${old.cg?.map(fmt) ?? "?"} → ${current.cg?.map(fmt) ?? "?"}`,
-		`Links ${paths(a).links.length} → ${paths(b).links.length} · ideal W ${fmt(flight(a).ideal)} → ${fmt(flight(b).ideal)}`,
+		old.mass != null && current.mass != null
+			? `Mass g ${fmt(old.mass)} → ${fmt(current.mass)}`
+			: "",
+		old.cg && current.cg
+			? `CG mm ${old.cg.map(fmt)} → ${current.cg.map(fmt)}`
+			: "",
+		`Links ${paths(a).links.length} → ${paths(b).links.length}`,
+		flight(a).ideal != null && flight(b).ideal != null
+			? `Ideal W ${fmt(flight(a).ideal)} → ${fmt(flight(b).ideal)}`
+			: "",
 		`Failed checks ${validate(a).filter((x) => x.status === "Fail").length} → ${validate(b).filter((x) => x.status === "Fail").length}`,
 	].join("\n");
 }
@@ -101,21 +153,19 @@ export function reportText(p: Project) {
 		`# ${p.name}`,
 		p.description ?? p.brief ?? "",
 		family(p),
-		`CG mm ${a.cg?.map(fmt) ?? "unknown"}`,
+		a.cg ? `CG mm ${a.cg.map(fmt)}` : "",
 		"## Parts and placement (mm)",
+		summary(p),
 		...p.parts.map(
 			(v) =>
-				`- ${v.origin} / ${v.alias ?? ""} ${v.name} / ${fmt(v.mass)} g / [${v.x}, ${v.y}, ${v.z}] ${v.spec?.source ?? ""}`,
+				`- ${v.origin} / ${v.alias ?? ""} ${v.name} / ${v.mass != null ? `${fmt(v.mass)} g / ` : ""}${money(v.price, v.currency) ? `${money(v.price, v.currency)} each / ` : ""}[${v.x}, ${v.y}, ${v.z}] ${v.spec?.source ?? ""}`,
 		),
 		"## Connections",
 		...table(p)
 			.slice(1)
 			.map((r) => r.join(" / ")),
 		"## Rail budgets",
-		...distribution(p).map(
-			(r) =>
-				`${r.source.name} · ${r.known} A known · ${r.unknown} unknown · ${fmt(r.watts)} W`,
-		),
+		...distribution(p).map(railLabel),
 		"## Preliminary performance",
 		JSON.stringify(p.options ?? {}),
 		p.dataset
@@ -125,15 +175,18 @@ export function reportText(p: Project) {
 					...empirical(p, p.dataset),
 				})
 			: "No empirical series",
-		...Object.entries(metrics).map(
-			([key, [title, unit, method]]) =>
-				`- ${title} ${fmt(f[key as Metric])} ${unit} (${method})`,
-		),
+		...Object.entries(metrics)
+			.filter(([key]) => f[key as Metric] != null)
+			.map(
+				([key, [title, unit, method]]) =>
+					`- ${title} ${fmt(f[key as Metric])} ${unit} (${method})`,
+			),
 		"## Review",
-		...a.issues,
+		...integrationNotes(a.issues),
 		...validate(p)
+			.filter(visibleCheck)
 			.filter((x) => x.status !== "Pass")
-			.map((x) => `- ${x.status} ${x.rule} ${x.message}`),
+			.map((x) => `- ${x.severity} ${x.rule} ${x.message}`),
 		...(p.review ?? []),
 		"## Observations",
 		...(p.observations ?? []).map(
@@ -143,6 +196,6 @@ export function reportText(p: Project) {
 		...(p.data?.rows.map(
 			([x, y]) => `${p.data?.label} · ${x} predicted / ${y} measured W`,
 		) ?? []),
-		"Preliminary estimates only. Missing values are unavailable. No flight certification.",
+		"Preliminary estimates only. No flight certification.",
 	].join("\n\n");
 }

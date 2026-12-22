@@ -1,8 +1,15 @@
+import { z } from "zod";
+import { assessment } from "./limitRules.ts";
+export const severity = z.enum(["error", "warning", "info", "data-missing"]);
+
 import { roleOf } from "./directory.ts";
 import { analyze, load, type Part, type Project } from "./model.ts";
+import { packaging } from "./mounts.ts";
 import { converter, flight, wire } from "./physics.ts";
-export type Status = "Pass" | "Fail" | "Warning" | "Unknown" | "Not applicable";
+export type Status =
+	"Pass" | "Fail" | "Warning" | "Data missing" | "Not applicable";
 export type Finding = {
+	severity: z.infer<typeof severity>;
 	rule: string;
 	status: Status;
 	ids: string[];
@@ -102,7 +109,49 @@ export function validate(p: Project) {
 		status: Status,
 		message: string,
 		...parts: Part[]
-	) => findings.push({ rule, status, message, ids: parts.map((v) => v.id) });
+	) =>
+		findings.push({
+			severity:
+				status === "Fail"
+					? "error"
+					: status === "Warning"
+						? "warning"
+						: status === "Data missing"
+							? "data-missing"
+							: "info",
+			rule,
+			status,
+			message,
+			ids: parts.map((v) => v.id),
+		});
+	const bay = packaging(p);
+	for (const part of p.parts) {
+		const issue = bay.unplaced.get(part.id);
+		if (issue)
+			check(
+				"Mechanical.bay",
+				bay.measured &&
+					!bay.waiting.has(part.id) &&
+					issue.startsWith("Envelope")
+					? "Fail"
+					: "Warning",
+				`${part.name} - ${issue}`,
+				part,
+			);
+		else if (bay.placed.has(part.id))
+			check(
+				"Mechanical.bay",
+				!bay.measured || bay.waiting.has(part.id) ? "Data missing" : "Pass",
+				part.name +
+					" - " +
+					(!bay.measured
+						? "Usable bay dimensions missing."
+						: bay.waiting.has(part.id)
+							? "Illustrative footprint only."
+							: "Within the proposed rectangular bay layout."),
+				part,
+			);
+	}
 	const a = analyze(p),
 		f = flight(p);
 	const props = p.parts.filter((v) => v.kind === "Propeller");
@@ -110,7 +159,7 @@ export function validate(p: Project) {
 	check(
 		"Mechanical.clearance",
 		a.gap === null
-			? "Unknown"
+			? "Data missing"
 			: a.gap <= 0 || a.gap + tol < (p.options?.clearance ?? 0)
 				? "Fail"
 				: "Pass",
@@ -122,14 +171,14 @@ export function validate(p: Project) {
 	for (const [i, v] of p.parts.entries()) {
 		check(
 			"Data.mass",
-			v.mass ? "Pass" : "Unknown",
+			v.mass ? "Pass" : "Data missing",
 			v.mass ? `${v.mass} g` : "Supply component mass.",
 			v,
 		);
 		if (v.origin !== "Holybro")
 			check(
 				"Data.source",
-				"Warning",
+				"Data missing",
 				`${v.origin} snapshot. Confirm source and hardware revision.`,
 				v,
 			);
@@ -137,7 +186,7 @@ export function validate(p: Project) {
 		if (!s?.length || !s.width || !s.height)
 			check(
 				"Mechanical.bounds",
-				"Unknown",
+				"Data missing",
 				"Envelope dimensions incomplete.",
 				v,
 			);
@@ -148,7 +197,7 @@ export function validate(p: Project) {
 				if (v.rotation?.some(Boolean) || other.rotation?.some(Boolean)) {
 					check(
 						"Mechanical.envelope",
-						"Unknown",
+						"Data missing",
 						"Rotated boxes need separate review.",
 						v,
 						other,
@@ -180,7 +229,7 @@ export function validate(p: Project) {
 				check(
 					`Mechanical.${key}`,
 					!left || !right
-						? "Unknown"
+						? "Data missing"
 						: Math.abs(left - right) > tol
 							? "Fail"
 							: "Pass",
@@ -197,7 +246,7 @@ export function validate(p: Project) {
 		if (load(v) && !v.from && !incoming.length)
 			check(
 				"Electrical.source",
-				"Unknown",
+				"Data missing",
 				"Input unconnected. Check external supply.",
 				v,
 			);
@@ -225,7 +274,7 @@ export function validate(p: Project) {
 			if (t.direction === "input" && links.length > 1)
 				check("Electrical.conflict", "Fail", `Multiple drivers at ${t.id}.`, v);
 			if (t.type === "can")
-				check("Electrical.can", "Unknown", "Verify bus termination.", v);
+				check("Electrical.can", "Data missing", "Verify bus termination.", v);
 		}
 	}
 	for (const r of distribution(p)) {
@@ -234,9 +283,15 @@ export function validate(p: Project) {
 			r.over
 				? "Fail"
 				: !r.limit || r.unknown || !r.children.length
-					? "Unknown"
+					? "Data missing"
 					: "Pass",
-			`${r.known.toFixed(3)} A known / ${r.limit ?? "?"} A limit. ${r.unknown} unknown branches.`,
+			[
+				(!r.unknown || r.known > 0) &&
+					`${r.known.toFixed(3)} A ${r.unknown ? "subtotal" : "demand"}`,
+				r.limit != null && `${r.limit} A limit`,
+			]
+				.filter(Boolean)
+				.join(" / "),
 			r.source,
 			...r.children,
 		);
@@ -252,9 +307,17 @@ export function validate(p: Project) {
 				bad
 					? "Fail"
 					: !v.min || !v.max || !r.full || !r.minimum
-						? "Unknown"
+						? "Data missing"
 						: "Pass",
-				`Supply ${r.minimum ?? "?"} to ${r.full ?? "?"} V, nominal ${r.voltage ?? "?"} V. Input ${v.min ?? "?"} to ${v.max ?? "?"} V.`,
+				[
+					r.minimum != null && `Supply minimum ${r.minimum} V`,
+					r.full != null && `Full ${r.full} V`,
+					r.voltage != null && `Nominal ${r.voltage} V`,
+					v.min != null && `Input minimum ${v.min} V`,
+					v.max != null && `Input maximum ${v.max} V`,
+				]
+					.filter(Boolean)
+					.join(" / "),
 				r.source,
 				v,
 			);
@@ -269,14 +332,18 @@ export function validate(p: Project) {
 		for (const key of ["connector", "logic"] as const)
 			check(
 				`Electrical.${key}`,
-				!x[key] || !y[key] ? "Unknown" : x[key] === y[key] ? "Pass" : "Fail",
+				!x[key] || !y[key]
+					? "Data missing"
+					: x[key] === y[key]
+						? "Pass"
+						: "Fail",
 				`${x.id} / ${y.id} compare ${x[key] ?? "?"} and ${y[key] ?? "?"}.`,
 				v,
 				w,
 			);
 		check(
 			"Electrical.pinout",
-			e.mapping ? "Warning" : "Unknown",
+			e.mapping ? "Warning" : "Data missing",
 			e.mapping || "Verify pin mapping.",
 			v,
 			w,
@@ -305,8 +372,21 @@ export function validate(p: Project) {
 		if (f[key] === null)
 			check(
 				`Performance.${key}`,
-				"Unknown",
+				"Data missing",
 				`Check inputs for ${key} in Performance.`,
 			);
-	return findings;
+	for (const l of p.requirements ?? [])
+		if (l.metric === "cost" || l.metric === "duration") {
+			const { message: msg, meets } = assessment(p, l, f.minutes);
+			check(
+				`Requirements.${l.metric}`,
+				meets === null ? "Data missing" : meets ? "Pass" : "Warning",
+				`${msg} (${l.op} ${l.value})`,
+			);
+		}
+	return findings.sort(
+		(a, b) =>
+			severity.options.indexOf(a.severity) -
+			severity.options.indexOf(b.severity),
+	);
 }

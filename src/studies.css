@@ -1,0 +1,306 @@
+.study,
+.studySnapshot,
+.guide {
+	font-size: 13px;
+	line-height: 1.55;
+	color: var(--ink);
+	padding: 12px 0;
+	min-width: 0;
+	overflow-wrap: anywhere;
+}
+.studySnapshot {
+	display: flex;
+	gap: 16px;
+	align-items: center;
+	color: var(--soft);
+	border-top: 1px solid var(--line);
+}
+.studySnapshot strong {
+	color: var(--ink);
+}
+.studySnapshot .projectSketch {
+	width: 80px;
+	height: 80px;
+	flex-shrink: 0;
+	color: var(--ink);
+}
+.study summary,
+.guide summary {
+	cursor: pointer;
+	font-weight: 600;
+}
+.study pre {
+	white-space: pre-wrap;
+}
+.study .commands {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 5px;
+	margin: 12px 0;
+}
+.study .candidate {
+	white-space: normal;
+	display: block;
+	text-align: left;
+	width: 100%;
+	height: auto;
+}
+.study .candidate[aria-pressed="true"] {
+	outline: 1px solid var(--ink);
+}
+.guide p {
+	color: var(--soft);
+}
+.guide a {
+	color: inherit;
+	text-decoration: underline;
+}
+@media (min-width: 1000px) {
+	#studio.app:not(.focused) {
+		grid-template-columns: var(--studioWidth) minmax(0, 1fr);
+	}
+}
+@media (max-width: 820px) {
+	#studio .title .tag {
+		display: none;
+	}
+	#studio .title {
+		overflow-x: auto;
+	}
+}
+
+.study > .projectSketch,
+.study .projectSketch,
+.plates .projectSketch,
+.photoCompare .projectSketch {
+	display: block;
+	max-width: 225px;
+	width: 100%;
+	margin: auto;
+	color: inherit;
+}
+.study .studySnapshot .projectSketch {
+	width: 80px;
+	margin: 0;
+}
+.plates,
+.bookRoute {
+	overflow-wrap: anywhere;
+	line-height: 1.6;
+}
+.bookRoute {
+	border-bottom: 1px solid var(--line);
+	padding: 8px 0;
+	break-inside: avoid;
+}
+#home .briefTools {
+	display: flex;
+	gap: 6px;
+	align-items: center;
+	justify-content: center;
+	flex-wrap: wrap;
+	margin: 12px 0;
+	color: inherit;
+	font-size: 12px;
+}
+#home .briefTools button,
+#home .briefTools label {
+	position: relative;
+	cursor: pointer;
+	padding: 6px 10px;
+	min-height: 28px;
+	background: transparent;
+	border: 1px solid currentColor;
+	border-radius: 16px;
+	color: inherit;
+	font: inherit;
+}
+#home .briefTools input {
+	position: absolute;
+	inset: 0;
+	width: 100%;
+	height: 100%;
+	opacity: 0;
+	cursor: pointer;
+}
+#home .briefTools label:focus-within {
+	outline: 2px solid currentColor;
+}
+#home .briefPhoto {
+	position: static;
+	width: 100px;
+	height: 64px;
+	object-fit: contain;
+}
+.photoCompare {
+	display: grid;
+	grid-template-columns: 1fr 1fr;
+}
+.photoCompare img {
+	max-width: 100%;
+	max-height: 180px;
+}
+
+.app .inspectTools {
+	position: absolute;
+	top: 126px;
+	left: 50%;
+	transform: translateX(-50%);
+	width: max-content;
+	max-width: 90%;
+	display: flex;
+	align-items: center;
+	gap: 10px;
+	padding: 6px 10px;
+	background: var(--bg);
+	color: var(--ink);
+	border: 1px solid var(--line);
+	border-radius: 10px;
+	font-size: 12px;
+}
+.inspectTools small {
+	max-width: 230px;
+}
+.app .rig {
+	max-width: 95%;
+	overflow: auto;
+}
+.app .rig > * {
+	flex-shrink: 0;
+}
+@media (max-width: 680px) {
+	.app .inspectTools {
+		flex-wrap: wrap;
+	}
+	.inspectTools select {
+		max-width: 170px;
+	}
+}
+
+#studio .rig > select,
+#studio .rig label select {
+	width: auto;
+	max-width: 128px;
+}
+#studio .rig {
+	width: max-content;
+}
+#studio .statusStrip {
+	display: flex;
+	justify-content: center;
+	gap: 8px;
+	margin: 4px auto 0;
+	flex-shrink: 0;
+	align-items: center;
+}
+#studio .statusStrip button {
+	font-size: 11px;
+	color: var(--soft);
+	height: 26px;
+	padding: 4px 7px;
+}
+#studio .statusStrip button:hover {
+	color: var(--ink);
+	background: var(--tint);
+}
+@media (max-width: 1040px), (max-height: 670px) {
+	#studio .statusStrip {
+		display: none;
+	}
+}
+@media (min-width: 1300px) {
+	#studio.plan:has(.editor) main {
+		margin-right: 310px;
+	}
+
+	#studio.plan aside .editor {
+		position: fixed;
+		left: auto;
+		right: 16px;
+		top: 94px;
+		bottom: 90px;
+		width: 300px;
+		max-height: none;
+		overflow: auto;
+		padding: 14px;
+		background: var(--bg);
+		border: 1px solid var(--line);
+		border-radius: 10px;
+	}
+}
+#studio .study summary {
+	cursor: pointer;
+}
+#studio .study {
+	max-width: 100%;
+}
+#studio article > .study {
+	padding: 18px;
+	background: var(--bg);
+	margin-block: 12px;
+}
+@media (prefers-reduced-motion: no-preference) {
+	#studio article,
+	#studio .guide {
+		animation: enter 0.16s ease-out;
+	}
+}
+
+#studio .guide {
+	padding: 0;
+}
+#studio .studySnapshot strong {
+	font-size: 13px;
+}
+#studio .guide p {
+	margin-block: 6px;
+}
+#studio .statusStrip button:focus-visible {
+	outline: 2px solid var(--ink);
+}
+@media print {
+	.plates {
+		font-size: 10pt;
+		white-space: normal;
+	}
+	.plates svg {
+		height: 180px;
+	}
+}
+
+.renderPlate {
+	width: 100%;
+	max-height: 320px;
+	object-fit: contain;
+	background: #eceef1;
+}
+
+.studySnapshot b {
+	font-size: 13px;
+	font-weight: 600;
+	color: var(--ink);
+}
+.compareGrid {
+	display: grid;
+	grid-template-columns: repeat(auto-fit, minmax(min(310px, 100%), 1fr));
+	gap: 16px;
+}
+.compareGrid > div {
+	padding: 12px;
+	border: 1px solid var(--line);
+	border-radius: 8px;
+}
+#projects .study table {
+	width: 100%;
+	text-align: left;
+	border-collapse: collapse;
+}
+#projects .study td,
+#projects .study th {
+	padding: 8px;
+	border-bottom: 1px solid var(--line);
+}
+#projects .studySnapshot div {
+	flex: 1;
+	min-width: 0;
+}

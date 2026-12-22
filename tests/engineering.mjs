@@ -337,7 +337,7 @@ test("mechanical tolerances, missing placement, rotated geometry", () => {
 		["mount", "Pass"],
 		["shaft", "Pass"],
 		["hole", "Fail"],
-		["envelope", "Unknown"],
+		["envelope", "Data missing"],
 	])
 		assert.ok(
 			rows.some((r) => r.rule === "Mechanical." + key && r.status === status),

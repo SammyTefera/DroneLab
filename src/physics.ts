@@ -1,3 +1,4 @@
+import type { Dataset } from "./dataset.ts";
 import { family, scheme } from "./directory.ts";
 import { analyze, type Project } from "./model.ts";
 export const units = {
@@ -73,6 +74,41 @@ export function interpolate(points: [number, number][], x: number) {
 	}
 	return { value: null, status: "Out of range" };
 }
+export function propulsionAt(
+	p: Project,
+	d: Dataset,
+	hover: number | null,
+	area: number | null,
+) {
+	const props = p.parts.filter((v) => v.kind === "Propeller"),
+		motors = p.parts.filter((v) => v.kind === "Motor"),
+		packs = p.parts.filter((v) => v.kind === "Battery");
+	const escs = p.parts.filter((v) => v.role === "ESC");
+	const matched =
+		props.length === p.n &&
+		motors.length === p.n &&
+		motors.every((v) => v.name === d.motor) &&
+		props.every((v) => v.name === d.propeller) &&
+		packs.length === 1 &&
+		packs[0].volts === d.voltageV &&
+		(!d.esc || (escs.length > 0 && escs.every((v) => v.name === d.esc)));
+	if (!matched || !hover || !area)
+		return {
+			status: !matched
+				? "Model or voltage mismatch"
+				: "Missing hover inputs or unsupported geometry",
+			watts: null,
+		};
+	const result = interpolate(
+		d.points.map((t) => [t.thrustN, t.electricalPowerW]),
+		hover,
+	);
+	return {
+		status: result.status,
+		watts: result.value === null ? null : p.n * result.value,
+	};
+}
+
 export function flight(p: Project, extraKg = 0) {
 	const a = analyze(p),
 		o = p.options ?? {},
@@ -83,7 +119,9 @@ export function flight(p: Project, extraKg = 0) {
 		o.density ??
 		(o.pressure && o.temperature !== undefined
 			? finite(o.pressure / (287.05 * (o.temperature + 273.15)))
-			: null);
+			: o.pressure === undefined && o.temperature === undefined
+				? 1.225
+				: null);
 	const props = p.parts.filter((v) => v.kind === "Propeller");
 	const motors = p.parts.filter((v) => v.kind === "Motor");
 	const supported =
@@ -109,7 +147,18 @@ export function flight(p: Project, extraKg = 0) {
 	const vi = loading && rho ? Math.sqrt(loading / (2 * rho)) : null;
 	const energy = a.rails.length === 1 ? a.rails[0].wh : null;
 	const usable = energy && o.usable ? energy * o.usable : null;
-	const power = o.power ?? (p.connections?.length ? null : a.watts);
+	const hover = weight && supported ? weight / p.n : null;
+	const curve =
+		p.dataset && p.scenario?.aux != null
+			? propulsionAt(p, p.dataset, hover, area).watts
+			: null;
+	const power =
+		o.power ??
+		(curve != null && p.scenario?.aux != null
+			? curve + p.scenario.aux
+			: p.connections?.length
+				? null
+				: a.watts);
 	const drag =
 		rho && o.speed !== undefined && o.dragArea !== undefined
 			? 0.5 * rho * o.speed ** 2 * o.dragArea
@@ -127,7 +176,7 @@ export function flight(p: Project, extraKg = 0) {
 		kg,
 		weight,
 		rho,
-		hover: weight && supported ? weight / p.n : null,
+		hover,
 		ratio: supported ? a.ratio : null,
 		area,
 		loading,
@@ -174,7 +223,7 @@ export const metrics = {
 	power: [
 		"Average electrical power",
 		"W",
-		"User total or complete modeled direct DC demand",
+		"User total, matched hover curve plus other loads, or complete direct DC demand",
 	],
 	minutes: [
 		"Estimated duration",
@@ -233,4 +282,48 @@ export function inertia(p: Project) {
 						v.mass * units.g * (sides[j] ** 2 / 12 + delta[j] ** 2);
 	}
 	return diagonal;
+}
+
+export function experimental(type: string) {
+	return scheme(type) !== "rotor" || /Coaxial|Custom|Helicopter/i.test(type);
+}
+export function reason(p: Project, k: Metric, f: ReturnType<typeof flight>) {
+	const mass = `Missing mass for ${p.parts
+		.filter((v) => v.mass === null)
+		.map((v) => v.name)
+		.filter((x, i, a) => a.indexOf(x) === i)
+		.slice(0, 3)
+		.join(", ")}`;
+	if (
+		["hover", "ratio", "loading", "area", "ideal", "vi"].includes(k) &&
+		experimental(family(p))
+	)
+		return "Unsupported geometry";
+	if (
+		["kg", "weight", "hover", "ratio", "loading", "ideal", "vi"].includes(k) &&
+		!f.kg
+	)
+		return p.parts.length ? mass : "Add hardware";
+	if (["area", "loading", "ideal", "vi"].includes(k) && !f.area)
+		return "Check rotor layout, diameters and positive clearance";
+	const missing: Partial<Record<Metric, string>> = {
+		rho: "pressure or temperature",
+		hover: "aligned level rotor pairs",
+		ratio: "matched motor thrust or rotor pairs",
+		energy: "single battery voltage and capacity",
+		usable: f.energy ? "usable fraction" : "battery energy",
+		power: "total average input power",
+		minutes: [
+			!f.energy && "battery energy",
+			!p.options?.usable && "usable fraction",
+			!f.power && "average input power",
+		]
+			.filter(Boolean)
+			.join(", "),
+		tip: "propeller diameter and RPM",
+		drag: "density, drag area or speed",
+		dragPower: "density, drag area or speed",
+		re: "density, speed, length or viscosity",
+	};
+	return `Missing: ${missing[k] || "air density"}`;
 }

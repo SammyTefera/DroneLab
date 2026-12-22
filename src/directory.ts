@@ -56,8 +56,12 @@ export function placement(
 	const coax = name.includes("Coaxial");
 	const arms = coax ? count / 2 : count;
 	const j = coax ? Math.floor(i / 2) : i;
-	const angle = ((2 * j + 1) * Math.PI) / arms;
+	const angle =
+		(2 * j * Math.PI) / arms +
+		(name === "Tricopter" && count === 3 ? Math.PI / 6 : Math.PI / arms);
 	const z = coax && i % 2 ? -45 : 0;
+	if (name === "Helicopter" && count === 2)
+		return { x: 0, y: i ? -radius : 0, z };
 	if (name === "Quadplane VTOL" && i === 4) return { x: 0, y: -radius, z };
 	if (scheme(name) === "wing" && count < 4)
 		return {
@@ -67,8 +71,8 @@ export function placement(
 		};
 	const rad = name === "Quadplane VTOL" ? ((2 * i + 1) * Math.PI) / 4 : angle;
 	return {
-		x: Math.round(radius * Math.cos(rad)) || 0,
-		y: Math.round(radius * Math.sin(rad)) || 0,
+		x: Number((radius * Math.cos(rad)).toFixed(8)) || 0,
+		y: Number((radius * Math.sin(rad)).toFixed(8)) || 0,
 		z,
 	};
 }
@@ -120,11 +124,21 @@ function originalRatings(name: string, role: string) {
 		diameter: mm ? Number(mm[1]) : null,
 	};
 }
+// Single product weights from the corresponding local productFacts rows.
+// Includes TPU on the Volador, antenna on RP1 and short leads on Sword.
+const listed: Record<string, number> = {
+	"LAVA 4S 850mAh LiPo Battery": 98,
+	"Volador VX5 FPV Freestyle T700 Frame Kit": 199.5,
+	"RP1 V2 ExpressLRS 2.4ghz Nano Receiver": 2.2,
+	"Sword 2207 6S FPV Motor": 38,
+	"HQProp R38 HeadsUp Racing 5.1x3.8x3 Propeller (Set of 4 - Yellow)": 4.4,
+	"Tekko32 F4 4in1 50A ESC(AM32)": 13.8,
+};
 export function ratings(name: string, role: string) {
 	const previous = originalRatings(name, role);
 	return {
 		...previous,
-		mass: previous.mass ?? references.get(name)?.mass ?? null,
+		mass: previous.mass ?? references.get(name)?.mass ?? listed[name] ?? null,
 	};
 }
 export function directoryMatch(c: Part) {

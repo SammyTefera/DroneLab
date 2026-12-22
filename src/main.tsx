@@ -1,12 +1,28 @@
+import { useReference } from "./BriefTools";
+import { Pocket } from "./Launch";
+import { integrationNotes } from "./report";
+import { Experiments, Snapshot, StatusStrip, Trade } from "./Studies";
+import { replacementRank, swapPreview } from "./study";
+import { InspectorHelp, ToolsMenu } from "./ToolsMenu";
+import "./studies.css";
 import { ChartLine } from "lucide-react";
 import { validate } from "./checks";
 import { Checks, Documentation, Performance, Records } from "./Engineering";
 import { Instance } from "./Hardware";
-import { difference, download } from "./report";
+import {
+	applicable,
+	metrics as limitMetrics,
+	meets,
+	rank,
+	valueFor,
+} from "./limitRules";
+import { packaging } from "./mounts";
+import { Requirements } from "./Requirements";
+import { difference, download, money } from "./report";
 import "./engineering.css";
 import { useMemo } from "react";
 import { z } from "zod";
-import { disconnect, duplicate, migrate, stamp } from "./projects";
+import { disconnect, duplicate, migrate, promptName, stamp } from "./projects";
 
 if (import.meta.env.PROD && "serviceWorker" in navigator)
 	navigator.serviceWorker
@@ -108,6 +124,7 @@ const backup = z.strictObject({
 		.array(
 			z.strictObject({
 				key: z.uuid(),
+				automatic: z.boolean().optional(),
 				label: z.string().max(80),
 				time: z.number().nonnegative(),
 				data: project,
@@ -115,7 +132,13 @@ const backup = z.strictObject({
 		)
 		.max(200),
 });
-type Revision = { key: string; label: string; time: number; data: Project };
+type Revision = {
+	automatic?: boolean;
+	key: string;
+	label: string;
+	time: number;
+	data: Project;
+};
 
 function Revisions({
 	id,
@@ -270,7 +293,7 @@ function Revisions({
 								restore(result.data);
 						}}
 					>
-						Restore
+						{item.automatic ? "Restore automatic snapshot" : "Restore"}
 					</button>
 					<button
 						type="button"
@@ -382,14 +405,52 @@ function Editor({ item, apply }: { item: Part; apply: (v: Part) => void }) {
 	);
 }
 function App({ initial, keyId }: { initial: Project; keyId: string }) {
+	const { image, attach } = useReference();
+	const [mode, setMode] = useState<string>(
+		localStorage.studioMode === "engineering" ? "engineering" : "guided",
+	);
+	const [width, resize] = useState(
+		Math.min(460, Math.max(260, Number(localStorage.studioWidth) || 294)),
+	);
+	const [plate, setPlate] = useState<{ project: Project; image: string }>();
+	useEffect(
+		() => () => {
+			if (plate) URL.revokeObjectURL(plate.image);
+		},
+		[plate],
+	);
+	const [notice, notify] = useState("");
+	const [narrow, setNarrow] = useState(
+		() => window.matchMedia("(max-width:760px)").matches,
+	);
+	useEffect(() => {
+		const mq = window.matchMedia("(max-width:760px)");
+		const update = () => setNarrow(mq.matches);
+		mq.addEventListener("change", update);
+		update();
+		return () => mq.removeEventListener("change", update);
+	}, []);
+	const [compact, continueStudio] = useState(
+		() => sessionStorage.compactStudio === "yes",
+	);
+	useEffect(() => {
+		if (notice) {
+			const timer = setTimeout(() => notify(""), 3500);
+			return () => clearTimeout(timer);
+		}
+	}, [notice]);
 	const [draftId, newDraft] = useState(() => crypto.randomUUID());
 	const [searchProjects, searchFor] = useState(""),
 		[sortProjects, sortBy] = useState("Recent");
 	const [p, set] = useState(initial),
 		[id, identify] = useState(keyId),
+		[loaded, setLoaded] = useState(false),
 		[list, refresh] = useState<Record<string, Project>>({}),
 		[saved, message] = useState<{ snapshot: Project; failed: boolean }>(),
-		[page, go] = useState("Build"),
+		[page, go] = useState(() => {
+			const tab = sessionStorage.getItem("dronelab.tab");
+			return keyId && tab && Object.hasOwn(pages, tab) ? tab : "Build";
+		}),
 		[idea, setIdea] = useState(""),
 		[modal, show] = useState(""),
 		[sel, pick] = useState(""),
@@ -412,9 +473,35 @@ function App({ initial, keyId }: { initial: Project; keyId: string }) {
 
 		db.then(async (d) => {
 			if (id) {
-				await d.put("projects", p, id);
+				const tx = d.transaction(["projects", "revisions"], "readwrite");
+				const store = tx.objectStore("projects"),
+					history = tx.objectStore("revisions");
+				const old = await store.get(id);
+				if (old && JSON.stringify(old) !== JSON.stringify(p)) {
+					const rows: Revision[] = await history.getAll(revisionRange(id));
+					const auto = rows
+						.filter((v) => v.automatic)
+						.sort((a, b) => b.time - a.time);
+					if (
+						(!auto.length || Date.now() - auto[0].time >= 300000) &&
+						rows.length < 200 &&
+						project.safeParse(old).success
+					) {
+						const snapshot: Revision = {
+							automatic: true,
+							label: "Automatic checkpoint",
+							time: Date.now(),
+							key: crypto.randomUUID(),
+							data: old,
+						};
+						await history.put(snapshot, [id, snapshot.key]);
+						for (const v of auto.slice(5)) await history.delete([id, v.key]);
+					}
+				}
+				await store.put(p, id);
+				await tx.done;
 				if (!active) return;
-				localStorage.last = id;
+				sessionStorage.setItem("dronelab.active", id);
 				message({ snapshot: p, failed: false });
 			}
 			const tx = d.transaction("projects");
@@ -429,9 +516,13 @@ function App({ initial, keyId }: { initial: Project; keyId: string }) {
 						}),
 					),
 				);
-		}).catch(() => {
-			if (active) message({ snapshot: p, failed: true });
-		});
+		})
+			.catch(() => {
+				if (active) message({ snapshot: p, failed: true });
+			})
+			.finally(() => {
+				if (active) setLoaded(true);
+			});
 		return () => {
 			active = false;
 		};
@@ -473,8 +564,12 @@ function App({ initial, keyId }: { initial: Project; keyId: string }) {
 	);
 	const spatial =
 		orbit && page === "Build" && !unsupported && p.parts.length > 0;
+	const bay = useMemo(() => packaging(p), [p]);
 	const outstanding = useMemo(
-		() => validate(p).filter((v) => v.status !== "Pass").length,
+		() =>
+			validate(p).filter(
+				(v) => v.severity === "warning" || v.severity === "error",
+			).length,
 		[p],
 	);
 	const a = useMemo(() => analyze(p), [p]),
@@ -520,18 +615,7 @@ function App({ initial, keyId }: { initial: Project; keyId: string }) {
 	const summary =
 		!kit && p.airframe && parts.length
 			? ([
-					[
-						"Known mass",
-						fmt(parts.reduce((total, item) => total + (item.mass ?? 0), 0)),
-						"g",
-						Weight,
-					],
-					[
-						"Weights",
-						`${parts.filter((v) => v.mass !== null).length}/${parts.length}`,
-						"known",
-						Layers,
-					],
+					metrics[0],
 					[
 						"Power links",
 						String(parts.filter((v) => v.from).length),
@@ -543,7 +627,12 @@ function App({ initial, keyId }: { initial: Project; keyId: string }) {
 			: kit
 				? ([
 						metrics[0],
-						["Capacity", fmt((a.rails[0].b.ah ?? 0) * 1000), "mAh", Battery],
+						[
+							"Capacity",
+							a.rails[0].b.ah == null ? "" : fmt(a.rails[0].b.ah * 1000),
+							"mAh",
+							Battery,
+						],
 						["Energy", fmt(a.rails[0].wh), "Wh", Zap],
 						["Parts list", String(parts.length), "items", Layers],
 					] as const)
@@ -557,20 +646,24 @@ function App({ initial, keyId }: { initial: Project; keyId: string }) {
 		...(kit ? [kit.base, kit.notes, kit.extras] : []),
 		`DRONELAB — ${p.name}`,
 		"Preliminary only. Synthetic and user data may be present.",
-		...metrics.map(([k, v, u]) => `${k} ${v} ${u}`),
-		`Rotor gap mm ${fmt(a.gap)}`,
-		`CG mm ${a.cg?.map(fmt).join(", ") ?? "Unknown"}`,
-		...a.issues,
+		...metrics
+			.filter(([, v]) => v && v !== "\u2014")
+			.map(([k, v, u]) => `${k} ${v} ${u}`),
+		a.gap != null ? `Rotor gap mm ${fmt(a.gap)}` : "",
+		a.cg ? `CG mm ${a.cg.map(fmt).join(", ")}` : "",
+		...integrationNotes(a.issues),
 		"Direct nominal DC only. 80% usable capacity. No flight approval.",
 		...parts.map((v) =>
 			[
 				v.name,
 				v.kind,
 				v.origin,
-				`${v.origin === "Reference" && !v.mass ? "Bundled" : v.mass === null ? "Mass excluded" : [fmt(v.mass), "g"].join(" ")}`,
+				v.mass != null ? `${fmt(v.mass)} g` : "",
 				v.id,
-				`source ${v.from ?? "—"}`,
-			].join(" | "),
+				v.from ? `source ${v.from}` : "",
+			]
+				.filter(Boolean)
+				.join(" | "),
 		),
 	].join("\n");
 	const library = <Library add={add} custom={() => show("Custom component")} />;
@@ -600,7 +693,38 @@ function App({ initial, keyId }: { initial: Project; keyId: string }) {
 		return () => window.removeEventListener("keydown", shortcut);
 	}, [modal]);
 	const [hash, route] = useState(location.hash);
-	const projects = hash === "#projects";
+	useEffect(() => {
+		if (id) sessionStorage.setItem("dronelab.tab", page);
+	}, [id, page]);
+	// An empty string means the user closed a project within this tab.
+	const locked = !id && !Object.keys(list).length;
+	useEffect(() => {
+		function shortcut(e: KeyboardEvent) {
+			if (!id || hash !== "#studio" || modal || (!e.ctrlKey && !e.metaKey))
+				return;
+			if (e.key.toLowerCase() === "k") {
+				e.preventDefault();
+				show("Studio tools");
+			}
+			if (e.key.toLowerCase() === "b") {
+				e.preventDefault();
+				pick("");
+				setFocus((x) => !x);
+			}
+		}
+		window.addEventListener("keydown", shortcut);
+		return () => window.removeEventListener("keydown", shortcut);
+	}, [hash, id, modal]);
+	const projects = hash === "#projects" && !locked;
+	const studio = hash === "#studio" && (!!id || modal === "Find parts");
+	useEffect(() => {
+		if (!loaded || hash !== location.hash || projects || studio) return;
+		if (hash === "#studio" || hash === "#projects") {
+			const next = locked || hash === "#studio" ? "#home" : "#projects";
+			history.replaceState(history.state, "", next);
+			route(next);
+		}
+	}, [loaded, hash, projects, studio, locked]);
 	useEffect(() => {
 		function navigate() {
 			route(location.hash);
@@ -624,9 +748,13 @@ function App({ initial, keyId }: { initial: Project; keyId: string }) {
 			{dark ? <Sun /> : <Moon />}
 		</button>
 	);
-	if (!projects && hash !== "#studio")
+	if (!projects && !studio)
 		return (
 			<ParallaxComponent
+				image={image}
+				attach={attach}
+				locked={locked}
+				active={!!id}
 				dark={dark}
 				themeToggle={themeToggle}
 				projects={() => {
@@ -641,6 +769,8 @@ function App({ initial, keyId }: { initial: Project; keyId: string }) {
 	return (
 		<div
 			id={projects ? "projects" : "studio"}
+			data-mode={mode}
+			style={{ "--studioWidth": `${width}px` } as React.CSSProperties}
 			tabIndex={-1}
 			className={
 				projects
@@ -662,12 +792,12 @@ function App({ initial, keyId }: { initial: Project; keyId: string }) {
 				)}
 				<a className="home" href="#home" aria-label="Landing page">
 					<strong>
-						<Drone />
+						<span className="wingMark" aria-hidden="true" />
 						DRONELAB
 					</strong>
 				</a>
 				{projects && themeToggle}
-				<PageSwitch current={projects ? "projects" : "studio"} />
+				<PageSwitch active={!!id} current={projects ? "projects" : "studio"} />
 				{!projects && (
 					<>
 						<button
@@ -721,13 +851,25 @@ function App({ initial, keyId }: { initial: Project; keyId: string }) {
 						<button
 							type="button"
 							className="outline"
-							onClick={() =>
-								save("project.dronelab.json", JSON.stringify(p, null, 2))
-							}
+							onClick={() => {
+								if (!p.parts.length)
+									return notify("Create a build before exporting.");
+								try {
+									save("project.dronelab.json", JSON.stringify(p, null, 2));
+									notify("Project JSON download requested.");
+								} catch {
+									notify("Download failed. Check browser settings.");
+								}
+							}}
 						>
 							<Download />
 							Export
 						</button>
+						{notice && (
+							<span className="exportNotice" role="status">
+								{notice}
+							</span>
+						)}
 					</>
 				)}
 			</header>
@@ -881,7 +1023,7 @@ function App({ initial, keyId }: { initial: Project; keyId: string }) {
 									<button
 										type="button"
 										onClick={() => {
-											localStorage.removeItem("last");
+											sessionStorage.setItem("dronelab.active", "");
 											identify("");
 											newDraft(crypto.randomUUID());
 											set({
@@ -899,6 +1041,8 @@ function App({ initial, keyId }: { initial: Project; keyId: string }) {
 										Close project
 									</button>
 								</details>
+								<Snapshot p={p} />
+								<Trade p={p} list={list} id={id} />
 								<div className="currentProject">
 									<a className="resumeProject" href="#studio">
 										<Folder />
@@ -937,7 +1081,10 @@ function App({ initial, keyId }: { initial: Project; keyId: string }) {
 						)}
 						{Object.entries(list)
 							.filter(([, v]) =>
-								v.name.toLowerCase().includes(searchProjects.toLowerCase()),
+								[v.name, v.brief]
+									.join(" ")
+									.toLowerCase()
+									.includes(searchProjects.toLowerCase()),
 							)
 							.sort(([, a], [, b]) =>
 								sortProjects === "Name"
@@ -946,62 +1093,101 @@ function App({ initial, keyId }: { initial: Project; keyId: string }) {
 							)
 							.filter(([key]) => key !== id)
 							.map(([key, v]) => (
-								<section className="projectRow" key={key}>
-									<button type="button" onClick={() => open(v, key)}>
-										<Folder />
-										<span>{v.name}</span>
-										<small>
-											{family(v)} / {v.parts.length} parts
-										</small>
-										<ChevronRight />
-									</button>
-									{key !== id && (
-										<button
-											type="button"
-											title="Delete project"
-											onClick={async () => {
-												if (
-													confirm(`Delete ${v.name} and all its revisions?`)
-												) {
-													try {
-														const tx = (await db).transaction(
-															["projects", "revisions"],
-															"readwrite",
-														);
-														await Promise.all([
-															tx.objectStore("projects").delete(key),
-															tx
-																.objectStore("revisions")
-																.delete(revisionRange(key)),
-															tx.done,
-														]);
-													} catch {
-														return alert("Could not delete project.");
-													}
-													const next = { ...list };
-													delete next[key];
-													localStorage.removeItem(
-														`dronelab.wiringNotice.${key}`,
-													);
-													refresh(next);
-												}
-											}}
-										>
-											<Trash2 />
+								<div key={key}>
+									<Snapshot p={v} />
+									<section className="projectRow">
+										<button type="button" onClick={() => open(v, key)}>
+											<Folder />
+											<span title={v.brief}>{v.name}</span>
+											<small>
+												{family(v)} / {v.parts.length} parts
+											</small>
+											<ChevronRight />
 										</button>
-									)}
-								</section>
+										{key !== id && (
+											<button
+												type="button"
+												title="Delete project"
+												onClick={async () => {
+													if (
+														confirm(`Delete ${v.name} and all its revisions?`)
+													) {
+														try {
+															const tx = (await db).transaction(
+																["projects", "revisions"],
+																"readwrite",
+															);
+															await Promise.all([
+																tx.objectStore("projects").delete(key),
+																tx
+																	.objectStore("revisions")
+																	.delete(revisionRange(key)),
+																tx.done,
+															]);
+														} catch {
+															return alert("Could not delete project.");
+														}
+														const next = { ...list };
+														delete next[key];
+														localStorage.removeItem(
+															`dronelab.wiringNotice.${key}`,
+														);
+														refresh(next);
+													}
+												}}
+											>
+												<Trash2 />
+											</button>
+										)}
+									</section>
+								</div>
 							))}
 					</div>
 				</div>
 			) : (
 				<>
+					{narrow && !compact && p.parts.length > 0 && (
+						<dialog
+							ref={(d) => {
+								if (d && !d.open) d.showModal();
+							}}
+							className="desktopAdvice"
+							aria-labelledby="desktop-title"
+							onCancel={() => continueStudio(true)}
+						>
+							<Pocket p={p} />
+							<h2 id="desktop-title">Studio works best on desktop</h2>
+							<p>
+								Use a wider screen for assembly and wiring. You can still work
+								here in compact mode.
+							</p>
+							<button
+								type="button"
+								className="primary"
+								onClick={() => {
+									sessionStorage.compactStudio = "yes";
+									continueStudio(true);
+								}}
+							>
+								Continue on mobile
+							</button>
+							<button
+								type="button"
+								onClick={() => {
+									location.hash = "projects";
+								}}
+							>
+								Back to projects
+							</button>
+						</dialog>
+					)}
 					<nav className={menu ? "open" : ""}>
 						{Object.entries(pages).map(([name, Icon]) => (
 							<button
 								type="button"
 								key={name}
 								aria-label={name}
+								title={name}
 								aria-current={name === page ? "page" : undefined}
 								className={name === page ? "active" : ""}
 								onClick={() => nav(name)}
@@ -1061,6 +1247,26 @@ function App({ initial, keyId }: { initial: Project; keyId: string }) {
 								<h2>{page}</h2>
 							)}
 							<span className="tag">{family(p)}</span>
+							<button
+								className="studioTools"
+								type="button"
+								title="Studio tools (Ctrl + K)"
+								onClick={() => show("Studio tools")}
+							>
+								Tools
+							</button>
+							{plan && (
+								<button
+									type="button"
+									className="outline limitsButton"
+									aria-label="Build requirements"
+									title="Hardware layout and limits"
+									onClick={() => show("Build requirements")}
+								>
+									Limits{bay.unplaced.size > 0 ? " !" : ""}
+									{p.requirements?.length ? ` (${p.requirements.length})` : ""}
+								</button>
+							)}
 							{parts.some((v) => v.origin === "Synthetic") && (
 								<span className="demo">Synthetic demo</span>
 							)}
@@ -1105,6 +1311,17 @@ function App({ initial, keyId }: { initial: Project; keyId: string }) {
 												}
 											>
 												<Orbit
+													capture={(image) => {
+														if (!image)
+															return notify(
+																"Could not capture the current canvas.",
+															);
+														setPlate({ project: p, image });
+														notify(
+															"View added to this report until the next project edit.",
+														);
+													}}
+													cg={a.cg}
 													connections={p.connections}
 													platform={family(p)}
 													key={reset}
@@ -1208,16 +1425,23 @@ function App({ initial, keyId }: { initial: Project; keyId: string }) {
 								)}
 								{!parts.length ? null : (
 									<small className="note">
-										{spatial
-											? "Drag to orbit / Red power / Blue signal / Schematic routes"
-											: "Schematic / XY rotor layout"}
+										{!parts.some((v) => v.kind === "Frame")
+											? "No frame - add one to support wiring"
+											: bay.unplaced.size
+												? `${bay.unplaced.size} unplaced - review Build limits`
+												: spatial
+													? "Power in red / Signal in blue / Mounts and clearance unverified"
+													: "Proposed layout / Review dimensions in Limits"}
 									</small>
 								)}
 							</div>
 						) : (
 							<article>
 								{page === "Performance" && (
-									<Performance p={p} change={change} />
+									<>
+										<Performance p={p} change={change} />
+										<Experiments p={p} change={change} />
+									</>
 								)}
 								{page === "Test" && <Records p={p} change={change} />}
 								{page === "Test" && <Tests p={p} change={change} />}
@@ -1232,14 +1456,30 @@ function App({ initial, keyId }: { initial: Project; keyId: string }) {
 										pick={pick}
 									/>
 								)}
-								{page === "Verify" && <Checks p={p} pick={pick} />}
 								{page === "Verify" && (
-									<>
-										<h3>{a.issues.length} preliminary findings</h3>
-										{a.issues.map((issue, i) => (
+									<Checks
+										p={p}
+										pick={pick}
+										compare={(key) => {
+											pick(key);
+											nav("Compare");
+										}}
+									/>
+								)}
+								{page === "Verify" && (
+									<details
+										open={integrationNotes(a.issues).some((x) =>
+											/unconnected/i.test(x),
+										)}
+									>
+										<summary>
+											Additional integration notes (
+											{integrationNotes(a.issues).length})
+										</summary>
+										{integrationNotes(a.issues).map((issue, i) => (
 											<section key={JSON.stringify([issue, i])}>
 												<TriangleAlert />
-												{issue}
+												{issue.replace(/Unknown/gi, "Data missing for")}
 											</section>
 										))}
 										<p>
@@ -1253,40 +1493,69 @@ function App({ initial, keyId }: { initial: Project; keyId: string }) {
 											dynamics require independent review. No result certifies
 											safety.
 										</p>
-									</>
+									</details>
 								)}
 								{page === "Compare" &&
 									(c ? (
 										<>
 											<h3>Replace {c.name}</h3>
+											{applicable(c, p).length > 0 && (
+												<p>
+													Check each limit below. Replacement disconnects this
+													part. Review wiring afterwards.
+												</p>
+											)}
 											{inventory
 												.filter((v) => roleOf(v) === roleOf(c))
+												.sort(
+													(a, b) =>
+														replacementRank(p, c, a) -
+															replacementRank(p, c, b) ||
+														rank(a, p) - rank(b, p),
+												)
 												.map((v) => {
-													const item = {
-														...v,
-														id: c.id,
-														x: c.x,
-														y: c.y,
-														z: c.z,
-														rotation: c.rotation,
-														alias: c.alias,
-														notes: c.notes,
-														layout: c.layout,
-														from: c.from,
-														signal: c.signal,
-													};
-													const result = analyze(disconnect(p, c, item));
+													const {
+														next,
+														replacement: item,
+														lost,
+													} = swapPreview(p, c, v);
+													const result = analyze(next);
 													return (
 														<section key={v.id}>
+															<details>
+																<summary>
+																	Review impact ({lost.length} links removed)
+																</summary>
+																<Snapshot p={next} />
+																{lost.map((e) => (
+																	<p key={e.id}>
+																		{e.from.name} to {e.to.name}
+																	</p>
+																))}
+															</details>
 															<div>
 																{v.origin} · {v.alias || v.name}
+																{applicable(v, p)
+																	.filter((l) => valueFor(v, l.metric) != null)
+																	.map((l) => (
+																		<small key={l.metric + l.op + l.value}>
+																			{limitMetrics[l.metric][0]}{" "}
+																			{valueFor(v, l.metric)}{" "}
+																			{limitMetrics[l.metric][1]} -{" "}
+																			{meets(v, l) === null
+																				? "Unresolved"
+																				: meets(v, l)
+																					? "Meets limit"
+																					: "Outside limit"}
+																		</small>
+																	))}
 																<small>
 																	{[
 																		c.mass !== null &&
 																			`Installed ${fmt(c.mass)} g`,
 																		v.mass !== null
 																			? `Candidate ${fmt(v.mass)} g`
-																			: "Candidate mass excluded",
+																			: null,
 																		v.min !== null && `Min ${fmt(v.min)} V`,
 																		v.max !== null && `Max ${fmt(v.max)} V`,
 																		v.amps !== null && `${fmt(v.amps)} A`,
@@ -1294,18 +1563,27 @@ function App({ initial, keyId }: { initial: Project; keyId: string }) {
 																			`${fmt(v.diameter)} mm`,
 																		result.mass !== null
 																			? `New total ${fmt(result.mass)} g`
-																			: "Total incomplete",
+																			: null,
 																	]
 																		.filter(Boolean)
 																		.join(" / ")}
 																	. Recheck all disconnected links. ·{" "}
-																	{result.issues.length} findings (was{" "}
-																	{a.issues.length})
+																	{integrationNotes(result.issues).length}{" "}
+																	findings (was{" "}
+																	{integrationNotes(a.issues).length})
 																</small>
 															</div>
 															<button
 																type="button"
-																onClick={() => replace(c, item)}
+																onClick={() => {
+																	if (
+																		!lost.length ||
+																		confirm(
+																			`Replacing this part removes ${lost.length} connections. Continue?`,
+																		)
+																	)
+																		replace(c, item);
+																}}
 															>
 																Replace
 															</button>
@@ -1320,6 +1598,7 @@ function App({ initial, keyId }: { initial: Project; keyId: string }) {
 									))}
 								{page === "Documentation" && (
 									<Documentation
+										image={plate?.project === p ? plate.image : undefined}
 										p={p}
 										change={change}
 										pick={(v) => {
@@ -1344,13 +1623,14 @@ function App({ initial, keyId }: { initial: Project; keyId: string }) {
 												save(
 													"bom.csv",
 													[
-														"Name,Category,Origin,Mass (g)",
+														"Name,Category,Origin,Mass (g),Unit price",
 														...parts.map((v) =>
 															[
 																`"${v.name.replace(/["\r\n]/g, " ").replace(/^([=+@-])/, "'$1")}"`,
 																v.kind,
 																v.origin,
 																v.mass,
+																money(v.price, v.currency),
 															].join(","),
 														),
 													].join("\n"),
@@ -1366,6 +1646,7 @@ function App({ initial, keyId }: { initial: Project; keyId: string }) {
 								)}
 							</article>
 						)}
+						{plan && parts.length > 0 && <StatusStrip p={p} nav={nav} />}
 					</main>
 					<aside>
 						<button
@@ -1415,12 +1696,7 @@ function App({ initial, keyId }: { initial: Project; keyId: string }) {
 												{v.kind === "Motor" || v.kind === "Propeller"
 													? ` ${parts.filter((item) => item.kind === v.kind).indexOf(v) + 1}`
 													: ""}{" "}
-												·{" "}
-												{v.origin === "Reference" && !v.mass
-													? "Bundled"
-													: v.mass === null
-														? "Mass excluded"
-														: [fmt(v.mass), "g"].join(" ")}
+												{v.mass != null && ` · ${fmt(v.mass)} g`}
 											</small>
 										</div>
 										<ChevronRight />
@@ -1449,6 +1725,7 @@ function App({ initial, keyId }: { initial: Project; keyId: string }) {
 										<X />
 									</button>
 								</section>
+								<InspectorHelp p={p} v={c} mode={mode} />
 								<Inspector v={c} />
 								{c.mass === null && productFacts(c)?.mass && (
 									<button
@@ -1497,31 +1774,33 @@ function App({ initial, keyId }: { initial: Project; keyId: string }) {
 									<ChevronDown />
 								</summary>
 								<div>
-									{summary.map(([k, v, u, Icon]) => (
-										<button
-											type="button"
-											key={k}
-											onClick={() =>
-												nav(
-													k === "Parts list" || k === "Weights"
-														? "Documentation"
-														: k === "Total mass" || k === "Known mass"
+									{summary
+										.filter(([, v]) => v && v !== "\u2014")
+										.map(([k, v, u, Icon]) => (
+											<button
+												type="button"
+												key={k}
+												onClick={() =>
+													nav(
+														k === "Parts list"
 															? "Documentation"
-															: k === "Thrust / weight"
-																? "Verify"
-																: "Power",
-												)
-											}
-										>
-											<small>
-												<Icon />
-												{k}
-											</small>
-											<b>
-												{v} <em>{u}</em>
-											</b>
-										</button>
-									))}
+															: k === "Total mass"
+																? "Documentation"
+																: k === "Thrust / weight"
+																	? "Verify"
+																	: "Power",
+													)
+												}
+											>
+												<small>
+													<Icon />
+													{k}
+												</small>
+												<b>
+													{v} <em>{u}</em>
+												</b>
+											</button>
+										))}
 								</div>
 							</details>
 						)}
@@ -1531,7 +1810,7 @@ function App({ initial, keyId }: { initial: Project; keyId: string }) {
 							onClick={() => nav("Verify")}
 						>
 							<ShieldCheck />
-							{outstanding} open checks / {a.issues.length} findings · Review
+							{outstanding} {outstanding === 1 ? "issue" : "issues"} · Review
 							checks
 							<ChevronRight />
 						</button>
@@ -1553,13 +1832,38 @@ function App({ initial, keyId }: { initial: Project; keyId: string }) {
 							<X />
 						</button>
 					</div>
-					{modal === "Find parts" ? (
+					{modal === "Studio tools" ? (
+						<ToolsMenu
+							{...{ p, mode, width, resize, setMode, nav, show }}
+							pages={Object.keys(pages)}
+						/>
+					) : modal === "Build requirements" ? (
+						<Requirements
+							p={p}
+							change={change}
+							inspect={(id) => {
+								pick(id);
+								setFocus(true);
+								nav("Compare");
+							}}
+						/>
+					) : modal === "Find parts" ? (
 						<Planner
+							savedProjects={list}
+							image={image}
 							key={idea}
 							idea={idea}
 							search={setIdea}
 							create={(match) => {
-								open(match);
+								if (
+									sessionStorage.getItem("dronelab.prompt")?.trim() ===
+									idea.trim()
+								)
+									sessionStorage.removeItem("dronelab.prompt");
+								open({
+									...match,
+									name: promptName(match.brief || idea, Object.values(list)),
+								});
 								setFocus(window.innerWidth <= 790);
 								location.hash = "studio";
 								document.getElementById("studio")?.scrollIntoView();
@@ -1588,7 +1892,7 @@ function App({ initial, keyId }: { initial: Project; keyId: string }) {
 	);
 }
 async function start() {
-	const key = localStorage.last;
+	const key = sessionStorage.getItem("dronelab.active");
 	let initial: Project | undefined;
 	if (key)
 		try {
@@ -1601,7 +1905,7 @@ async function start() {
 			initial={
 				initial ?? { version: 1, n: 4, name: "Untitled project", parts: [] }
 			}
-			keyId={initial ? key : ""}
+			keyId={initial && key ? key : ""}
 		/>,
 	);
 }

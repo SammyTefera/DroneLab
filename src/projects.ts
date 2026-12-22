@@ -55,3 +55,55 @@ export function stamp(p: Project, time = Date.now()): Project {
 		updatedAt: time,
 	};
 }
+
+const missions: [RegExp, string][] = [
+	[/\binspect(?:ion|ions|ing|s)?\b/, "Inspection"],
+	[/\bsearch (?:and |& )?rescue\b|\brescue\b/, "Search and rescue"],
+	[/\bmap(?:ping|s)?\b|photogrammetry/, "Mapping"],
+	[/survey/, "Survey"],
+	[/deliver|cargo/, "Delivery"],
+	[/agricultur|crop|farming/, "Agricultural"],
+	[/rac(?:ing|e)\b/, "Racing"],
+	[/cinem|video|film/, "Cinema"],
+	[/photograph|photos/, "Photography"],
+	[/monitor|surveillance/, "Monitoring"],
+	[/freestyle/, "Freestyle"],
+	[/long[ -]range/, "Long-range"],
+	[/\bfpv\b/, "FPV"],
+];
+
+export function promptName(brief: string, projects: Project[]) {
+	const text = brief.toLowerCase();
+	const mission = missions.find(([test]) => test.test(text))?.[1];
+	const type = /underwater|\brov\b/.test(text)
+		? "ROV"
+		: /fixed[ -]wing/.test(text)
+			? "fixed wing"
+			: (text.match(
+					/\b(?:helicopter|tricopter|hexacopter|octocopter|quadcopter)\b/,
+				)?.[0] ?? "drone");
+	const words = text
+		.match(/[\p{L}\p{N}]+/gu)
+		?.filter(
+			(w) =>
+				w.length > 2 &&
+				!/^(?:want|need|like|with|can|for|that|the|and|this|build|design|make|please|would|should|could|create|myself|fly|flying|drone|uav|aircraft|able|which|have|has|some|very|help)$/.test(
+					w,
+				),
+		)
+		.slice(0, 2)
+		.join(" ");
+	const raw = mission
+		? `${mission} ${type}`
+		: type === "drone" && words
+			? `${words.slice(0, 32)} drone`
+			: type === "ROV"
+				? "Underwater ROV"
+				: type;
+	const base = raw[0].toUpperCase() + raw.slice(1);
+	const taken = new Set(projects.map((p) => p.name.toLowerCase()));
+	let name = base;
+	for (let i = 2; taken.has(name.toLowerCase()); i++)
+		name = `${base} (${i})`;
+	return name;
+}

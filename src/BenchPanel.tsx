@@ -52,12 +52,12 @@ export function Bench({ p, change }: StudioProps) {
 			{d && r && (
 				<>
 					<p>
-						{d.motor} / {d.propeller} / {d.voltageV} V ·{" "}
-						{d.esc ?? "ESC unspecified"} · {d.source} · {d.conditions}
+						{d.motor} / {d.propeller} / {d.voltageV} V · {d.esc && `${d.esc} ·`}{" "}
+						{d.source} · {d.conditions}
 					</p>
 					<p>
-						{r.status} · Total propulsion electrical power at hover{" "}
-						{fmt(r.watts)} W. Excludes auxiliary loads.
+						{r.watts != null &&
+							`${r.status} · Total propulsion electrical power at hover ${fmt(r.watts)} W. Excludes auxiliary loads.`}
 					</p>
 					<select
 						aria-label="Propulsion series"
@@ -98,9 +98,7 @@ export function Bench({ p, change }: StudioProps) {
 								Thrust 0–{fmt(x)} N
 							</text>
 						</svg>
-					) : (
-						<p>Series unavailable</p>
-					)}
+					) : null}
 					<button
 						type="button"
 						onClick={() => change({ ...p, dataset: undefined })}

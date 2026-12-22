@@ -15,10 +15,14 @@ export function asCustom(v: Part): Part {
 }
 export function previewCatalog(text: string, csv: boolean, existing: Part[]) {
 	let rows: unknown[];
+	let columns = 5;
 	if (csv) {
 		const [header, ...lines] = text.trim().split(/\r?\n/);
-		if (header !== "name,kind,mass_g,volts,amps")
-			throw Error("Expected name,kind,mass_g,volts,amps");
+		if (header === "name,kind,mass_g,volts,amps,price,currency") columns = 7;
+		else if (header !== "name,kind,mass_g,volts,amps")
+			throw Error(
+				"Expected name,kind,mass_g,volts,amps with optional ,price,currency",
+			);
 		rows = lines.map((line) => line.split(","));
 	} else {
 		rows = JSON.parse(text);
@@ -36,10 +40,17 @@ export function previewCatalog(text: string, csv: boolean, existing: Part[]) {
 			let v: Part;
 			if (csv && Array.isArray(row)) {
 				const [name, kind, mass, volts, amps] = row;
-				if (row.length !== 5 || !kinds.includes(kind))
+				if (row.length !== columns || !kinds.includes(kind))
 					throw Error("Invalid category or column count");
 				const n = (x: string) => (x.trim() ? Number(x) : null);
-				v = make(kind, name, { mass: n(mass), volts: n(volts), amps: n(amps) });
+				v = make(kind, name, {
+					mass: n(mass),
+					volts: n(volts),
+					amps: n(amps),
+					...(columns === 7
+						? { price: n(row[5]), currency: row[6] || null }
+						: {}),
+				});
 			} else v = part.parse(row);
 			if (v.origin !== "User" || v.from || v.signal)
 				throw Error("Expected a detached User definition");

@@ -1,7 +1,20 @@
+import { lightXL5, xl5 } from "./fpv.ts";
 import type { Part } from "./model.ts";
 
 export type Item = Pick<Part, "kind" | "name"> &
-	Partial<Pick<Part, "mass" | "diameter" | "volts" | "ah">> & { url?: string };
+	Partial<
+		Pick<
+			Part,
+			| "mass"
+			| "diameter"
+			| "volts"
+			| "ah"
+			| "role"
+			| "spec"
+			| "price"
+			| "currency"
+		>
+	> & { url?: string };
 export type Kit = {
 	id: string;
 	name: string;
@@ -168,6 +181,8 @@ function nano(id: string, purpose: string, keys: string[]): Kit {
 	};
 }
 export const kits: Kit[] = [
+	xl5,
+	lightXL5,
 	air("Racing"),
 	air("Freestyle"),
 	air("Air75"),

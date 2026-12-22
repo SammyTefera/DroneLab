@@ -1,12 +1,33 @@
 import { useMemo, useState } from "react";
 import { Bench } from "./BenchPanel";
+import { Plates, Shopping } from "./BuildBook";
 import { distribution, validate } from "./checks";
-import { roleOf } from "./directory";
+import { family, roleOf } from "./directory";
 import type { StudioProps } from "./Hardware";
 import { link, vendor } from "./Inventory";
-import { analyze, fmt, type Project } from "./model";
-import { flight, inertia, type Metric, metrics, sensitivity } from "./physics";
-import { bom, breakdown, csv, download, reportText, residual } from "./report";
+import { Evidence } from "./Launch";
+import { analyze, fmt, type Project, stockKit } from "./model";
+import { Plate } from "./Plate";
+import {
+	experimental,
+	flight,
+	inertia,
+	type Metric,
+	metrics,
+	sensitivity,
+} from "./physics";
+import {
+	bom,
+	breakdown,
+	csv,
+	download,
+	money,
+	railLabel,
+	reportText,
+	residual,
+	summary,
+	visibleCheck,
+} from "./report";
 
 const labels = {
 	gravity: "Gravity m/s²",
@@ -53,9 +74,15 @@ export function Performance({ p, change }: StudioProps) {
 		<div className="engineering">
 			<p>
 				{p.n} configured rotors · {p.options?.gravity ?? 9.80665} m/s² gravity ·
-				Preliminary estimates. A dash means missing inputs or unsupported
-				geometry.
+				Preliminary estimates. {stockKit(p)?.notes}{" "}
+				{experimental(family(p)) &&
+					"Experimental aircraft. Unsupported geometry for rotor analysis."}{" "}
+				{p.options?.density === undefined &&
+					p.options?.pressure === undefined &&
+					p.options?.temperature === undefined &&
+					"Assumed sea-level density 1.225 kg/m³."}
 			</p>
+			<Evidence p={p} />
 			<details open>
 				<summary>Conditions and assumptions</summary>
 				<form
@@ -98,18 +125,20 @@ export function Performance({ p, change }: StudioProps) {
 						</tr>
 					</thead>
 					<tbody>
-						{keys.map((k) => (
-							<tr key={k}>
-								<td>
-									<details>
-										<summary>{metrics[k][0]}</summary>
-										{metrics[k][2]}
-									</details>
-								</td>
-								<td>{fmt(f[k])}</td>
-								<td>{metrics[k][1]}</td>
-							</tr>
-						))}
+						{keys
+							.filter((k) => f[k] != null)
+							.map((k) => (
+								<tr key={k}>
+									<td>
+										<details>
+											<summary>{metrics[k][0]}</summary>
+											{metrics[k][2]}
+										</details>
+									</td>
+									<td>{Number(f[k]?.toPrecision(5))}</td>
+									<td>{metrics[k][1]}</td>
+								</tr>
+							))}
 					</tbody>
 				</table>
 			</div>
@@ -207,22 +236,22 @@ export function Performance({ p, change }: StudioProps) {
 						Export sweep CSV
 					</button>
 				</>
-			) : (
-				<p>Complete inputs for {metrics[output][0]} to plot this sweep.</p>
-			)}
+			) : null}
 		</div>
 	);
 }
 export function Checks({
 	p,
 	pick,
+	compare,
 }: {
+	compare: (id: string) => void;
 	p: Project;
 	pick: (id: string) => void;
 }) {
 	const [status, filter] = useState(""),
 		[query, search] = useState("");
-	const all = useMemo(() => validate(p), [p]);
+	const all = useMemo(() => validate(p).filter(visibleCheck), [p]);
 	const rows = all.filter(
 		(r) =>
 			(!status || status === r.status) &&
@@ -245,7 +274,7 @@ export function Checks({
 					onChange={(e) => filter(e.target.value)}
 				>
 					<option value="">All checks</option>
-					{["Fail", "Unknown", "Warning", "Pass"].map((s) => (
+					{["Fail", "Warning", "Data missing", "Pass"].map((s) => (
 						<option key={s} value={s}>
 							{s} ({all.filter((v) => v.status === s).length})
 						</option>
@@ -260,25 +289,66 @@ export function Checks({
 				/>
 			</div>
 			{!rows.length && <p>No matching checks.</p>}
-			{rows.map((r) => (
-				<section key={JSON.stringify(r)}>
-					<div>
-						<b>
-							{r.status} · {r.rule}
-						</b>
-						<p>{r.message}</p>
-						<div className="row">
-							{p.parts
-								.filter((v) => r.ids.includes(v.id))
-								.map((v) => (
-									<button key={v.id} type="button" onClick={() => pick(v.id)}>
-										{v.alias || v.name}
-									</button>
-								))}
-						</div>
-					</div>
-				</section>
-			))}
+			{(["error", "warning", "data-missing", "info"] as const).map((level) => {
+				const group = rows.filter((r) => r.severity === level);
+				if (!group.length) return null;
+				return (
+					<details
+						key={level}
+						open={
+							!!status || !!query || level === "error" || level === "warning"
+						}
+					>
+						<summary>
+							{level} ({group.length})
+						</summary>
+						{group.map((r) => (
+							<section key={JSON.stringify(r)}>
+								<div>
+									<b>
+										{r.severity} · {r.rule}
+									</b>
+									<p>{r.message}</p>
+									{level === "error" && r.ids.length > 0 && (
+										<button
+											type="button"
+											onClick={() =>
+												compare(
+													r.rule === "Electrical.voltage" ? r.ids[1] : r.ids[0],
+												)
+											}
+										>
+											Compare replacements for{" "}
+											{
+												p.parts.find(
+													(v) =>
+														v.id ===
+														(r.rule === "Electrical.voltage"
+															? r.ids[1]
+															: r.ids[0]),
+												)?.name
+											}
+										</button>
+									)}
+									<div className="row">
+										{p.parts
+											.filter((v) => r.ids.includes(v.id))
+											.map((v) => (
+												<button
+													key={v.id}
+													type="button"
+													onClick={() => pick(v.id)}
+												>
+													{v.alias || v.name}
+												</button>
+											))}
+									</div>
+								</div>
+							</section>
+						))}
+					</details>
+				);
+			})}
 		</div>
 	);
 }
@@ -295,13 +365,12 @@ export function Budget({ p }: { p: Project }) {
 			{rails.map((r) => (
 				<section key={r.source.id}>
 					<div>
-						{r.source.name} · {fmt(r.voltage)} V · {fmt(r.known)} A known ·{" "}
-						{r.unknown} unknown · {fmt(r.watts)} W
+						{railLabel(r)}
 						<p>
 							{r.over
 								? "Over limit"
 								: r.margin === null
-									? "Headroom unknown"
+									? null
 									: `${fmt(r.margin)} A remaining · ${fmt(r.percent)}%`}
 						</p>
 						{r.percent !== null && (
@@ -319,10 +388,34 @@ export function Budget({ p }: { p: Project }) {
 	);
 }
 export function Records({ p, change }: StudioProps) {
+	const current = flight(p);
+	const readings = [
+		["Loaded mass", "g", current.kg == null ? null : current.kg * 1000],
+		["Input power", "W", current.power],
+		["Endurance", "min", current.minutes],
+	] as const;
+	const [choice, preset] = useState("");
+	const selected = readings.find(([key]) => key === choice);
+
 	return (
 		<div className="engineering">
 			<details>
 				<summary>Test records ({p.observations?.length ?? 0})</summary>
+				<label>
+					Start a comparison
+					<select value={choice} onChange={(e) => preset(e.target.value)}>
+						<option value="">Manual record</option>
+						{readings
+							.filter(([, , value]) => value != null)
+							.map(([name]) => (
+								<option key={name}>{name}</option>
+							))}
+					</select>
+				</label>
+				<p>
+					Record the actual measured value, units, instrument and configuration.
+					Predictions reflect this project when selected.
+				</p>
 				<form
 					className="fields"
 					onSubmit={(e) => {
@@ -357,6 +450,24 @@ export function Records({ p, change }: StudioProps) {
 						<label key={k}>
 							{k}
 							<input
+								key={
+									["title", "unit", "predicted", "measured"].includes(k)
+										? choice
+										: k
+								}
+								defaultValue={
+									selected
+										? k === "title"
+											? selected[0]
+											: k === "unit"
+												? selected[1]
+												: k === "predicted"
+													? selected[2] == null
+														? ""
+														: Number(selected[2].toPrecision(10))
+													: undefined
+										: undefined
+								}
 								name={k}
 								required={[
 									"title",
@@ -387,8 +498,9 @@ export function Records({ p, change }: StudioProps) {
 								{o.title} · {o.date} · {o.predicted} predicted / {o.measured}{" "}
 								measured {o.unit}
 								<p>
-									Measured minus predicted {fmt(r.error)} {o.unit} · absolute
-									error relative to measured {fmt(r.ape)}%
+									Measured minus predicted {fmt(r.error)} {o.unit}
+									{r.ape != null &&
+										` · absolute error relative to measured ${fmt(r.ape)}%`}
 								</p>
 								{o.notes}
 							</div>
@@ -412,22 +524,35 @@ export function Records({ p, change }: StudioProps) {
 	);
 }
 export function Documentation({
+	image,
 	p,
 	change,
 	pick,
-}: StudioProps & { pick: (id: string) => void }) {
+}: StudioProps & { image?: string; pick: (id: string) => void }) {
 	const [q, search] = useState("");
 	const rows = bom(p).filter((r) =>
 		r.v.name.toLowerCase().includes(q.toLowerCase()),
 	);
+	const categories = breakdown(p).filter(([, r]) => !r.unknown);
+	const hasMass = rows.some(({ v }) => v.mass != null),
+		hasCost = rows.some(({ v }) => v.price != null);
 	const text = reportText(p),
 		a = analyze(p);
 	return (
 		<div className="engineering">
 			<h3>Bill of materials</h3>
+			<details>
+				<summary>Technical drawing</summary>
+				<Plate p={p} />
+			</details>
+			<Shopping p={p} />
+			<Evidence p={p} />
+			<p>{summary(p)}</p>
+			<p>Check quotes before purchase.</p>
 			<div className="row">
 				<input
 					type="search"
+					placeholder="Search BOM"
 					aria-label="Search BOM"
 					value={q}
 					onChange={(e) => search(e.target.value)}
@@ -445,15 +570,19 @@ export function Documentation({
 									"Count",
 									"Each g",
 									"Combined g",
+									"Each cost",
+									"Total cost",
 									"Origin",
 								],
-								...rows.map(({ v, qty, total }) => [
+								...rows.map(({ v, qty, total, cost }) => [
 									vendor(v),
 									v.name,
 									roleOf(v),
 									qty,
 									v.mass,
 									total,
+									money(v.price, v.currency),
+									money(cost, v.currency),
 									v.origin,
 								]),
 							]),
@@ -470,12 +599,22 @@ export function Documentation({
 							<th>Model</th>
 							<th>Source</th>
 							<th>Qty</th>
-							<th>Each g</th>
-							<th>Total g</th>
+							{hasMass && (
+								<>
+									<th>Each g</th>
+									<th>Total g</th>
+								</>
+							)}
+							{hasCost && (
+								<>
+									<th>Each cost</th>
+									<th>Total cost</th>
+								</>
+							)}
 						</tr>
 					</thead>
 					<tbody>
-						{rows.map(({ v, qty, total }) => (
+						{rows.map(({ v, qty, total, cost, ids }) => (
 							<tr key={v.id}>
 								<td>
 									<button type="button" onClick={() => pick(v.id)}>
@@ -492,29 +631,88 @@ export function Documentation({
 									)}
 								</td>
 								<td>{qty}</td>
-								<td>{fmt(v.mass)}</td>
-								<td>{fmt(total)}</td>
+								{hasMass && (
+									<>
+										<td>{v.mass != null && fmt(v.mass)}</td>
+										<td>{total != null && fmt(total)}</td>
+									</>
+								)}
+								{hasCost && (
+									<>
+										<td>
+											{v.price != null && (
+												<>
+													{v.currency ?? "USD"}{" "}
+													{v.quotedAt && (
+														<small>
+															Entered{" "}
+															{new Date(v.quotedAt).toLocaleDateString()}
+														</small>
+													)}
+													<input
+														type="number"
+														min="0"
+														max="10000000"
+														step="0.01"
+														style={{ width: 110 }}
+														key={v.id + String(v.price)}
+														aria-label={`Unit price ${v.name}`}
+														defaultValue={v.price ?? ""}
+														onBlur={(e) => {
+															const x = e.currentTarget;
+															if (!x.reportValidity()) {
+																x.value = String(v.price ?? "");
+																return;
+															}
+															const price =
+																x.value === "" ? null : x.valueAsNumber;
+															if (price !== (v.price ?? null))
+																change({
+																	...p,
+																	parts: p.parts.map((part) =>
+																		ids.includes(part.id)
+																			? {
+																					...part,
+																					price,
+																					quotedAt:
+																						price === null
+																							? undefined
+																							: Date.now(),
+																					currency: v.currency ?? "USD",
+																				}
+																			: part,
+																	),
+																});
+														}}
+													/>
+												</>
+											)}
+										</td>
+										<td>{money(cost, v.currency)}</td>
+									</>
+								)}
 							</tr>
 						))}
 					</tbody>
 				</table>
 			</div>
-			<details>
-				<summary>Estimated diagonal inertia</summary>
-				<p>
-					Diagonal inertia about CG, kg m<sup>2</sup> (X / Y / Z). Uniform
-					axis-aligned boxes plus parallel-axis correction.
-				</p>
-				{inertia(p)
-					?.map((n) => n.toPrecision(5))
-					.join(" / ") ??
-					"Enter each component mass and box dimensions. Rotated solids are unsupported."}
-			</details>
-			<h3>Mass by category · known grams</h3>
-			<p>CG mm {a.cg?.map(fmt).join(" / ") ?? "unavailable"}</p>
-			{breakdown(p).map(([name, r]) => (
+			{inertia(p) && (
+				<details>
+					<summary>Estimated diagonal inertia</summary>
+					<p>
+						Diagonal inertia about CG, kg m<sup>2</sup> (X / Y / Z). Uniform
+						axis-aligned boxes plus parallel-axis correction.
+					</p>
+					{inertia(p)
+						?.map((n) => n.toPrecision(5))
+						.join(" / ")}
+				</details>
+			)}
+			{categories.length > 0 && <h3>Mass by category (g)</h3>}
+			{a.cg && <p>CG mm {a.cg.map(fmt).join(" / ")}</p>}
+			{categories.map(([name, r]) => (
 				<div key={name}>
-					{name} · {fmt(r.mass)} g known · {r.unknown} missing
+					{name} · {fmt(r.mass)} g
 					<meter
 						aria-label={name}
 						min={0}
@@ -569,9 +767,27 @@ export function Documentation({
 			</div>
 			<details className="preview">
 				<summary>Report preview</summary>
+				{image && (
+					<img
+						className="renderPlate"
+						src={image}
+						alt="Illustrative assembly capture"
+					/>
+				)}
+				<Plates p={p} />
 				<div style={{ whiteSpace: "pre-wrap" }}>{text}</div>
 			</details>
-			<div className="printReport">{text}</div>
+			<div className="printReport">
+				{image && (
+					<img
+						className="renderPlate"
+						src={image}
+						alt="Illustrative assembly capture"
+					/>
+				)}
+				<Plates p={p} />
+				{text}
+			</div>
 		</div>
 	);
 }

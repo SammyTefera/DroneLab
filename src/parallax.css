@@ -82,9 +82,13 @@
 	font-size: 18px;
 	height: 48px;
 }
-#home .brand svg {
-	width: 30px;
-	height: 30px;
+.wingMark {
+	display: inline-block;
+	flex: none;
+	width: 38px;
+	height: 24px;
+	background-color: currentColor;
+	mask: url("/dronelab.svg") center / contain no-repeat;
 }
 .tube {
 	background: #101012;

@@ -1,5 +1,7 @@
+import { displayScale } from "./bay";
 import { family, scheme } from "./directory";
 import { analyze, displayParts, type Part, type Project } from "./model";
+import { along, mounts } from "./mounts";
 export function Airframe({
 	p,
 	selected,
@@ -33,11 +35,10 @@ export function Airframe({
 	}
 	const find = (k: string) => p.parts.find((c) => c.kind === k);
 	const shown = displayParts(p.parts);
+	const scale = displayScale(p.parts, shown);
+	const layout = mounts(shown, family(p), p.connections, scale);
+	const bay = layout.bay;
 	const cg = analyze({ ...p, parts: shown }).cg;
-	const factor = shown.find((v) => v.kind === "Motor" && v.x !== 0);
-	const scale = factor
-		? factor.x / (p.parts.find((v) => v.id === factor.id)?.x || 1)
-		: 1;
 
 	const motors = shown.filter((c) => c.kind === "Motor"),
 		props = shown.filter((c) => c.kind === "Propeller");
@@ -48,7 +49,16 @@ export function Airframe({
 				Math.max(Math.abs(c.x), Math.abs(c.y)) + (c.diameter ?? 60) / 2 + 15,
 		),
 	);
-	const at = (c: Part) => `translate(${c.x} ${-c.y})`;
+	const helicopter = family(p) === "Helicopter";
+	const hybrid = family(p) === "Quadplane VTOL";
+	const axial = (i: number) =>
+		family(p) === "Fixed wing" ||
+		(hybrid && i === 4) ||
+		(helicopter && i === 1);
+	const at = (c: Part) => {
+		const pos = bay.placed.get(c.id) ?? bay.outside.get(c.id) ?? c;
+		return `translate(${pos.x} ${-pos.y})`;
+	};
 	return (
 		<svg
 			viewBox={[-r, -r, 2 * r, 2 * r].join(" ")}
@@ -85,17 +95,19 @@ export function Airframe({
 				</g>
 			</defs>
 			{discs &&
-				props.map((c) => (
-					<circle
-						key={c.id}
-						transform={at(c)}
-						r={(c.diameter ?? 0) / 2}
-						stroke="#ffab70"
-						strokeWidth="1.3"
-						strokeDasharray="6 5"
-						fill="#ff8d4110"
-					/>
-				))}
+				props.map((c, i) =>
+					axial(i) ? null : (
+						<circle
+							key={c.id}
+							transform={at(c)}
+							r={(c.diameter ?? 0) / 2}
+							stroke="#ffab70"
+							strokeWidth="1.3"
+							strokeDasharray="6 5"
+							fill="#ff8d4110"
+						/>
+					),
+				)}
 			<g style={{ filter: "drop-shadow(2px 8px 5px #162e5038)" }}>
 				{find("Frame") && (
 					<g {...select(find("Frame") as Part)}>
@@ -107,7 +119,21 @@ export function Airframe({
 								strokeWidth="5"
 							/>
 						)}
-						{scheme(family(p)) === "special" && (
+						{helicopter && motors[1] && (
+							<g>
+								<path
+									d={`M0 0L${motors[1].x} ${-motors[1].y}`}
+									stroke="url(#steel)"
+									strokeWidth="23"
+								/>
+								<path
+									transform={at(motors[1])}
+									d="M-64 -38L0 -53L64 -38V-24H-64Z"
+									fill="url(#steel)"
+								/>
+							</g>
+						)}
+						{scheme(family(p)) === "special" && !helicopter && (
 							<rect
 								x="-145"
 								y="-155"
@@ -117,27 +143,20 @@ export function Airframe({
 								fill="url(#steel)"
 							/>
 						)}
-						{scheme(family(p)) === "rotor" &&
-							motors.map((c) => (
-								<g
-									key={c.id}
-									transform={`rotate(${(Math.atan2(-c.y, c.x) * 180) / Math.PI})`}
-								>
-									{["#10141c", "url(#steel)", "url(#weave)"].map((s, i) => (
-										<path
-											key={s}
-											d={`M0 0H${Math.hypot(c.x, c.y)}`}
-											stroke={s}
-											strokeWidth={[37, 33, 22][i]}
-										/>
-									))}
-									<path
-										d="M88 -16v32m7 -32v32"
-										stroke="#ff7025"
-										strokeWidth="5"
+						{Array.from(layout.arms, ([id, points]) => (
+							<g key={id}>
+								{["#10141c", "url(#steel)", "url(#weave)"].map((stroke, i) => (
+									<polyline
+										key={stroke}
+										fill="none"
+										stroke={stroke}
+										strokeWidth={[36, 32, 24][i]}
+										strokeLinejoin="round"
+										points={points.map((p) => [p.x, -p.y].join(",")).join(" ")}
 									/>
-								</g>
-							))}
+								))}
+							</g>
+						))}
 						<path
 							d="M-53 -115H53L81 -78L58 -25V25L81 78L50 115H-50L-81 78L-58 25V-25L-81 -78Z"
 							fill="url(#weave)"
@@ -161,6 +180,106 @@ export function Airframe({
 						))}
 					</g>
 				)}
+				{layout.frame && (
+					<g data-harness="" pointerEvents="none">
+						{layout.cables.map(({ edge, tracks, phase }) => (
+							<g key={edge.id} data-phase={phase || undefined}>
+								{tracks.map((track, i) => (
+									<polyline
+										key={phase ? ["u", "v", "w"][i] : edge.id}
+										fill="none"
+										stroke={
+											phase ? "#cfab87" : edge.signal ? "#66c9eb" : "#e97956"
+										}
+										strokeWidth={phase ? 3 : 3.5}
+										strokeLinejoin="round"
+										strokeLinecap="round"
+										points={track.map((p) => [p.x, -p.y].join(",")).join(" ")}
+									/>
+								))}
+							</g>
+						))}
+						{Array.from(
+							layout.arms,
+							([id, path]) =>
+								Math.hypot(path[path.length - 1].x, path[path.length - 1].y) >
+									135 && (
+									<g key={id}>
+										{[0.46, 0.8].map((f) => {
+											const clip = along(path, f);
+											return (
+												<g
+													key={f}
+													transform={`translate(${clip.x} ${-clip.y}) rotate(${(-clip.angle * 180) / Math.PI})`}
+												>
+													<rect
+														x="-5"
+														y="-18"
+														width="10"
+														height="36"
+														rx="3"
+														fill="#101318"
+													/>
+													<rect
+														x="-2"
+														y="-13"
+														width="4"
+														height="26"
+														rx="1"
+														fill="#709c99"
+													/>
+												</g>
+											);
+										})}
+									</g>
+								),
+						)}
+					</g>
+				)}
+				{layout.frame &&
+					shown.map((v) => {
+						const pad = layout.pads.get(v.id);
+						return (
+							pad && (
+								<g
+									key={v.id}
+									{...select(v)}
+									transform={`translate(${pad.x} ${-pad.y}) rotate(${(-pad.angle * 180) / Math.PI})`}
+								>
+									<rect
+										x="-20"
+										y="-13"
+										width="40"
+										height="26"
+										rx="4"
+										fill="#12181e"
+										stroke="#68747c"
+										strokeWidth="2"
+									/>
+									<rect
+										x="-17"
+										y="-10"
+										width="34"
+										height="20"
+										rx="2"
+										fill="#23504e"
+									/>
+									{[-10, 0, 10].map((x) => (
+										<rect
+											key={x}
+											x={x - 4}
+											y="-7"
+											width="8"
+											height="14"
+											rx="1"
+											fill="#16181b"
+											stroke="#81888b"
+										/>
+									))}
+								</g>
+							)
+						);
+					})}
 				{find("Camera") && (
 					<g {...select(find("Camera") as Part)}>
 						<rect
@@ -183,14 +302,8 @@ export function Airframe({
 						/>
 					</g>
 				)}
-				{find("Battery") && (
+				{find("Battery") && bay.external.has(find("Battery")?.id ?? "") && (
 					<g {...select(find("Battery") as Part)}>
-						<path
-							d="M24 83Q87 132 35 47"
-							fill="none"
-							stroke="#da492f"
-							strokeWidth="7"
-						/>
 						<rect
 							x="-41"
 							y="-102"
@@ -215,41 +328,71 @@ export function Airframe({
 						))}
 					</g>
 				)}
-				{find("Controller") && (
-					<g {...select(find("Controller") as Part)}>
+				{layout.frame && (
+					<g data-bay="">
 						<rect
-							x="-36"
-							y="-56"
-							width="72"
-							height="112"
-							rx="8"
-							fill="url(#blue)"
-							stroke="#602108"
-							strokeWidth="4"
+							x={-bay.bounds.width / 2}
+							y={-bay.bounds.length / 2}
+							width={bay.bounds.width}
+							height={bay.bounds.length}
+							fill="#14191fee"
+							stroke="#98a9af"
+							strokeWidth="2"
+							rx="4"
 						/>
-						<path d="M-13 -13L0 -36L13 -13L0 -20Z" fill="white" />
-						<text
-							y="9"
-							fill="white"
-							fontSize="10"
-							fontWeight="800"
-							textAnchor="middle"
-						>
-							DRONELAB
-						</text>
-						{[-20, -10, 0, 10, 20].map((x) => (
-							<rect
-								key={x}
-								x={x - 3}
-								y="28"
-								width="6"
-								height="16"
-								rx="2"
-								fill="#622100"
-							/>
-						))}
+						{shown.map((v) => {
+							const slot = bay.placed.get(v.id);
+							if (!slot) return null;
+							return (
+								<g key={v.id} transform={at(v)} {...select(v)}>
+									<title>{v.name}</title>
+									<rect
+										x={-slot.width / 2}
+										y={-slot.length / 2}
+										width={slot.width}
+										height={slot.length}
+										rx="2"
+										fill={
+											v.kind === "Controller"
+												? "url(#blue)"
+												: v.kind === "Battery"
+													? "#444a53"
+													: "#25514c"
+										}
+										stroke={slot.estimated ? "#e2c38d" : "#acf4e1"}
+										strokeDasharray={slot.estimated ? "3 2" : undefined}
+										strokeWidth="1.3"
+									/>
+									<rect
+										x={-slot.width * 0.28}
+										y={-slot.length * 0.25}
+										width={slot.width * 0.56}
+										height={slot.length * 0.5}
+										fill="#111923"
+										rx="1"
+									/>
+								</g>
+							);
+						})}
 					</g>
 				)}
+				{shown
+					.filter((v) => bay.outside.has(v.id))
+					.map((v) => (
+						<g key={v.id} transform={at(v)} {...select(v)}>
+							<rect
+								x="-10"
+								y="-8"
+								width="20"
+								height="16"
+								rx="3"
+								fill="#233132"
+								stroke="#abd2c6"
+								strokeWidth="2"
+							/>
+							<circle r="4" fill="#8fa6ab" />
+						</g>
+					))}
 				{motors.map((c) => (
 					<g key={c.id} transform={at(c)} {...select(c)}>
 						{[34, 30, 26, 23].map((r, i) => (
@@ -275,7 +418,7 @@ export function Airframe({
 				{props.map((c, i) => (
 					<g
 						key={c.id}
-						transform={`${at(c)} rotate(${[23, -32, 39, -21][i % 4]}) scale(${(c.diameter ?? 170) / 304.8})`}
+						transform={`${at(c)} rotate(${axial(i) ? 0 : [23, -32, 39, -21][i % 4]}) scale(${(c.diameter ?? (helicopter ? (i === 0 ? 360 : 75) : 170)) / 304.8}) scale(1 ${axial(i) ? 0.35 : 1})`}
 						{...select(c)}
 					>
 						{[0, 180].map((a) => (
@@ -328,7 +471,12 @@ export function Airframe({
 				/>
 			)}
 			{shown
-				.filter((v) => v.kind !== "Motor" && v.kind !== "Propeller")
+				.filter(
+					(v) =>
+						v.kind !== "Motor" &&
+						v.kind !== "Propeller" &&
+						!bay.unplaced.has(v.id),
+				)
 				.map((v) => (
 					<g key={v.id} transform={at(v)} pointerEvents="none">
 						{v.spec?.width && v.spec.length ? (
@@ -342,9 +490,7 @@ export function Airframe({
 								stroke="white"
 								strokeWidth="2"
 							/>
-						) : (
-							<circle r="4" fill="white" />
-						)}
+						) : null}
 						{v.id === selected?.id && (
 							<text y={-14} fill="white" fontSize="16">
 								{v.alias || v.name}

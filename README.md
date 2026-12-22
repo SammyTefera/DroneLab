@@ -1,25 +1,49 @@
-# DroneLab
-Open-source UAV hardware integration and engineering validation platform
+# DRONELAB | UAV Engineering Studio
 
-## DRONELAB · UAV Engineering Studio
+**0.1.0 beta ? Local review**
 
-Build smarter. Fly better.
+Describe a civilian drone, compare hardware, inspect the assembly and trace electrical connections. The local rules engine works in the browser without a backend, accounts or AI services.
 
-A browser-local hardware workbench for inspecting a preliminary assembly, tracing direct power connections and documenting assumptions. New users start with an empty workspace. The optional inspection demo is synthetic. Never use these estimates as flight approval.
+![Freestyle quadcopter in the Studio](docs/assembly-beta.png)
 
-![Build view of the synthetic inspection quad](docs/studio.png)
+[Watch the silent walkthrough](public/studio-tour.mp4) ? [Reference case and validation worksheet](docs/BETA.md) ? [Studio workflows](docs/STUDIO_UPGRADES.md)
+
+See [Design](docs/design-beta.png) and the [exploded assembly](docs/exploded-beta.png).
+
+Choose **Try an example build** on Design. Rotate a freestyle quad, indoor racer or survey hexacopter, then review the proposed parts. Creating a build saves an independent project. The optional inspection example is synthetic.
+
+## System architecture
+
+```mermaid
+flowchart LR
+    A[Design brief] --> B[Local rules and catalog]
+    B --> C[Editable proposal]
+    C --> D[Validated project graph]
+    D <--> E[IndexedDB and revisions]
+    D --> F[Placement and power paths]
+    F --> G[Three.js assembly and SVG diagrams]
+    D --> H[Physics and validation]
+    H --> I[Reports and comparisons]
+    D --> I
+```
+
+| Wiring review | Performance |
+| --- | --- |
+| ![Local wiring graph](docs/wire-beta.png) | ![Engineering calculations](docs/performance-beta.png) |
 
 ### Start from an idea
 
 Describe a drone on the opening screen, in the empty workbench or under Projects, using Start from an idea. Review the suggested models and quantities, then choose Create this build. The project saves separately with your brief. Documentation keeps the parts list and manufacturer links.
 
-The local planner combines platform geometry, use-case terms, requested equipment and named catalog products. Review the editable stack, change counts, switch models or add a requirement. A requirement represents hardware that still needs to be selected. Eight stock configurations remain optional for relevant prompts. The planner cannot validate every natural-language constraint, verify stock or certify a build.
+The local planner combines platform geometry, use-case terms, requested equipment and named catalog products. Review the editable stack, change counts, switch models or add a requirement. A requirement represents hardware that still needs to be selected. Stock configurations remain optional for relevant prompts. The planner cannot validate every natural-language constraint, verify stock or certify a build.
+
+See [Studio workflows](docs/STUDIO_UPGRADES.md) for build comparisons, pricing, inspection, engineering studies and recovery.
 
 ### Run locally
 
-Use Node.js 24 and npm. Run `npm ci --ignore-scripts`, then `npm run dev`. The base URL opens the landing page. Use `#studio` for the independent workbench and the logo to return. The project menu supports named projects, type selection, duplication, revisions and import.
+Use Node.js 24 and npm. Run `npm ci --ignore-scripts`, then `npm run dev`. The base URL opens the landing page. Create or open a build to use the Studio. The project menu supports named projects, type selection, duplication, revisions and import.
 
-Use the top switcher to move between Design, Open studio and Projects. Open Build summary in the Assembly sidebar for mass, power and parts metrics. Choose Assembly and select a component to inspect its read-only ratings. Compare offers replacements. Catalog can be filtered by supplier and category. Unknown fields indicate missing data. Drag to orbit the illustrative 3D assembly or choose Plan. Switch between Assembled and Exploded, filter labels by hardware or electrical parts, and use the cable button to toggle routes. Use 3D in Catalog to inspect a model. These models represent component families and are not dimensioned CAD. Select a route in Wire or Power to inspect endpoints and available manufacturer drawings. Unverified connections need review against both manuals.
+Use the top switcher to move between Design, Open studio and Projects. Open Build summary in the Assembly sidebar for mass, power and parts metrics. Choose Assembly and select a component to inspect its read-only ratings. Compare offers replacements. Catalog can be filtered by supplier and category. Unavailable metrics are omitted. Open Data & assumptions in Performance for source links. Drag to orbit the illustrative 3D assembly or choose Plan. Switch between Assembled and Exploded, filter labels by hardware or electrical parts, and use the cable button to toggle routes. Use 3D in Catalog to inspect a model. These models represent component families and are not dimensioned CAD. Select a route in Wire or Power to inspect endpoints and available manufacturer drawings. Unverified connections need review against both manuals.
 
 Wire is the editable source of supply and signal assignments. Power shows the supply paths only. Both pages provide zoomable 2D diagrams, component tracing and a separate Connection schedule tab. Pinch on a trackpad to zoom the map, drag to pan, or use Reset diagram to fit the project again. Select a row for details or expand Edit connections in Wire to update assignments. The safety reminder appears once per project in this browser and can be reopened with the shield button. Read the matching manufacturer drawings before handling hardware. Documentation exports a parts CSV and project report.
 
