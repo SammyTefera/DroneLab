@@ -1909,4 +1909,13 @@ async function start() {
 		/>,
 	);
 }
-start();
+if (window.top === window.self) {
+	start();
+} else {
+	const link = document.createElement("a");
+	link.href = new URL("/", location.href).href;
+	link.target = "_blank";
+	link.rel = "noopener noreferrer";
+	link.textContent = "Open DRONELAB in a separate tab";
+	document.getElementById("root")?.replaceChildren(link);
+}

@@ -1,6 +1,6 @@
 import {readFileSync,writeFileSync,readdirSync} from 'node:fs'
 import {createHash} from 'node:crypto'
-const files=readdirSync('dist',{recursive:true,withFileTypes:true}).filter(f=>f.isFile()&&f.name!=='sw.js').map(f=>f.parentPath.replaceAll('\\','/').slice(4)+'/'+f.name).sort()
+const files=readdirSync('dist',{recursive:true,withFileTypes:true}).filter(f=>f.isFile()&&f.name!=='sw.js'&&f.name!=='_headers').map(f=>f.parentPath.replaceAll('\\','/').slice(4)+'/'+f.name).sort()
 const hash=createHash('sha256')
 for(const f of files)hash.update(f).update(readFileSync('dist'+f))
 writeFileSync('dist/sw.js',`const prefix='dronelab:'+self.registration.scope+':'
